@@ -33,6 +33,14 @@ jobs:
       - name: Checkout do repositório
         uses: actions/checkout@v4
 
+      - name: Validar secrets obrigatórios do Supabase
+        env:
+          SUPABASE_URL: ${{ secrets.SUPABASE_URL }}
+          SUPABASE_SERVICE_KEY: ${{ secrets.SUPABASE_SERVICE_KEY }}
+        run: |
+          test -n "$SUPABASE_URL" || { echo "::error::Configure o secret SUPABASE_URL em Settings > Secrets and variables > Actions."; exit 1; }
+          test -n "$SUPABASE_SERVICE_KEY" || { echo "::error::Configure o secret SUPABASE_SERVICE_KEY em Settings > Secrets and variables > Actions."; exit 1; }
+
       - name: Configurar Python
         uses: actions/setup-python@v5
         with:

@@ -29,7 +29,7 @@ TrabalheRemotoBrasil/
 │   ├── pipelines/cleaner.py            # Limpeza -> deduplicação -> persistência no Supabase
 │   ├── check_result.py                 # Falha o workflow se nenhuma vaga foi persistida
 │   └── tests/                          # pytest (unitários + crawl real contra servidor local)
-├── vercel.json                         # Build quando o Root Directory do Vercel é a raiz
+├── vercel.json                         # Comandos relativos à raiz do projeto Next.js (`frontend`)
 └── docker-compose.yml                  # Orquestração local (Next.js + Postgres)
 ```
 
@@ -64,8 +64,8 @@ npm install
 cp .env.example .env.local   # NEXT_PUBLIC_SUPABASE_URL e NEXT_PUBLIC_SUPABASE_ANON_KEY
 npm run dev
 ```
-No Vercel, defina as duas variáveis para **Production e Preview**. O painel admin fica em `/admin/login`
-(sem link no menu, de propósito).
+No Vercel, configure **Root Directory** como `frontend` e defina as duas variáveis para **Production e Preview**.
+O painel admin fica em `/admin/login` (sem link no menu, de propósito).
 
 ### 3. Scrapers
 ```bash
