@@ -20,7 +20,23 @@ html {
 body {
   background-color: var(--background);
   color: var(--foreground);
+  font-size: 1.0625rem;
+  line-height: 1.65;
   transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+h1, h2, h3 {
+  letter-spacing: -0.015em;
+  text-wrap: balance;
+}
+
+p, li {
+  line-height: 1.65;
+}
+
+/* Campos com 16px+ evitam zoom automático no iOS */
+input, select, textarea {
+  font-size: 1rem;
 }
 
 /* ===== Estilos baseados na Apple HIG ===== */
