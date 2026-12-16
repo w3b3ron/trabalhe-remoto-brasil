@@ -11,6 +11,12 @@ import type { Job, JobFilters } from '@/types';
 // (apply_url), com a fonte creditada (source_site).
 // ============================================================
 
+export interface EditionCourse {
+  title: string;
+  provider: string;
+  url: string;
+}
+
 interface EditionJob {
   slug: string;
   title: string;
@@ -23,6 +29,7 @@ interface EditionJob {
   published_at: string;
   apply_url: string;
   featured?: boolean;
+  courses?: EditionCourse[];
 }
 
 export const editionDate: string = editionData.edition_date;
@@ -95,4 +102,11 @@ export function editionJobs(filters: JobFilters = {}): Job[] {
 export function editionJobBySlug(slug: string): Job | null {
   const found = (editionData.jobs as EditionJob[]).find((j) => j.slug === slug);
   return found ? toJob(found) : null;
+}
+
+/** Cursos gratuitos de preparação da vaga (vindos da newsletter). */
+export function editionCoursesBySlug(slug: string): EditionCourse[] | null {
+  const found = (editionData.jobs as EditionJob[]).find((j) => j.slug === slug);
+  if (!found) return null;
+  return found.courses ?? [];
 }
