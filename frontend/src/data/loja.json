@@ -1,5 +1,5 @@
 {
-  "note": "Produtos home office selecionados pelo achadulheta. Links afiliados testados abrindo em 16/12/2026 (loja Magazine Você do Weber). Preço verificado na página do produto na data indicada; pode mudar. Nunca usar onelink.me.",
+  "note": "Produtos home office selecionados pelo achadulheta. Links afiliados testados abrindo em 16/12/2026 (loja Magazine Você do Weber). Preço verificado na página do produto na data indicada; pode mudar. Nunca usar onelink.me. Produtos ficam na Loja por 3 semanas (21 dias) a partir de published_at e depois são removidos pela rotina do achadulheta.",
   "products": [
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/cadeira-escritorio-diretor-relax-ergonomica-mesh-apoio-de-cabeca-preto-oficial-webshop/p/ak0c0ah12f/mo/cdpd/",
@@ -12,7 +12,8 @@
       "price_note": "no Pix",
       "segment": "home-office",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/cadeira-diretor-relax-mesh.jpg"
+      "image": "/loja/cadeira-diretor-relax-mesh.jpg",
+      "published_at": "2026-12-16"
     },
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/kit-teclado-e-mouse-sem-fio-com-cliques-silenciosos-e-teclas-multimidia-preto-multi-tc691-multilaser/p/kkjfb4049k/in/kitm/",
@@ -25,7 +26,8 @@
       "price_note": "no Pix",
       "segment": "home-office",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/kit-teclado-mouse-multi-tc691.jpg"
+      "image": "/loja/kit-teclado-mouse-multi-tc691.jpg",
+      "published_at": "2026-12-16"
     },
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/webcam-camera-full-hd-1080p-usb-2-0-com-microfone-bluecase/p/hfkh04kk4d/in/webc/",
@@ -38,7 +40,8 @@
       "price_note": "no Pix",
       "segment": "home-office",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/webcam-bluecase-full-hd.jpg"
+      "image": "/loja/webcam-bluecase-full-hd.jpg",
+      "published_at": "2026-12-16"
     },
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/cafeteira-eletrica-mondial-dolce-arome-black-c-30-18x-fb-18-cafes-preto/p/236672400/ep/cafe/?seller_id=magazineluiza",
@@ -51,7 +54,8 @@
       "price_note": "no Pix",
       "segment": "casa",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/cafeteira-mondial-dolce-arome.jpg"
+      "image": "/loja/cafeteira-mondial-dolce-arome.jpg",
+      "published_at": "2026-12-16"
     },
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/luminaria-led-mesa-recarregavel-sem-fio-3-tons-luz-toque-dimerizavel-ideal-quarto-escritorio-franci/p/de3fa7ada4/cj/lume/",
@@ -64,7 +68,8 @@
       "price_note": "no Pix",
       "segment": "home-office",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/luminaria-led-mesa-franci.jpg"
+      "image": "/loja/luminaria-led-mesa-franci.jpg",
+      "published_at": "2026-12-16"
     },
     {
       "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/suporte-notebook-aluminio-articulado-regulavel-ergonomico-asaf/p/ak9ecbfece/in/spnt/",
@@ -77,7 +82,8 @@
       "price_note": "no Pix",
       "segment": "home-office",
       "store": "Magalu (Magazine Você)",
-      "image": "/loja/suporte-notebook-aluminio-asaf.jpg"
+      "image": "/loja/suporte-notebook-aluminio-asaf.jpg",
+      "published_at": "2026-12-16"
     }
   ],
   "updated_at": "2026-12-16"
