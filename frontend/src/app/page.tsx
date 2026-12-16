@@ -1,5 +1,6 @@
 import type { Metadata } from 'next';
 import { fetchJobs } from '@/services/jobs';
+import { editionDate, editionFound } from '@/services/edition';
 import { Hero } from '@/components/home/Hero';
 import { JobList } from '@/components/jobs/JobList';
 import type { Job } from '@/types';
@@ -65,6 +66,18 @@ export default async function Page({
         initialContract={sp.contract ?? ''}
         initialLevel={sp.level ?? ''}
       />
+
+      <section className="mt-10 mb-2">
+        <h2 className="text-2xl font-bold text-text-primary-light">
+          Vagas de hoje — edição workulheta de{' '}
+          {editionDate.split('-').reverse().join('/')}
+        </h2>
+        <p className="mt-1 text-text-primary-light/70">
+          As mesmas vagas da newsletter e do Instagram: selecionadas entre{' '}
+          {editionFound} oportunidades remotas elegíveis para o Brasil. Toque
+          numa vaga para ver os detalhes e o anúncio original.
+        </p>
+      </section>
 
       <JobList
         // key: a cada nova busca, o estado da lista ("ver todas") é recriado.
