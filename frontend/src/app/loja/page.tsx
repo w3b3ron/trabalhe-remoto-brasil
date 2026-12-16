@@ -1,15 +1,28 @@
-import { fetchProducts } from '@/services/jobs';
+import loja from '@/data/loja.json';
 import type { Metadata } from 'next';
-import Image from 'next/image';
 
 export const metadata: Metadata = {
   title: 'Loja — TrabalheRemotoBrasil',
+  description:
+    'Produtos selecionados para o home office pelo achadulheta, com preço e data. Links de afiliado.',
 };
 
-export const revalidate = 300; // ISR: revalida a cada 5 min
+type Product = (typeof loja.products)[number];
 
-export default async function StorePage() {
-  const products = await fetchProducts();
+function formatPrice(value: number) {
+  return value.toLocaleString('pt-BR', {
+    style: 'currency',
+    currency: 'BRL',
+  });
+}
+
+function formatDate(iso: string) {
+  const [y, m, d] = iso.split('-');
+  return `${d}/${m}/${y}`;
+}
+
+export default function StorePage() {
+  const products = loja.products as Product[];
 
   return (
     <div className="space-y-8">
@@ -18,7 +31,20 @@ export default async function StorePage() {
           Loja do <span className="text-accent">Home Office</span>
         </h1>
         <p className="mt-2 text-neutral-600 dark:text-neutral-400">
-          Tudo para transformar sua casa em um escritório de alto desempenho.
+          Achados para trabalhar melhor de casa, selecionados pelo{' '}
+          <a
+            href="https://www.instagram.com/achadulheta"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="font-medium text-accent hover:underline"
+          >
+            @achadulheta
+          </a>
+          .
+        </p>
+        <p className="mx-auto mt-4 max-w-2xl rounded-full bg-brand-soft px-4 py-2 text-sm text-brand-graphite">
+          #publi — links de afiliado: você não paga nada a mais e ajuda o
+          projeto a continuar gratuito.
         </p>
       </div>
 
@@ -31,45 +57,87 @@ export default async function StorePage() {
           {products.map((product) => (
             <article
               key={product.id}
-              className="glass flex flex-col overflow-hidden rounded-app-card shadow-app-card"
+              className="flex flex-col overflow-hidden rounded-app-card border border-brand-border bg-brand-card shadow-app-card"
             >
-              <div className="relative h-48 w-full bg-neutral-100 dark:bg-neutral-800">
-                <Image
-                  src={product.image_url}
-                  alt={product.name}
-                  fill
-                  sizes="(max-width: 768px) 100vw, 33vw"
-                  className="object-cover"
-                />
-              </div>
-              <div className="flex flex-1 flex-col p-5">
-                <span className="text-xs font-medium text-accent">
-                  {product.category}
+              <div className="h-1 bg-brand-mint" />
+              <div className="relative aspect-[4/3] w-full overflow-hidden bg-white">
+                {'image' in product && product.image ? (
+                  // eslint-disable-next-line @next/next/no-img-element
+                  <img
+                    src={product.image}
+                    alt={product.name}
+                    loading="lazy"
+                    className="h-full w-full object-contain"
+                  />
+                ) : (
+                  <div className="flex h-full w-full items-center justify-center bg-brand-deep">
+                    <span className="px-6 text-center text-sm font-medium uppercase tracking-widest text-brand-mint">
+                      Achado do dia
+                    </span>
+                  </div>
+                )}
+                <span className="absolute left-3 top-3 rounded-full bg-brand-gold px-2.5 py-1 text-xs font-bold text-brand-graphite">
+                  #publi
                 </span>
-                <h3 className="mt-1 line-clamp-2 text-lg font-semibold">
+                <span className="absolute bottom-3 right-3 rounded-full bg-brand-gold px-3 py-1.5 text-sm font-bold text-brand-graphite">
+                  {formatPrice(product.price)}
+                </span>
+              </div>
+              <div className="flex flex-1 flex-col p-5 text-brand-soft">
+                <span className="text-xs font-medium uppercase tracking-wide text-brand-mint">
+                  {product.segment === 'home-office'
+                    ? 'Home office'
+                    : product.segment}
+                </span>
+                <h3 className="mt-1 line-clamp-2 text-lg font-semibold text-white">
                   {product.name}
                 </h3>
-                <p className="mt-2 line-clamp-2 flex-1 text-sm text-neutral-600 dark:text-neutral-400">
-                  {product.description}
+                <p className="mt-2 line-clamp-3 flex-1 text-sm text-brand-soft/80">
+                  {product.benefit}
                 </p>
-                <div className="mt-4 flex items-center justify-between">
-                  <span className="text-xl font-bold">
-                    R$ {product.price.toFixed(2)}
+                <div className="mt-4">
+                  <span className="text-2xl font-bold text-brand-gold">
+                    {formatPrice(product.price)}
+                  </span>{' '}
+                  <span className="text-sm text-brand-soft/80">
+                    {product.price_note}
                   </span>
-                  <a
-                    href={product.affiliate_or_buy_url}
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    className="tap-target rounded-full bg-accent px-5 py-2.5 text-sm font-medium text-white transition hover:bg-accent-hover"
-                  >
-                    Comprar →
-                  </a>
+                  <p className="mt-1 text-xs text-brand-soft/60">
+                    Preço em {formatDate(product.price_date)} ·{' '}
+                    {product.store} · pode mudar
+                  </p>
                 </div>
+                <a
+                  href={product.affiliate_url}
+                  target="_blank"
+                  rel="nofollow sponsored noopener noreferrer"
+                  className="tap-target mt-4 rounded-full bg-brand-mint px-5 py-2.5 text-center text-sm font-bold text-brand-graphite transition hover:brightness-110"
+                >
+                  Ver na loja →
+                </a>
               </div>
             </article>
           ))}
         </div>
       )}
+
+      <div className="rounded-app-card bg-brand-deep p-6 text-center text-brand-soft">
+        <p className="text-lg font-semibold text-white">
+          Um achado por dia, cada dia um tema
+        </p>
+        <p className="mt-1 text-sm text-brand-soft/80">
+          Home office, informática, casa, telefonia, gadgets e lazer — com
+          preço e data, sem promessa milagrosa.
+        </p>
+        <a
+          href="https://www.instagram.com/achadulheta"
+          target="_blank"
+          rel="noopener noreferrer"
+          className="mt-4 inline-block rounded-full bg-brand-gold px-6 py-2.5 text-sm font-bold text-brand-graphite transition hover:brightness-110"
+        >
+          Seguir @achadulheta
+        </a>
+      </div>
     </div>
   );
 }
