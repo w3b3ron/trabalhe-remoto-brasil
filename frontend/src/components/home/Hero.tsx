@@ -1,4 +1,3 @@
-import Image from 'next/image';
 import Link from 'next/link';
 
 interface HeroProps {
@@ -32,7 +31,7 @@ const SELECT =
 
 /**
  * Banner da página principal e ÚNICO lugar dos filtros: busca por texto, contrato e
- * senioridade (formulário GET para "/"), tags em alta e o mascote.
+ * senioridade (formulário GET para "/"), tags em alta.
  * Server component: sem JavaScript no cliente.
  */
 export function Hero({
@@ -44,15 +43,15 @@ export function Hero({
   const hasFilters = Boolean(initialQuery || initialContract || initialLevel);
 
   return (
-    <section className="overflow-hidden rounded-3xl bg-[#26292B] text-white">
-      <div className="flex flex-col-reverse items-center gap-8 px-4 py-8 sm:px-10 sm:py-10 md:flex-row md:justify-between md:gap-10 lg:px-14">
+    <section className="overflow-hidden rounded-3xl bg-brand-deep text-white">
+      <div className="px-4 py-8 sm:px-10 sm:py-10 lg:px-14">
         {/* Texto + busca */}
-        <div className="w-full min-w-0 md:max-w-[640px]">
+        <div className="w-full min-w-0 md:max-w-[760px]">
           <h1 className="text-balance text-[clamp(28px,5vw,44px)] font-bold leading-[1.1] tracking-tight">
-            Sua próxima vaga 100% Home Office está aqui.
+            Seu próximo trabalho começa aqui.
           </h1>
-          <p className="mt-3 text-base text-neutral-300 sm:text-lg">
-            Vagas remotas para profissionais do Brasil.
+          <p className="mt-3 text-base text-brand-soft/85 sm:text-lg">
+            Vagas remotas selecionadas para profissionais do Brasil — no site, na newsletter das 7h e no Instagram @workulheta.
           </p>
 
           <form action="/" method="get" role="search" className="mt-6">
@@ -64,7 +63,7 @@ export function Hero({
                   height="20"
                   viewBox="0 0 24 24"
                   fill="none"
-                  stroke="#0A57D8"
+                  stroke="#238A73"
                   strokeWidth="2.2"
                   strokeLinecap="round"
                   strokeLinejoin="round"
@@ -111,7 +110,7 @@ export function Hero({
 
               <button
                 type="submit"
-                className="tap-target rounded-xl bg-[#0A57D8] px-7 text-base font-bold text-white transition hover:bg-[#0848B0] xl:ml-1 xl:shrink-0"
+                className="tap-target rounded-xl bg-brand-mint px-7 text-base font-bold text-brand-card transition hover:bg-[#35B28C] xl:ml-1 xl:shrink-0"
               >
                 Buscar
               </button>
@@ -122,13 +121,13 @@ export function Hero({
             <div className="mt-4 flex flex-wrap items-center gap-x-4 gap-y-2">
               {topTags.length > 0 && (
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-sm font-semibold text-neutral-200">Tags em alta</span>
+                  <span className="text-sm font-semibold text-brand-soft">Tags em alta</span>
                   <ul className="flex flex-wrap gap-2">
                     {topTags.map((tag) => (
                       <li key={tag}>
                         <Link
                           href={`/?q=${encodeURIComponent(tag)}`}
-                          className="inline-flex min-h-8 items-center rounded-full bg-white/10 px-3 text-sm font-medium text-neutral-100 transition hover:bg-white/20"
+                          className="inline-flex min-h-8 items-center rounded-full bg-white/10 px-3 text-sm font-medium text-brand-soft transition hover:bg-white/20"
                         >
                           #{tag}
                         </Link>
@@ -140,7 +139,7 @@ export function Hero({
               {hasFilters && (
                 <Link
                   href="/"
-                  className="inline-flex min-h-8 items-center text-sm font-semibold text-neutral-200 underline underline-offset-4 hover:text-white"
+                  className="inline-flex min-h-8 items-center text-sm font-semibold text-brand-soft underline underline-offset-4 hover:text-white"
                 >
                   Limpar filtros
                 </Link>
@@ -149,16 +148,6 @@ export function Hero({
           )}
         </div>
 
-        {/* Mascote */}
-        <Image
-          src="/brand/mascote.png"
-          alt="Mascote do TrabalheRemotoBrasil: um cachorro de fone de ouvido trabalhando no notebook numa cadeira de praia"
-          width={512}
-          height={512}
-          priority
-          sizes="(min-width: 1024px) 240px, (min-width: 768px) 200px, 128px"
-          className="h-32 w-32 shrink-0 md:h-[200px] md:w-[200px] lg:h-[240px] lg:w-[240px]"
-        />
       </div>
     </section>
   );
