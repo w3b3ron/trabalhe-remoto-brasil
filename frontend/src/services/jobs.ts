@@ -1,11 +1,18 @@
 import { createClient } from '@/lib/supabase/server';
 import type { Job, Course, Product, JobFilters } from '@/types';
+import { editionJobs, editionJobBySlug } from './edition';
 
 // ============================================================
 // Serviço de Vagas (Server Actions / Server Components)
 // ============================================================
 
 export async function fetchJobs(filters: JobFilters = {}): Promise<Job[]> {
+  // Fonte única: edição do dia da newsletter (src/data/edicao.json).
+  // As vagas do Supabase (seed/scrapers) não são mais exibidas na home.
+  return editionJobs(filters);
+}
+
+async function fetchJobsSupabase(filters: JobFilters = {}): Promise<Job[]> {
   const supabase = await createClient();
 
   let query = supabase
@@ -63,6 +70,7 @@ export async function fetchJobs(filters: JobFilters = {}): Promise<Job[]> {
  * Não falha silenciosamente se houver erro (apenas loga).
  */
 export async function incrementViewsCount(jobId: string): Promise<void> {
+  if (jobId.startsWith('edicao-')) return; // vaga da edição: sem contador no Supabase
   const supabase = await createClient();
   // Usa RPC para incrementar atomicamente sem expor o valor atual
   const { error } = await supabase.rpc('increment_views', { job_id: jobId });
@@ -85,6 +93,16 @@ export async function incrementViewsCount(jobId: string): Promise<void> {
 }
 
 export async function fetchJobBySlug(slug: string): Promise<Job | null> {
+  const fromEdition = editionJobBySlug(slug);
+  if (fromEdition) return fromEdition;
+  try {
+    return await fetchJobBySlugSupabase(slug);
+  } catch {
+    return null;
+  }
+}
+
+async function fetchJobBySlugSupabase(slug: string): Promise<Job | null> {
   const supabase = await createClient();
 
   const { data, error } = await supabase
@@ -107,6 +125,8 @@ export async function fetchJobBySlug(slug: string): Promise<Job | null> {
  * com as vagas mais recentes. Nunca inclui a própria vaga.
  */
 export async function fetchSimilarJobs(job: Job, limit = 3): Promise<Job[]> {
+  const others = editionJobs().filter((j) => j.slug !== job.slug);
+  if (others.length) return others.slice(0, limit);
   const supabase = await createClient();
 
   const base = () =>
@@ -142,6 +162,14 @@ export async function fetchSimilarJobs(job: Job, limit = 3): Promise<Job[]> {
 // ============================================================
 
 export async function fetchRecommendedCourses(tags: string[] = []): Promise<Course[]> {
+  try {
+    return await fetchRecommendedCoursesSupabase(tags);
+  } catch {
+    return [];
+  }
+}
+
+async function fetchRecommendedCoursesSupabase(tags: string[] = []): Promise<Course[]> {
   const supabase = await createClient();
 
   let query = supabase.from('courses').select('*');
