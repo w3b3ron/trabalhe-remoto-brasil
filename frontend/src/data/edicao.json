@@ -2,12 +2,195 @@
   "edition_date": "2026-12-16",
   "found": 21,
   "jobs": [
-    {"slug":"talent-acquisition-specialist-alimentiv","title":"Talent Acquisition Specialist (1year Limited Term)","company":"Alimentiv","area":"Recursos Humanos • Aquisição de Talentos","description":"Responsável por apoiar todo o ciclo de aquisição de talentos globalmente, conectando candidatos a oportunidades e garantindo processos de recrutamento eficientes.","responsibilities":["Apoiar o ciclo completo de aquisição de talentos em escala global.","Interagir com stakeholders como RH e líderes de pessoas.","Gerenciar processos de recrutamento e seleção."],"tags":["Recursos Humanos","Aquisição de Talentos"],"source":"Jobicy","published_at":"2026-12-16","apply_url":"https://jobicy.com/jobs/162440-talent-acquisition-specialist-1year-limited-term","featured":true},
-    {"slug":"senior-backend-engineer-caronsale","title":"Senior Backend Engineer (f/m/x)","company":"CarOnSale","area":"Tecnologia • Engenharia de Software","description":"Líder técnico que define arquitetura, escolhe tecnologias e implementa funcionalidades backend para garantir desempenho e escalabilidade da plataforma de leilões de veículos.","responsibilities":["Definir arquitetura e selecionar tecnologias para o backend.","Implementar funcionalidades que assegurem desempenho e escalabilidade.","Colaborar com a equipe europeia, iniciando o dia às 7h para sobreposição de horário."],"tags":["Sênior","Desenvolvimento","Backend"],"source":"Jobicy","published_at":"2026-12-16","apply_url":"https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x","featured":false},
-    {"slug":"human-resources-generalist-alimentiv","title":"Human Resources Generalist","company":"Alimentiv","area":"Recursos Humanos","description":"Profissional de RH que oferece suporte operacional e administrativo em efetividade organizacional, planejamento de força de trabalho, gestão de talentos e desenvolvimento de aprendizagem.","responsibilities":["Prestar suporte operacional e administrativo de RH.","Auxiliar no planejamento de força de trabalho e gestão de talentos.","Contribuir para iniciativas de aprendizado e desenvolvimento."],"tags":["Recursos Humanos"],"source":"Jobicy","published_at":"2026-12-16","apply_url":"https://jobicy.com/jobs/162435-human-resources-generalist","featured":false},
-    {"slug":"senior-security-engineer-caylent","title":"Senior Security Engineer","company":"Caylent","area":"Tecnologia • Segurança da Informação","description":"Engenheiro sênior de segurança que desenvolve e implementa estratégias de proteção em ambientes cloud, assegurando conformidade e segurança nas soluções de IA da empresa.","responsibilities":["Desenvolver e aplicar estratégias de segurança em ambientes cloud.","Garantir conformidade e proteção de dados nas soluções de IA.","Colaborar remotamente com equipes globais de segurança e engenharia."],"tags":["Sênior","Segurança","Cloud"],"source":"Jobicy","published_at":"2026-12-16","apply_url":"https://jobicy.com/jobs/162434-senior-security-engineer-4","featured":false},
-    {"slug":"contract-full-stack-engineer-flexq","title":"Contract Full-Stack Engineer (Electron, TypeScript)","company":"FlexQ","area":"Tecnologia • Desenvolvimento Full-Stack","description":"Engenheiro full-stack contratado para desenvolver e melhorar um aplicativo desktop em Electron/TypeScript, cuidando de funcionalidades, empacotamento e lançamentos para macOS e Windows.","responsibilities":["Desenvolver funcionalidades end-to-end em aplicação desktop Electron.","Gerenciar empacotamento e lançamentos para macOS e Windows.","Testar e otimizar a build Windows em ambiente real."],"tags":["Desenvolvimento","Electron","TypeScript"],"source":"Himalayas","published_at":"2026-12-16","apply_url":"https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript","featured":false},
-    {"slug":"family-medicine-physician-micro1","title":"Family Medicine Physician","company":"micro1","area":"Saúde","description":"Médico de família contratado para revisar e avaliar conteúdo médico, aplicando raciocínio clínico ao treinamento de IA e fornecendo feedback preciso para melhorar os sistemas de IA.","responsibilities":["Revisar e avaliar informações médicas de medicina de família.","Aplicar raciocínio clínico para analisar cenários e respostas de IA.","Identificar inconsistências e oferecer feedback médico fundamentado."],"tags":["Saúde","Medicina"],"source":"Himalayas","published_at":"2026-12-15","apply_url":"https://himalayas.app/companies/micro1/jobs/family-medicine-physician","featured":false},
-    {"slug":"staff-product-designer-ai-agents-oscilar","title":"Staff Product Designer, AI Agents","company":"Oscilar","area":"Design • Produto","description":"Designer de produto sênior que define a direção de design para agentes de IA, garantindo conformidade e segurança na plataforma de risco de fraude e crédito baseada em IA.","responsibilities":["Definir a direção de design para agentes de IA na plataforma de risco.","Criar soluções de design que atendam a requisitos de compliance e segurança.","Colaborar com equipes multidisciplinares para melhorar a detecção de fraudes."],"tags":["Sênior","Inteligência Artificial","Design de Produto"],"source":"Remote OK","published_at":"2026-12-15","apply_url":"https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976","featured":false}
+    {
+      "slug": "talent-acquisition-specialist-alimentiv",
+      "title": "Talent Acquisition Specialist (1year Limited Term)",
+      "company": "Alimentiv",
+      "area": "Recursos Humanos • Aquisição de Talentos",
+      "description": "Responsável por apoiar todo o ciclo de aquisição de talentos globalmente, conectando candidatos a oportunidades e garantindo processos de recrutamento eficientes.",
+      "responsibilities": [
+        "Apoiar o ciclo completo de aquisição de talentos em escala global.",
+        "Interagir com stakeholders como RH e líderes de pessoas.",
+        "Gerenciar processos de recrutamento e seleção."
+      ],
+      "tags": [
+        "Recursos Humanos",
+        "Aquisição de Talentos"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-16",
+      "apply_url": "https://jobicy.com/jobs/162440-talent-acquisition-specialist-1year-limited-term",
+      "featured": true,
+      "courses": [
+        {
+          "title": "Talent Acquisition (HRCI)",
+          "provider": "Class Central · HRCI",
+          "url": "https://www.classcentral.com/course/talent-acquisition-202479"
+        },
+        {
+          "title": "Talent Acquisition and Onboarding (HRCI)",
+          "provider": "Class Central · HRCI",
+          "url": "https://www.classcentral.com/course/coursera-aphri-talent-acquisition-and-onboarding-535665"
+        }
+      ]
+    },
+    {
+      "slug": "senior-backend-engineer-caronsale",
+      "title": "Senior Backend Engineer (f/m/x)",
+      "company": "CarOnSale",
+      "area": "Tecnologia • Engenharia de Software",
+      "description": "Líder técnico que define arquitetura, escolhe tecnologias e implementa funcionalidades backend para garantir desempenho e escalabilidade da plataforma de leilões de veículos.",
+      "responsibilities": [
+        "Definir arquitetura e selecionar tecnologias para o backend.",
+        "Implementar funcionalidades que assegurem desempenho e escalabilidade.",
+        "Colaborar com a equipe europeia, iniciando o dia às 7h para sobreposição de horário."
+      ],
+      "tags": [
+        "Sênior",
+        "Desenvolvimento",
+        "Backend"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-16",
+      "apply_url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
+      "featured": false,
+      "courses": []
+    },
+    {
+      "slug": "human-resources-generalist-alimentiv",
+      "title": "Human Resources Generalist",
+      "company": "Alimentiv",
+      "area": "Recursos Humanos",
+      "description": "Profissional de RH que oferece suporte operacional e administrativo em efetividade organizacional, planejamento de força de trabalho, gestão de talentos e desenvolvimento de aprendizagem.",
+      "responsibilities": [
+        "Prestar suporte operacional e administrativo de RH.",
+        "Auxiliar no planejamento de força de trabalho e gestão de talentos.",
+        "Contribuir para iniciativas de aprendizado e desenvolvimento."
+      ],
+      "tags": [
+        "Recursos Humanos"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-16",
+      "apply_url": "https://jobicy.com/jobs/162435-human-resources-generalist",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Master in Human Resources (HR) Management (HRM) and SHRM",
+          "provider": "Class Central · Udemy",
+          "url": "https://www.classcentral.com/course/udemy-excellent-hr-generalist-271584"
+        }
+      ]
+    },
+    {
+      "slug": "senior-security-engineer-caylent",
+      "title": "Senior Security Engineer",
+      "company": "Caylent",
+      "area": "Tecnologia • Segurança da Informação",
+      "description": "Engenheiro sênior de segurança que desenvolve e implementa estratégias de proteção em ambientes cloud, assegurando conformidade e segurança nas soluções de IA da empresa.",
+      "responsibilities": [
+        "Desenvolver e aplicar estratégias de segurança em ambientes cloud.",
+        "Garantir conformidade e proteção de dados nas soluções de IA.",
+        "Colaborar remotamente com equipes globais de segurança e engenharia."
+      ],
+      "tags": [
+        "Sênior",
+        "Segurança",
+        "Cloud"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-16",
+      "apply_url": "https://jobicy.com/jobs/162434-senior-security-engineer-4",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Architecting on AWS — Online Course Supplement",
+          "provider": "Class Central · Amazon Web Services",
+          "url": "https://www.classcentral.com/course/architecting-on-aws-online-course-supplement-fan-ti-zhong-wen-422103"
+        }
+      ]
+    },
+    {
+      "slug": "contract-full-stack-engineer-flexq",
+      "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
+      "company": "FlexQ",
+      "area": "Tecnologia • Desenvolvimento Full-Stack",
+      "description": "Engenheiro full-stack contratado para desenvolver e melhorar um aplicativo desktop em Electron/TypeScript, cuidando de funcionalidades, empacotamento e lançamentos para macOS e Windows.",
+      "responsibilities": [
+        "Desenvolver funcionalidades end-to-end em aplicação desktop Electron.",
+        "Gerenciar empacotamento e lançamentos para macOS e Windows.",
+        "Testar e otimizar a build Windows em ambiente real."
+      ],
+      "tags": [
+        "Desenvolvimento",
+        "Electron",
+        "TypeScript"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-16",
+      "apply_url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Learn TypeScript — curso interativo Scrimba (22 partes)",
+          "provider": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/news/want-to-learn-typescript-heres-our-free-22-part-course-21cd9bbb5ef5"
+        },
+        {
+          "title": "Learn TypeScript in 1 Hour",
+          "provider": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/news/learn-typescript-in-1-hour"
+        }
+      ]
+    },
+    {
+      "slug": "family-medicine-physician-micro1",
+      "title": "Family Medicine Physician",
+      "company": "micro1",
+      "area": "Saúde",
+      "description": "Médico de família contratado para revisar e avaliar conteúdo médico, aplicando raciocínio clínico ao treinamento de IA e fornecendo feedback preciso para melhorar os sistemas de IA.",
+      "responsibilities": [
+        "Revisar e avaliar informações médicas de medicina de família.",
+        "Aplicar raciocínio clínico para analisar cenários e respostas de IA.",
+        "Identificar inconsistências e oferecer feedback médico fundamentado."
+      ],
+      "tags": [
+        "Saúde",
+        "Medicina"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-15",
+      "apply_url": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician",
+      "featured": false,
+      "courses": []
+    },
+    {
+      "slug": "staff-product-designer-ai-agents-oscilar",
+      "title": "Staff Product Designer, AI Agents",
+      "company": "Oscilar",
+      "area": "Design • Produto",
+      "description": "Designer de produto sênior que define a direção de design para agentes de IA, garantindo conformidade e segurança na plataforma de risco de fraude e crédito baseada em IA.",
+      "responsibilities": [
+        "Definir a direção de design para agentes de IA na plataforma de risco.",
+        "Criar soluções de design que atendam a requisitos de compliance e segurança.",
+        "Colaborar com equipes multidisciplinares para melhorar a detecção de fraudes."
+      ],
+      "tags": [
+        "Sênior",
+        "Inteligência Artificial",
+        "Design de Produto"
+      ],
+      "source": "Remote OK",
+      "published_at": "2026-12-15",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
+      "featured": false,
+      "courses": [
+        {
+          "title": "How to Become a Product Designer — Product Design Roadmap",
+          "provider": "freeCodeCamp",
+          "url": "https://www.freecodecamp.org/news/product-designer-roadmap"
+        }
+      ]
+    }
   ]
 }
