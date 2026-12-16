@@ -8,6 +8,7 @@ import {
   incrementViewsCount,
 } from '@/services/jobs';
 import { JobDetail } from '@/components/jobs/JobDetail';
+import { editionCoursesBySlug } from '@/services/edition';
 import type { Job } from '@/types';
 
 interface Props {
@@ -102,8 +103,9 @@ export default async function JobDetailPage({ params }: Props) {
     // Erro já é logado dentro da função; apenas evita promise não tratada.
   });
 
+  const editionCourses = editionCoursesBySlug(job.slug);
   const [courses, similarJobs] = await Promise.all([
-    fetchRecommendedCourses(job.tags),
+    editionCourses ? Promise.resolve([]) : fetchRecommendedCourses(job.tags),
     fetchSimilarJobs(job, 3),
   ]);
 
@@ -131,6 +133,53 @@ export default async function JobDetailPage({ params }: Props) {
       )}
 
       <JobDetail job={job} similarJobs={similarJobs} />
+
+      {editionCourses !== null && (
+        <section aria-labelledby="cursos-vaga">
+          <h2 id="cursos-vaga" className="mb-1 text-xl font-bold">
+            Cursos gratuitos para se preparar
+          </h2>
+          <p className="mb-4 text-sm text-neutral-600 dark:text-neutral-400">
+            Selecionados a partir dos requisitos desta vaga, nas plataformas
+            consultadas pela newsletter workulheta.
+          </p>
+          {editionCourses.length === 0 ? (
+            <p className="rounded-app-card border border-brand-border bg-brand-card p-5 text-sm text-brand-soft">
+              Nenhum curso compatível encontrado nas plataformas consultadas.
+            </p>
+          ) : (
+            <div className="grid grid-cols-1 gap-4 sm:grid-cols-2">
+              {editionCourses.map((course) => (
+                <article
+                  key={course.url}
+                  className="flex flex-col overflow-hidden rounded-app-card border border-brand-border bg-brand-card shadow-app-card"
+                >
+                  <div className="h-1 bg-brand-mint" />
+                  <div className="flex flex-1 flex-col p-5 text-brand-soft">
+                    <span className="text-xs font-medium uppercase tracking-wide text-brand-mint">
+                      {course.provider}
+                    </span>
+                    <h3 className="mt-1 flex-1 text-base font-semibold text-white">
+                      {course.title}
+                    </h3>
+                    <div className="mt-4 flex items-center justify-between gap-3">
+                      <span className="text-sm font-bold text-brand-gold">Grátis</span>
+                      <a
+                        href={course.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="tap-target rounded-full bg-brand-mint px-4 py-2 text-xs font-bold text-brand-graphite transition hover:brightness-110"
+                      >
+                        Ver curso →
+                      </a>
+                    </div>
+                  </div>
+                </article>
+              ))}
+            </div>
+          )}
+        </section>
+      )}
 
       {courses.length > 0 && (
         <section>
