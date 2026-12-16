@@ -31,7 +31,7 @@ export function JobRow({ job }: JobRowProps) {
           <span className="font-semibold text-neutral-600 dark:text-neutral-400">{company}</span>
           {' - '}
           <span className="font-bold">{job.title}</span>{' '}
-          <span className="whitespace-nowrap font-semibold text-[#0A57D8] dark:text-[#7DB2FF]">
+          <span className="whitespace-nowrap font-semibold text-brand-green dark:text-brand-mint">
             ({salary})
           </span>
         </span>
@@ -49,7 +49,7 @@ export function JobRow({ job }: JobRowProps) {
       </span>
       <span
         aria-hidden="true"
-        className="shrink-0 text-lg font-bold text-[#0A57D8] transition group-hover:translate-x-0.5 dark:text-[#7DB2FF]"
+        className="shrink-0 text-lg font-bold text-brand-green transition group-hover:translate-x-0.5 dark:text-brand-mint"
       >
         →
       </span>

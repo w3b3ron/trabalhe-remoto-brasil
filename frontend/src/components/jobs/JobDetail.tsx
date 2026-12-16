@@ -63,7 +63,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
         aria-label="Você está em"
         className="flex flex-wrap items-center gap-2 text-sm text-neutral-600 dark:text-neutral-400"
       >
-        <Link href="/" className="inline-flex min-h-8 items-center font-semibold text-[#0A57D8] hover:underline">
+        <Link href="/" className="inline-flex min-h-8 items-center font-semibold text-brand-green hover:underline dark:text-brand-mint">
           ← Vagas
         </Link>
         <span aria-hidden="true">/</span>
@@ -88,7 +88,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
               {companyName}
             </span>
             {job.is_featured && (
-              <span className="rounded-full bg-[#E8F0FE] px-3 py-1 text-[13px] font-bold text-[#0A47A9] dark:bg-[#0A57D8]/25 dark:text-[#A9C8FF]">
+              <span className="rounded-full bg-brand-gold px-3 py-1 text-[13px] font-bold text-brand-card">
                 Destaque
               </span>
             )}
@@ -103,7 +103,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
           </h1>
           <div className="flex flex-wrap gap-2">
             {job.contract_type && (
-              <span className="rounded-lg bg-[#E8F0FE] px-2.5 py-1.5 text-[13px] font-semibold text-[#0A47A9] dark:bg-[#0A57D8]/25 dark:text-[#A9C8FF]">
+              <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-[13px] font-semibold text-brand-deep dark:bg-brand-mint/15 dark:text-brand-mint">
                 {job.contract_type}
               </span>
             )}
@@ -242,7 +242,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
             target="_blank"
             // Remote OK exige link "follow" de volta à vaga: sem nofollow.
             rel={isRemoteOK ? 'noopener' : 'noopener noreferrer'}
-            className="tap-target flex min-h-[52px] items-center justify-center rounded-full bg-[#0A57D8] px-6 text-base font-bold text-white transition hover:bg-[#0848B0]"
+            className="tap-target flex min-h-[52px] items-center justify-center rounded-full bg-brand-mint px-6 text-base font-bold text-brand-card transition hover:bg-[#35B28C]"
           >
             {sourceLabel ? 'Ver vaga e candidatar-se ↗' : 'Candidatar-se no site da empresa ↗'}
           </a>

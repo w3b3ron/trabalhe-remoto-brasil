@@ -39,7 +39,7 @@ export function JobCard({ job }: JobCardProps) {
   ].filter((d) => Boolean(d.value));
 
   return (
-    <article className="flex h-full flex-col gap-[18px] rounded-3xl bg-surface-light p-6 shadow-[0_1px_2px_rgba(0,0,0,0.04)] dark:bg-surface-dark">
+    <article className="flex h-full flex-col gap-[18px] overflow-hidden rounded-3xl border border-brand-border border-t-4 border-t-brand-mint bg-brand-card p-6 text-brand-soft shadow-[0_4px_24px_rgba(16,62,61,0.18)]">
       {/* Linha superior: logo, empresa, destaque */}
       <div className="flex items-center justify-between gap-3">
         <div className="flex min-w-0 items-center gap-3">
@@ -49,12 +49,12 @@ export function JobCard({ job }: JobCardProps) {
             size={48}
             className="rounded-[14px]"
           />
-          <span className="truncate text-[15px] font-semibold text-neutral-700 dark:text-neutral-300">
+          <span className="truncate text-[15px] font-semibold text-brand-soft/80">
             {companyName}
           </span>
         </div>
         {job.is_featured && (
-          <span className="shrink-0 rounded-full bg-[#E8F0FE] px-3 py-1.5 text-[13px] font-bold text-[#0A47A9] dark:bg-[#0A57D8]/25 dark:text-[#A9C8FF]">
+          <span className="shrink-0 rounded-full bg-brand-gold px-3 py-1.5 text-[13px] font-bold text-brand-card">
             Destaque
           </span>
         )}
@@ -68,17 +68,17 @@ export function JobCard({ job }: JobCardProps) {
       {/* Chips principais */}
       <div className="flex flex-wrap gap-2">
         {job.contract_type && (
-          <span className="rounded-lg bg-[#E8F0FE] px-2.5 py-1.5 text-[13px] font-semibold text-[#0A47A9] dark:bg-[#0A57D8]/25 dark:text-[#A9C8FF]">
+          <span className="rounded-lg bg-brand-mint/15 px-2.5 py-1.5 text-[13px] font-semibold text-brand-mint">
             {job.contract_type}
           </span>
         )}
         {level && (
-          <span className="rounded-lg bg-[#F0F0F3] px-2.5 py-1.5 text-[13px] font-semibold text-neutral-700 dark:bg-white/10 dark:text-neutral-200">
+          <span className="rounded-lg bg-white/10 px-2.5 py-1.5 text-[13px] font-semibold text-brand-soft">
             {level}
           </span>
         )}
         {job.location && (
-          <span className="rounded-lg bg-[#E3F6EA] px-2.5 py-1.5 text-[13px] font-semibold text-[#0E5A32] dark:bg-emerald-400/15 dark:text-emerald-300">
+          <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-[13px] font-semibold text-brand-deep">
             {job.location}
           </span>
         )}
@@ -86,28 +86,28 @@ export function JobCard({ job }: JobCardProps) {
 
       {/* Descrição */}
       {job.description && (
-        <p className="line-clamp-4 text-[15px] leading-[1.55] text-neutral-600 dark:text-neutral-300">
+        <p className="line-clamp-4 text-[15px] leading-[1.55] text-brand-soft/85">
           {job.description}
         </p>
       )}
 
       {/* Tecnologias */}
       {visibleTags.length > 0 && (
-        <div className="space-y-2 border-t border-neutral-200 pt-[18px] dark:border-white/10">
-          <h4 className="text-xs font-bold uppercase tracking-[0.08em] text-neutral-500 dark:text-neutral-400">
+        <div className="space-y-2 border-t border-white/10 pt-[18px]">
+          <h4 className="text-xs font-bold uppercase tracking-[0.08em] text-brand-soft/60">
             Tecnologias
           </h4>
           <ul className="flex flex-wrap gap-2">
             {visibleTags.map((tag) => (
               <li
                 key={tag}
-                className="rounded-full bg-[#F0F0F3] px-3 py-1.5 text-[13px] font-semibold text-neutral-800 dark:bg-white/10 dark:text-neutral-200"
+                className="rounded-full bg-white/10 px-3 py-1.5 text-[13px] font-semibold text-brand-soft"
               >
                 {tag}
               </li>
             ))}
             {hiddenTags > 0 && (
-              <li className="rounded-full bg-[#F0F0F3] px-3 py-1.5 text-[13px] font-semibold text-neutral-500 dark:bg-white/10 dark:text-neutral-400">
+              <li className="rounded-full bg-white/10 px-3 py-1.5 text-[13px] font-semibold text-brand-soft/70">
                 +{hiddenTags}
               </li>
             )}
@@ -120,7 +120,7 @@ export function JobCard({ job }: JobCardProps) {
         <dl className="grid grid-cols-2 gap-x-4 gap-y-3.5">
           {details.map((d) => (
             <div key={d.label} className="min-w-0">
-              <dt className="text-xs font-semibold text-neutral-500 dark:text-neutral-400">
+              <dt className="text-xs font-semibold text-brand-soft/60">
                 {d.label}
               </dt>
               <dd className="text-[15px] font-semibold" suppressHydrationWarning>
@@ -133,7 +133,7 @@ export function JobCard({ job }: JobCardProps) {
 
       {/* Sobre a empresa (só quando há dado real) */}
       {(facts.length > 0 || host) && (
-        <div className="flex items-center gap-3 rounded-2xl bg-[#F5F5F7] p-3.5 dark:bg-white/5">
+        <div className="flex items-center gap-3 rounded-2xl bg-white/5 p-3.5">
           <CompanyLogo
             name={companyName}
             logoUrl={company?.logo_url}
@@ -143,7 +143,7 @@ export function JobCard({ job }: JobCardProps) {
           <div className="min-w-0">
             <p className="truncate text-sm font-bold">Sobre a {companyName}</p>
             {facts.length > 0 && (
-              <p className="line-clamp-2 text-[13px] text-neutral-500 dark:text-neutral-400">
+              <p className="line-clamp-2 text-[13px] text-brand-soft/60">
                 {facts.join(' · ')}
               </p>
             )}
@@ -152,7 +152,7 @@ export function JobCard({ job }: JobCardProps) {
                 href={company?.website ?? undefined}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block truncate text-[13px] text-neutral-500 underline-offset-2 hover:underline dark:text-neutral-400"
+                className="block truncate text-[13px] font-medium text-brand-mint underline-offset-2 hover:underline"
               >
                 {host} ↗
               </a>
@@ -162,7 +162,7 @@ export function JobCard({ job }: JobCardProps) {
       )}
 
       {/* Rodapé: salário e ações */}
-      <div className="mt-auto space-y-3 border-t border-neutral-200 pt-4 dark:border-white/10">
+      <div className="mt-auto space-y-3 border-t border-white/10 pt-4">
         <p className="text-[17px] font-extrabold tracking-tight">
           {formatSalary(job.salary_min, job.salary_max, job.salary_currency)}
         </p>
@@ -170,9 +170,9 @@ export function JobCard({ job }: JobCardProps) {
           <SaveJobButton jobId={job.id} jobTitle={job.title} />
           <Link
             href={`/vaga/${job.slug}`}
-            className="tap-target inline-flex items-center rounded-full bg-[#0A57D8] px-6 text-[15px] font-bold text-white transition hover:bg-[#0848B0]"
+            className="tap-target inline-flex items-center rounded-full flex-1 justify-center bg-brand-mint px-6 text-[15px] font-bold text-brand-card transition hover:bg-[#35B28C]"
           >
-            Ver vaga →
+            Ver vaga completa →
           </Link>
         </div>
       </div>
