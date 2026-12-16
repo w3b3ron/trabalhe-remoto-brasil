@@ -19,7 +19,7 @@ export function formatSalary(
   max: number | null,
   currency: string
 ): string {
-  if (!min && !max) return 'Salário a negociar';
+  if (!min && !max) return 'Salário não informado no anúncio';
   const fmt = (v: number) =>
     new Intl.NumberFormat('pt-BR', {
       style: 'currency',
@@ -30,7 +30,7 @@ export function formatSalary(
   if (min && max) return `${fmt(min)} – ${fmt(max)}`;
   if (min) return `a partir de ${fmt(min)}`;
   if (max) return `até ${fmt(max)}`;
-  return 'Salário a negociar';
+  return 'Salário não informado no anúncio';
 }
 
 /** Data relativa em pt-BR ("hoje", "há 3 dias"...). null se não houver data válida. */
