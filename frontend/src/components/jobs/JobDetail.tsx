@@ -88,7 +88,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
               {companyName}
             </span>
             {job.is_featured && (
-              <span className="rounded-full bg-brand-gold px-3 py-1 text-[13px] font-bold text-brand-card">
+              <span className="rounded-full bg-brand-gold px-3 py-1 text-sm font-bold text-brand-card">
                 Destaque
               </span>
             )}
@@ -103,17 +103,17 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
           </h1>
           <div className="flex flex-wrap gap-2">
             {job.contract_type && (
-              <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-[13px] font-semibold text-brand-deep dark:bg-brand-mint/15 dark:text-brand-mint">
+              <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-sm font-semibold text-brand-deep dark:bg-brand-mint/15 dark:text-brand-mint">
                 {job.contract_type}
               </span>
             )}
             {level && (
-              <span className="rounded-lg bg-[#F0F0F3] px-2.5 py-1.5 text-[13px] font-semibold text-neutral-700 dark:bg-white/10 dark:text-neutral-200">
+              <span className="rounded-lg bg-[#F0F0F3] px-2.5 py-1.5 text-sm font-semibold text-neutral-700 dark:bg-white/10 dark:text-neutral-200">
                 {level}
               </span>
             )}
             {job.location && (
-              <span className="rounded-lg bg-[#E3F6EA] px-2.5 py-1.5 text-[13px] font-semibold text-[#0E5A32] dark:bg-emerald-400/15 dark:text-emerald-300">
+              <span className="rounded-lg bg-[#E3F6EA] px-2.5 py-1.5 text-sm font-semibold text-[#0E5A32] dark:bg-emerald-400/15 dark:text-emerald-300">
                 {job.location}
               </span>
             )}
@@ -215,7 +215,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
         {/* Barra lateral */}
         <aside className={`${CARD} space-y-5 p-6 lg:sticky lg:top-24`}>
           <div className="space-y-1">
-            <p className="text-[13px] font-bold uppercase tracking-[0.08em] text-neutral-500 dark:text-neutral-400">
+            <p className="text-sm font-bold uppercase tracking-[0.08em] text-neutral-500 dark:text-neutral-400">
               Faixa salarial
             </p>
             <p className="text-[28px] font-extrabold leading-tight tracking-tight">
@@ -252,7 +252,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
             <ShareButton title={job.title} />
           </div>
 
-          <p className="text-[13px] leading-normal text-neutral-500 dark:text-neutral-400">
+          <p className="text-sm leading-normal text-neutral-500 dark:text-neutral-400">
             {sourceLabel ? (
               <>
                 Fonte:{' '}

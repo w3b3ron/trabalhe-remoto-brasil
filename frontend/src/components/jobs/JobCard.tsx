@@ -54,7 +54,7 @@ export function JobCard({ job }: JobCardProps) {
           </span>
         </div>
         {job.is_featured && (
-          <span className="shrink-0 rounded-full bg-brand-gold px-3 py-1.5 text-[13px] font-bold text-brand-card">
+          <span className="shrink-0 rounded-full bg-brand-gold px-3 py-1.5 text-sm font-bold text-brand-card">
             Destaque
           </span>
         )}
@@ -68,17 +68,17 @@ export function JobCard({ job }: JobCardProps) {
       {/* Chips principais */}
       <div className="flex flex-wrap gap-2">
         {job.contract_type && (
-          <span className="rounded-lg bg-brand-mint/15 px-2.5 py-1.5 text-[13px] font-semibold text-brand-mint">
+          <span className="rounded-lg bg-brand-mint/15 px-2.5 py-1.5 text-sm font-semibold text-brand-mint">
             {job.contract_type}
           </span>
         )}
         {level && (
-          <span className="rounded-lg bg-white/10 px-2.5 py-1.5 text-[13px] font-semibold text-brand-soft">
+          <span className="rounded-lg bg-white/10 px-2.5 py-1.5 text-sm font-semibold text-brand-soft">
             {level}
           </span>
         )}
         {job.location && (
-          <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-[13px] font-semibold text-brand-deep">
+          <span className="rounded-lg bg-brand-soft px-2.5 py-1.5 text-sm font-semibold text-brand-deep">
             {job.location}
           </span>
         )}
@@ -101,13 +101,13 @@ export function JobCard({ job }: JobCardProps) {
             {visibleTags.map((tag) => (
               <li
                 key={tag}
-                className="rounded-full bg-white/10 px-3 py-1.5 text-[13px] font-semibold text-brand-soft"
+                className="rounded-full bg-white/10 px-3 py-1.5 text-sm font-semibold text-brand-soft"
               >
                 {tag}
               </li>
             ))}
             {hiddenTags > 0 && (
-              <li className="rounded-full bg-white/10 px-3 py-1.5 text-[13px] font-semibold text-brand-soft/70">
+              <li className="rounded-full bg-white/10 px-3 py-1.5 text-sm font-semibold text-brand-soft/70">
                 +{hiddenTags}
               </li>
             )}
@@ -143,7 +143,7 @@ export function JobCard({ job }: JobCardProps) {
           <div className="min-w-0">
             <p className="truncate text-sm font-bold">Sobre a {companyName}</p>
             {facts.length > 0 && (
-              <p className="line-clamp-2 text-[13px] text-brand-soft/60">
+              <p className="line-clamp-2 text-sm text-brand-soft/60">
                 {facts.join(' · ')}
               </p>
             )}
@@ -152,7 +152,7 @@ export function JobCard({ job }: JobCardProps) {
                 href={company?.website ?? undefined}
                 target="_blank"
                 rel="noopener noreferrer"
-                className="block truncate text-[13px] font-medium text-brand-mint underline-offset-2 hover:underline"
+                className="block truncate text-sm font-medium text-brand-mint underline-offset-2 hover:underline"
               >
                 {host} ↗
               </a>
