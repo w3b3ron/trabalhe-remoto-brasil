@@ -33,7 +33,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
     adzuna: 'Adzuna',
     jooble: 'Jooble',
   };
-  const sourceLabel = job.source_site ? SOURCE_LABELS[job.source_site] : undefined;
+  const sourceLabel = job.source_site ? (SOURCE_LABELS[job.source_site] ?? job.source_site) : undefined;
   const isRemoteOK = job.source_site === 'remoteok';
   const companyName = company?.name ?? 'Empresa não informada';
   const level = experienceLabel(job.experience_level);
