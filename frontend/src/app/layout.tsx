@@ -32,8 +32,8 @@ export const metadata: Metadata = {
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: '(prefers-color-scheme: light)', color: '#f5f5f7' },
-    { media: '(prefers-color-scheme: dark)', color: '#000000' },
+    { media: '(prefers-color-scheme: light)', color: '#103E3D' },
+    { media: '(prefers-color-scheme: dark)', color: '#10201C' },
   ],
   width: 'device-width',
   initialScale: 1,
@@ -52,11 +52,33 @@ export default function RootLayout({
           <main className="mx-auto w-full max-w-6xl px-4 pb-16 pt-6 sm:px-6">
             {children}
           </main>
-          <footer className="border-t border-black/5 py-8 text-center text-sm text-neutral-500 dark:border-white/10">
-            <p>
-              © {new Date().getFullYear()} TrabalheRemotoBrasil.com — Feito com
-              💻 no Brasil
-            </p>
+          <footer className="border-t border-brand-border bg-brand-deep py-10 text-sm text-brand-soft/80">
+            <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-4 px-4 text-center sm:px-6">
+              <p className="font-semibold text-brand-soft">
+                workulheta — Seu próximo trabalho começa aqui.
+              </p>
+              <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
+                <a href="/newsletter" className="font-medium text-brand-mint hover:underline">
+                  Newsletter diária
+                </a>
+                <a
+                  href="https://www.instagram.com/workulheta"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="font-medium text-brand-mint hover:underline"
+                >
+                  Instagram @workulheta
+                </a>
+                <a href="/sobre" className="hover:text-white">Sobre</a>
+                <a href="/contato" className="hover:text-white">Contato</a>
+                <a href="/termos" className="hover:text-white">Termos</a>
+                <a href="/privacidade" className="hover:text-white">Privacidade</a>
+              </nav>
+              <p>
+                © {new Date().getFullYear()} TrabalheRemotoBrasil.com — Feito com
+                💻 no Brasil
+              </p>
+            </div>
           </footer>
         </ThemeProvider>
       </body>

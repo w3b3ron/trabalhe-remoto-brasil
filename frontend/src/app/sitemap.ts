@@ -7,6 +7,7 @@ const BASE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
 // Rotas estáticas públicas (sem depender do banco)
 const STATIC_ROUTES: Array<{ path: string; priority: number }> = [
   { path: '', priority: 1 },
+  { path: '/newsletter', priority: 0.9 },
   { path: '/cursos', priority: 0.8 },
   { path: '/loja', priority: 0.8 },
   { path: '/sobre', priority: 0.6 },
