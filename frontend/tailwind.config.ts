@@ -10,18 +10,29 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Paleta neutra inspirada na Apple HIG
+        // Identidade workulheta (newsletter + Instagram @workulheta), 2026-12-16
         surface: {
           light: '#FFFFFF',
-          dark: '#1C1C1E',
+          dark: '#10201C',
         },
         accent: {
-          DEFAULT: '#0A84FF', // iOS Blue
-          hover: '#0071E3',
+          DEFAULT: '#238A73', // verde workulheta
+          hover: '#1B6E5B',
         },
         'text-primary': {
-          light: '#1D1D1F',
-          dark: '#F5F5F7',
+          light: '#203331',
+          dark: '#EAF4EF',
+        },
+        brand: {
+          deep: '#103E3D',
+          card: '#10201C',
+          border: '#29453C',
+          mint: '#43C9A0',
+          green: '#238A73',
+          soft: '#EAF4EF',
+          gold: '#F2C46D',
+          ice: '#F5F7F6',
+          graphite: '#203331',
         },
       },
       fontFamily: {
