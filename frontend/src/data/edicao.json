@@ -1,194 +1,262 @@
 {
-  "edition_date": "2026-12-16",
-  "found": 21,
+  "edition_date": "2026-12-17",
+  "found": 31,
   "jobs": [
     {
-      "slug": "talent-acquisition-specialist-alimentiv",
-      "title": "Talent Acquisition Specialist (1year Limited Term)",
-      "company": "Alimentiv",
-      "area": "Recursos Humanos • Aquisição de Talentos",
-      "description": "Responsável por apoiar todo o ciclo de aquisição de talentos globalmente, conectando candidatos a oportunidades e garantindo processos de recrutamento eficientes.",
+      "slug": "account-executive-keepgo",
+      "title": "Account Executive (SaaS, B2B)",
+      "company": "Keepgo",
+      "area": "Vendas • SaaS",
+      "description": "Responsável por impulsionar a receita das soluções B2B da Keepgo, vendendo produtos SaaS de conectividade móvel a novos clientes corporativos.",
       "responsibilities": [
-        "Apoiar o ciclo completo de aquisição de talentos em escala global.",
-        "Interagir com stakeholders como RH e líderes de pessoas.",
-        "Gerenciar processos de recrutamento e seleção."
+        "Prospectar e qualificar clientes corporativos para as soluções SaaS da Keepgo.",
+        "Conduzir negociações e fechar contratos acima de US$20 mil anuais.",
+        "Gerenciar relacionamento pós-venda para assegurar retenção e satisfação."
       ],
       "tags": [
-        "Recursos Humanos",
-        "Aquisição de Talentos"
+        "Comercial",
+        "SaaS",
+        "B2B"
       ],
-      "source": "Jobicy",
-      "published_at": "2026-12-16",
-      "apply_url": "https://jobicy.com/jobs/162440-talent-acquisition-specialist-1year-limited-term",
+      "source": "Himalayas",
+      "published_at": "2026-12-17",
+      "apply_url": "https://himalayas.app/companies/keepgo/jobs/account-executive-saas-b2b",
       "featured": true,
       "courses": [
         {
-          "title": "Talent Acquisition (HRCI)",
-          "provider": "Class Central · HRCI",
-          "url": "https://www.classcentral.com/course/talent-acquisition-202479"
+          "title": "GenAI for Account Executives",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/genai-for-account-executives"
         },
         {
-          "title": "Talent Acquisition and Onboarding (HRCI)",
-          "provider": "Class Central · HRCI",
-          "url": "https://www.classcentral.com/course/coursera-aphri-talent-acquisition-and-onboarding-535665"
+          "title": "Strategic Selling and Account Management",
+          "provider": "Class Central · LearnQuest",
+          "url": "https://www.classcentral.com/course/strategic-selling-and-account-management-514921"
         }
       ]
     },
     {
-      "slug": "senior-backend-engineer-caronsale",
-      "title": "Senior Backend Engineer (f/m/x)",
-      "company": "CarOnSale",
-      "area": "Tecnologia • Engenharia de Software",
-      "description": "Líder técnico que define arquitetura, escolhe tecnologias e implementa funcionalidades backend para garantir desempenho e escalabilidade da plataforma de leilões de veículos.",
+      "slug": "native-canadian-french-speakers-remote-freelance-project-deccan-ai",
+      "title": "Native Canadian French Speakers - Remote Freelance Project",
+      "company": "Deccan AI",
+      "area": "Idiomas • Freelance",
+      "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em francês canadense, focando em precisão, fluência e adequação cultural.",
       "responsibilities": [
-        "Definir arquitetura e selecionar tecnologias para o backend.",
-        "Implementar funcionalidades que assegurem desempenho e escalabilidade.",
-        "Colaborar com a equipe europeia, iniciando o dia às 7h para sobreposição de horário."
+        "Executar tarefas multi-passo usando o agente Gemini em apps mobile.",
+        "Avaliar precisão, fluência e adequação cultural das respostas em francês canadense.",
+        "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
       ],
       "tags": [
-        "Sênior",
-        "Desenvolvimento",
-        "Backend"
+        "Francês canadense",
+        "Freelance",
+        "IA"
       ],
-      "source": "Jobicy",
-      "published_at": "2026-12-16",
-      "apply_url": "https://jobicy.com/jobs/162438-senior-backend-engineer-f-m-x",
-      "featured": false,
-      "courses": []
-    },
-    {
-      "slug": "human-resources-generalist-alimentiv",
-      "title": "Human Resources Generalist",
-      "company": "Alimentiv",
-      "area": "Recursos Humanos",
-      "description": "Profissional de RH que oferece suporte operacional e administrativo em efetividade organizacional, planejamento de força de trabalho, gestão de talentos e desenvolvimento de aprendizagem.",
-      "responsibilities": [
-        "Prestar suporte operacional e administrativo de RH.",
-        "Auxiliar no planejamento de força de trabalho e gestão de talentos.",
-        "Contribuir para iniciativas de aprendizado e desenvolvimento."
-      ],
-      "tags": [
-        "Recursos Humanos"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-16",
-      "apply_url": "https://jobicy.com/jobs/162435-human-resources-generalist",
+      "source": "Himalayas",
+      "published_at": "2026-12-17",
+      "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project",
       "featured": false,
       "courses": [
         {
-          "title": "Master in Human Resources (HR) Management (HRM) and SHRM",
+          "title": "French Language Course: Learn French / Speak it like Natives",
           "provider": "Class Central · Udemy",
-          "url": "https://www.classcentral.com/course/udemy-excellent-hr-generalist-271584"
+          "url": "https://www.classcentral.com/course/udemy-french-language-course-learn-french-442764"
         }
       ]
     },
     {
-      "slug": "senior-security-engineer-caylent",
-      "title": "Senior Security Engineer",
-      "company": "Caylent",
-      "area": "Tecnologia • Segurança da Informação",
-      "description": "Engenheiro sênior de segurança que desenvolve e implementa estratégias de proteção em ambientes cloud, assegurando conformidade e segurança nas soluções de IA da empresa.",
+      "slug": "native-us-english-speakers-remote-freelance-project-deccan-ai",
+      "title": "Native US English Speakers - Remote Freelance Project",
+      "company": "Deccan AI",
+      "area": "Idiomas • Freelance",
+      "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em inglês dos EUA, garantindo precisão, naturalidade e adequação cultural.",
       "responsibilities": [
-        "Desenvolver e aplicar estratégias de segurança em ambientes cloud.",
-        "Garantir conformidade e proteção de dados nas soluções de IA.",
-        "Colaborar remotamente com equipes globais de segurança e engenharia."
+        "Executar tarefas multi-passo usando o agente Gemini em apps mobile.",
+        "Avaliar precisão, fluência e adequação cultural das respostas em inglês dos EUA.",
+        "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
       ],
       "tags": [
-        "Sênior",
-        "Segurança",
-        "Cloud"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-16",
-      "apply_url": "https://jobicy.com/jobs/162434-senior-security-engineer-4",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Architecting on AWS — Online Course Supplement",
-          "provider": "Class Central · Amazon Web Services",
-          "url": "https://www.classcentral.com/course/architecting-on-aws-online-course-supplement-fan-ti-zhong-wen-422103"
-        }
-      ]
-    },
-    {
-      "slug": "contract-full-stack-engineer-flexq",
-      "title": "Contract Full-Stack Engineer (Electron, TypeScript)",
-      "company": "FlexQ",
-      "area": "Tecnologia • Desenvolvimento Full-Stack",
-      "description": "Engenheiro full-stack contratado para desenvolver e melhorar um aplicativo desktop em Electron/TypeScript, cuidando de funcionalidades, empacotamento e lançamentos para macOS e Windows.",
-      "responsibilities": [
-        "Desenvolver funcionalidades end-to-end em aplicação desktop Electron.",
-        "Gerenciar empacotamento e lançamentos para macOS e Windows.",
-        "Testar e otimizar a build Windows em ambiente real."
-      ],
-      "tags": [
-        "Desenvolvimento",
-        "Electron",
-        "TypeScript"
+        "Inglês (EUA)",
+        "Freelance",
+        "IA"
       ],
       "source": "Himalayas",
-      "published_at": "2026-12-16",
-      "apply_url": "https://himalayas.app/companies/flexq/jobs/contract-full-stack-engineer-electron-typescript",
+      "published_at": "2026-12-17",
+      "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
       "featured": false,
       "courses": [
         {
-          "title": "Learn TypeScript — curso interativo Scrimba (22 partes)",
-          "provider": "freeCodeCamp",
-          "url": "https://www.freecodecamp.org/news/want-to-learn-typescript-heres-our-free-22-part-course-21cd9bbb5ef5"
+          "title": "Build Your Business English Skills as a Non-Native Speaker",
+          "provider": "Class Central · LinkedIn Learning",
+          "url": "https://www.classcentral.com/course/linkedin-learning-build-your-business-english-skills-as-a-non-native-speaker-302009"
         },
         {
-          "title": "Learn TypeScript in 1 Hour",
-          "provider": "freeCodeCamp",
-          "url": "https://www.freecodecamp.org/news/learn-typescript-in-1-hour"
+          "title": "Small Talk for Non-Native English Speakers",
+          "provider": "Class Central · LinkedIn Learning",
+          "url": "https://classcentral.com/course/linkedin-learning-small-talk-for-non-native-english-speakers-301581"
         }
       ]
     },
     {
-      "slug": "family-medicine-physician-micro1",
-      "title": "Family Medicine Physician",
-      "company": "micro1",
-      "area": "Saúde",
-      "description": "Médico de família contratado para revisar e avaliar conteúdo médico, aplicando raciocínio clínico ao treinamento de IA e fornecendo feedback preciso para melhorar os sistemas de IA.",
+      "slug": "matchmaker-settled-love",
+      "title": "Matchmaker (Remote)",
+      "company": "Settled Love",
+      "area": "Atendimento • Matchmaking",
+      "description": "Conectar membros da Settled Love, identificando combinações compatíveis para encontros presenciais, sem uso de aplicativos de namoro, proporcionando experiências reais de conexão.",
       "responsibilities": [
-        "Revisar e avaliar informações médicas de medicina de família.",
-        "Aplicar raciocínio clínico para analisar cenários e respostas de IA.",
-        "Identificar inconsistências e oferecer feedback médico fundamentado."
+        "Analisar perfis e preferências dos membros para sugerir combinações adequadas.",
+        "Facilitar a comunicação inicial entre os matches e organizar os encontros.",
+        "Coletar feedback dos encontros para aprimorar o processo de matchmaking."
       ],
       "tags": [
-        "Saúde",
-        "Medicina"
+        "Matchmaking",
+        "Relacionamentos"
       ],
       "source": "Himalayas",
-      "published_at": "2026-12-15",
-      "apply_url": "https://himalayas.app/companies/micro1/jobs/family-medicine-physician",
+      "published_at": "2026-12-17",
+      "apply_url": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
       "featured": false,
       "courses": []
     },
     {
-      "slug": "staff-product-designer-ai-agents-oscilar",
-      "title": "Staff Product Designer, AI Agents",
-      "company": "Oscilar",
-      "area": "Design • Produto",
-      "description": "Designer de produto sênior que define a direção de design para agentes de IA, garantindo conformidade e segurança na plataforma de risco de fraude e crédito baseada em IA.",
+      "slug": "senior-back-end-engineer-net-azure-truelogic",
+      "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+      "company": "Truelogic",
+      "area": "Tecnologia • Backend",
+      "description": "Desenvolver e manter serviços backend em .NET e Azure para cliente de agência criativa, assegurando escalabilidade, segurança e alta qualidade nas entregas.",
       "responsibilities": [
-        "Definir a direção de design para agentes de IA na plataforma de risco.",
-        "Criar soluções de design que atendam a requisitos de compliance e segurança.",
-        "Colaborar com equipes multidisciplinares para melhorar a detecção de fraudes."
+        "Projetar, implementar e testar APIs e serviços backend em .NET/Azure.",
+        "Aplicar boas práticas de segurança e otimização de desempenho na nuvem.",
+        "Colaborar com equipes de frontend e produto para entregas integradas."
       ],
       "tags": [
         "Sênior",
+        "Desenvolvimento",
+        ".NET",
+        "Azure"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-17",
+      "apply_url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Microsoft Azure - Essentials",
+          "provider": "Class Central · EDUCBA",
+          "url": "https://www.classcentral.com/course/coursera-microsoft-azure---essentials-467721"
+        }
+      ]
+    },
+    {
+      "slug": "senior-systems-administrator-consensys",
+      "title": "Senior Systems Administrator",
+      "company": "Consensys",
+      "area": "Tecnologia • Infraestrutura",
+      "description": "Administrar a infraestrutura que sustenta a plataforma MetaMask, garantindo disponibilidade, segurança e desempenho em escala para suportar a operação de dinheiro aberto.",
+      "responsibilities": [
+        "Gerenciar servidores, redes e serviços críticos em ambiente cloud.",
+        "Monitorar performance e responder a incidentes em tempo real.",
+        "Implementar patches, backups e procedimentos de recuperação de desastres."
+      ],
+      "tags": [
+        "Sênior",
+        "Tecnologia",
+        "Infraestrutura"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-17",
+      "apply_url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Intro to AWS",
+          "provider": "Class Central · Cybrary",
+          "url": "https://www.classcentral.com/course/cybrary-intro-to-aws-99223"
+        }
+      ]
+    },
+    {
+      "slug": "product-engineer-ai-driven-ae-studio",
+      "title": "Product Engineer (AI Driven)",
+      "company": "AE Studio",
+      "area": "Tecnologia • Inteligência Artificial",
+      "description": "Oportunidade remota para atuar como Product Engineer (AI Driven) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+      "responsibilities": [
+        "Criar software customizado e soluções de machine learning junto a fundadores e executivos.",
+        "Projetar e entregar aplicações ponta a ponta, do protótipo à produção (frontend, backend e cloud).",
+        "Construir APIs e serviços escaláveis e integrar modelos de IA onde geram valor real."
+      ],
+      "tags": [
         "Inteligência Artificial",
-        "Design de Produto"
+        "Produto",
+        "Desenvolvimento"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-17",
+      "apply_url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Data Science: Building Machine Learning Models",
+          "provider": "Class Central · Harvard University",
+          "url": "https://www.classcentral.com/course/machine-learning-harvard-university-data-science-10353"
+        }
+      ]
+    },
+    {
+      "slug": "applied-ai-data-scientist-ae-studio",
+      "title": "Applied AI Data Scientist (Brazil)",
+      "company": "AE Studio",
+      "area": "Tecnologia • Inteligência Artificial",
+      "description": "Oportunidade remota para atuar como Applied AI Data Scientist (Brazil) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+      "responsibilities": [
+        "Trabalhar com o ciclo de vida de LLMs: prompt design/engineering, RAG, few-shot, CoT, bancos vetoriais, multimodalidade e fine-tuning.",
+        "Atuar como contribuidor-chave em projetos de ciência de dados de alto impacto, com resultados reais.",
+        "Resolver problemas de forma adaptável e colaborativa, em busca de novos limites."
+      ],
+      "tags": [
+        "Inteligência Artificial",
+        "Ciência de Dados"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-17",
+      "apply_url": "https://jobicy.com/jobs/162673-applied-ai-data-scientist-brazil",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Python for Data Science & AI: Hands-On Development",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai"
+        },
+        {
+          "title": "Python for Data Science Course Online (Self-Paced)",
+          "provider": "Class Central · Noble Desktop",
+          "url": "https://www.classcentral.com/course/noble-desktop-python-for-data-science-course-online-self-paced-442605"
+        }
+      ]
+    },
+    {
+      "slug": "data-ctr-operations-support-unisys",
+      "title": "Data Ctr Operations Support",
+      "company": "Unisys",
+      "area": "Tecnologia • Dados",
+      "description": "Oportunidade remota para atuar como Data Ctr Operations Support na Unisys, na área de Dados e BI. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+      "responsibilities": [
+        "Fornecer suporte operacional e técnico a sistemas de data center e equipamentos periféricos associados.",
+        "Monitorar o desempenho de sistemas on-line com ferramentas de suporte para concluir os jobs programados no prazo."
+      ],
+      "tags": [
+        "Dados e BI",
+        "Data Center"
       ],
       "source": "Remote OK",
-      "published_at": "2026-12-15",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-product-designer-ai-agents-oscilar-1138976",
+      "published_at": "2026-12-16",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
       "featured": false,
       "courses": [
         {
-          "title": "How to Become a Product Designer — Product Design Roadmap",
-          "provider": "freeCodeCamp",
-          "url": "https://www.freecodecamp.org/news/product-designer-roadmap"
+          "title": "AWS Data Center Foundations",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/aws-data-center-foundations"
         }
       ]
     }
