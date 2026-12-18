@@ -84,7 +84,77 @@
       "store": "Magalu (Magazine Você)",
       "image": "/loja/suporte-notebook-aluminio-asaf.jpg",
       "published_at": "2026-12-16"
+    },
+    {
+      "id": "echo-dot-5-geracao-alexa",
+      "name": "Echo Dot 5ª Geração Smart Speaker com Alexa",
+      "benefit": "Comando por voz, música e rotinas inteligentes para o seu setup de trabalho remoto.",
+      "price": 389.0,
+      "price_note": "no Pix",
+      "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/echo-dot-5a-geracao-smart-speaker-com-alexa/p/237395500/ci/sscs/?seller_id=magazineluiza",
+      "image_url": "https://a-static.mlcdn.com.br/800x560/echo-dot-5a-geracao-smart-speaker-com-alexa/magazineluiza/237395500/0690ca819956e81d4518159ba604ab43.jpg",
+      "price_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "segment": "gadgets",
+      "store": "Magalu (Magazine Você)",
+      "image": "/loja/echo-dot-5-geracao-alexa.jpg"
+    },
+    {
+      "id": "fire-tv-stick-hd-alexa",
+      "name": "Fire TV Stick HD com Alexa",
+      "benefit": "Transforma qualquer TV em smart, com controle por voz — pausa merecida depois do expediente.",
+      "price": 259.0,
+      "price_note": "no Pix",
+      "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/fire-tv-stick-hd-2a-geracao-modelo-2026-amazon-hd-hdmi-compativel-com-alexa/p/241870900/et/strm/?seller_id=magazineluiza",
+      "image_url": "https://a-static.mlcdn.com.br/800x560/fire-tv-stick-hd-2a-geracao-modelo-2026-amazon-hd-hdmi-compativel-com-alexa/magazineluiza/241870900/2a62ab8db23ccaf39abb32267d40808e.jpg",
+      "price_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "segment": "gadgets",
+      "store": "Magalu (Magazine Você)",
+      "image": "/loja/fire-tv-stick-hd-alexa.jpg"
+    },
+    {
+      "id": "robo-aspirador-wap-w96",
+      "name": "Robô Aspirador WAP W96 30W",
+      "benefit": "Limpa o chão sozinho enquanto você trabalha ou descansa.",
+      "price": 419.0,
+      "price_note": "no Pix",
+      "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/robo-aspirador-wap-w96-30w/p/238011700/ep/eprb/?seller_id=magazineluiza",
+      "image_url": "https://a-static.mlcdn.com.br/800x560/robo-aspirador-wap-w96-30w/magazineluiza/238011700/dad56cd554f87617bd26b15a3f6d0293.jpg",
+      "price_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "segment": "gadgets",
+      "store": "Magalu (Magazine Você)",
+      "image": "/loja/robo-aspirador-wap-w96.jpg"
+    },
+    {
+      "id": "umidificador-mondial-comfort-air-2",
+      "name": "Umidificador Mondial Comfort Air 2 — 2,2L",
+      "benefit": "Ar mais úmido e confortável no home office e no quarto.",
+      "price": 129.9,
+      "price_note": "no Pix",
+      "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/umidificador-de-ar-ultrassonico-portatil-mondial-comfort-air-2-nua-02-22l/p/237253300/cp/pura/?seller_id=magazineluiza",
+      "image_url": "https://a-static.mlcdn.com.br/800x560/umidificador-de-ar-ultrassonico-portatil-mondial-comfort-air-2-nua-02-22l/magazineluiza/237253300/f71ae40b2816580b6666188898396cf8.jpg",
+      "price_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "segment": "gadgets",
+      "store": "Magalu (Magazine Você)",
+      "image": "/loja/umidificador-mondial-comfort-air-2.jpg"
+    },
+    {
+      "id": "camera-geonav-360-wifi",
+      "name": "Câmera Inteligente Geonav 360° Wi-Fi",
+      "benefit": "Monitore casa, pet ou escritório pelo celular, de onde estiver.",
+      "price": 139.0,
+      "price_note": "no Pix",
+      "affiliate_url": "https://www.magazinevoce.com.br/magazinein_2851700/camera-de-seguranca-inteligente-monitoramento-360deg-wi-fi-geonav-dome-interna-hiscpt01wt/p/242092100/ci/cagu/?seller_id=magazineluiza",
+      "image_url": "https://a-static.mlcdn.com.br/800x560/camera-de-seguranca-inteligente-monitoramento-360deg-wi-fi-geonav-dome-interna-hiscpt01wt/magazineluiza/242092100/137b2d5a06214332781d8df30db9eff6.jpg",
+      "price_date": "2026-12-18",
+      "published_at": "2026-12-18",
+      "segment": "gadgets",
+      "store": "Magalu (Magazine Você)",
+      "image": "/loja/camera-geonav-360-wifi.jpg"
     }
   ],
-  "updated_at": "2026-12-16"
+  "updated_at": "2026-12-18"
 }
