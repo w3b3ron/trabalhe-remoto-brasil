@@ -1,0 +1,889 @@
+{
+  "editions": [
+    {
+      "edition_date": "2026-12-19",
+      "found": 36,
+      "jobs": [
+        {
+          "slug": "senior-ios-software-engineer-brazil-housecall-pro",
+          "title": "Senior iOS Software Engineer - Brazil",
+          "company": "Housecall Pro",
+          "area": "Tecnologia • Desenvolvimento Mobile",
+          "description": "Desenvolve aplicativos iOS que ajudam profissionais de serviços domésticos a otimizar suas operações, economizando tempo e melhorando a qualidade de vida.",
+          "responsibilities": [
+            "Desenvolver e manter apps iOS focados em fluxos de trabalho de serviços residenciais.",
+            "Colaborar com equipes globais para criar soluções escaláveis e de alta qualidade.",
+            "Participar de revisões de código e garantir boas práticas de desenvolvimento."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-19",
+          "apply_url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
+          "featured": true,
+          "courses": [
+            {
+              "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
+              "provider": "Class Central · Udemy",
+              "url": "https://www.classcentral.com/course/udemy-ios-13-app-development-bootcamp-61182"
+            },
+            {
+              "title": "Toward the Future of iOS Development with Swift",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/iosswift"
+            }
+          ],
+          "company_about": {
+            "text": "A Housecall Pro oferece uma plataforma SaaS para empresas de serviços residenciais, como climatização, encanamento, elétrica e limpeza. A ferramenta reúne agendamento, despacho de equipes, orçamentos, faturas e pagamentos. Segundo a empresa, ela atende mais de 45 mil negócios desse setor.",
+            "sector": "Software para serviços residenciais",
+            "website": "https://www.housecallpro.com/",
+            "source_url": "https://www.housecallpro.com/about/",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "renewals-manager-latam-gitlab",
+          "title": "Renewals Manager - LATAM",
+          "company": "GitLab",
+          "area": "Negócios • Gestão de Contas",
+          "description": "Responsável por conduzir a renovação de contratos com clientes da América Latina, garantindo retenção e expansão de receita para a plataforma GitLab.",
+          "responsibilities": [
+            "Gerenciar o ciclo completo de renovações de clientes LATAM.",
+            "Trabalhar junto a vendas e sucesso do cliente para identificar oportunidades de retenção.",
+            "Aplicar ferramentas de IA para otimizar processos de renovação."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-19",
+          "apply_url": "https://jobicy.com/jobs/163189-renewals-manager-latam",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
+            "sector": "Software DevSecOps",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
+            "source_label": "Fonte: documento da empresa na SEC"
+          }
+        },
+        {
+          "slug": "operations-specialist-fresh-prints",
+          "title": "Operations Specialist",
+          "company": "Fresh Prints",
+          "area": "Operações • Estratégia Operacional",
+          "description": "Coordena operações de implantação para clientes enterprise da Pavus, garantindo execução tática e comunicação eficaz entre equipes técnicas e clientes.",
+          "responsibilities": [
+            "Organizar processos operacionais durante a fase de implantação de clientes.",
+            "Facilitar a comunicação entre equipes de produto e clientes durante eventos de sourcing.",
+            "Apoiar a execução tática e o acompanhamento de métricas de implantação."
+          ],
+          "tags": [
+            "Administração"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-19",
+          "apply_url": "https://jobicy.com/jobs/163186-operations-specialist",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Excel for Beginners",
+              "provider": "Class Central · Davidson College",
+              "url": "https://www.classcentral.com/course/excel-davidson-college-excel-for-beginners-85794"
+            },
+            {
+              "title": "Excel for Beginners",
+              "provider": "Class Central · Microsoft",
+              "url": "https://www.classcentral.com/course/great-learning-excel-for-beginners-492424"
+            }
+          ],
+          "company_about": {
+            "text": "A Fresh Prints produz vestuário e brindes personalizados, com foco em fraternidades, sororidades e clubes universitários nos Estados Unidos. A empresa diz trabalhar com mais de 260 campi e oferecer uma ferramenta online de design para os clientes criarem suas peças.",
+            "sector": "Vestuário personalizado",
+            "website": "https://www.freshprints.com/help-center",
+            "source_url": "https://www.freshprints.com/help-center",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "senior-performance-strategist-superside",
+          "title": "Senior Performance Strategist",
+          "company": "Superside",
+          "area": "Marketing • Performance",
+          "description": "Define estratégias de performance para campanhas, usando dados para orientar criativos e otimizar resultados de marcas globais.",
+          "responsibilities": [
+            "Integrar dados de performance em briefings estratégicos.",
+            "Conduzir projetos focados em otimização e testes criativos.",
+            "Desenvolver roteiros de teste e métricas de medição para campanhas."
+          ],
+          "tags": [
+            "Sênior"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-19",
+          "apply_url": "https://jobicy.com/jobs/163177-senior-performance-strategist",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Introduction to Performance Management",
+              "provider": "Class Central · Aalto University",
+              "url": "https://www.classcentral.com/course/aalto-university-executive-education-introduction-to-performance-management-550526"
+            }
+          ],
+          "company_about": {
+            "text": "A Superside é uma agência criativa que atua como equipe de design sob demanda para marcas, em modelo de assinatura. Oferece serviços como design, vídeo, anúncios e apresentações, com fluxos de trabalho apoiados por IA. A empresa afirma atender mais de 400 marcas globais.",
+            "sector": "Serviços criativos e design",
+            "website": "https://www.superside.com/vs-freelancers",
+            "source_url": "https://www.superside.com/vs-freelancers",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "netsuite-functional-consultant-owow",
+          "title": "NetSuite Functional Consultant",
+          "company": "OWOW",
+          "area": "Tecnologia • ERP",
+          "description": "Consultor funcional de NetSuite que configura e aprimora a estrutura financeira de clientes, atuando em contabilidade e processos do ERP.",
+          "responsibilities": [
+            "Conduzir workshops de requisitos com equipes financeiras dos clientes.",
+            "Configurar GL, contas a pagar/receber e processos de fechamento contábil.",
+            "Migrar dados financeiros, treinar usuários e apoiar o go-live."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-18",
+          "apply_url": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
+          "featured": false,
+          "courses": [
+            {
+              "title": "NetSuite for Consultants",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/packt-netsuite-for-consultants"
+            },
+            {
+              "title": "NetSuite ERP: The Ultimate Complete ERP Training Course 2026",
+              "provider": "Class Central · Udemy",
+              "url": "https://www.classcentral.com/course/udemy-netsuite-erp-fundamentals-535342"
+            }
+          ]
+        },
+        {
+          "slug": "customer-success-manager-legal-teams-wansom-ai",
+          "title": "Customer Success Manager (Legal Teams)",
+          "company": "Wansom AI",
+          "area": "Negócios • Sucesso do Cliente",
+          "description": "Gerencia a adoção da plataforma Wansom AI por escritórios de advocacia e equipes jurídicas, garantindo valor rápido e renovação de contratos.",
+          "responsibilities": [
+            "Realizar onboarding, treinamentos e webinars para novos times jurídicos.",
+            "Monitorar a saúde das contas e antecipar riscos de churn.",
+            "Colaborar com vendas em renovações e transformar feedback em melhorias de produto."
+          ],
+          "tags": [
+            "Liderança",
+            "Atendimento"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-18",
+          "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
+            "sector": "Tecnologia jurídica (legal tech)",
+            "website": "https://wansom.ai",
+            "source_url": "https://wansom.ai",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "senior-full-stack-engineer-next-js-typescript-wansom-ai",
+          "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
+          "company": "Wansom AI",
+          "area": "Tecnologia • Desenvolvimento Full-Stack",
+          "description": "Desenvolve funcionalidades de ponta a ponta para a plataforma Wansom AI, usando Next.js, TypeScript e Postgres, integrando design e IA.",
+          "responsibilities": [
+            "Construir interfaces front-end em Next.js e integrar APIs.",
+            "Desenvolver e manter a camada de dados em Postgres.",
+            "Colaborar com produto, design e equipe de IA para entregar recursos confiáveis."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-18",
+          "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Full-Stack Next.js, TypeScript, and AWS Course",
+              "provider": "Class Central · freeCodeCamp",
+              "url": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-and-aws-course-code-a-quote-generator-188152"
+            },
+            {
+              "title": "Next.js Tutorial for Beginners - Nextjs 13 with TypeScript",
+              "provider": "Class Central · Programming with Mosh",
+              "url": "https://www.classcentral.com/course/youtube-next-js-tutorial-for-beginners-nextjs-13-app-router-with-typescript-207206"
+            }
+          ],
+          "company_about": {
+            "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
+            "sector": "Tecnologia jurídica (legal tech)",
+            "website": "https://wansom.ai",
+            "source_url": "https://wansom.ai",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "ivalua-consultant-modali-consulting",
+          "title": "Ivalua Consultant",
+          "company": "Modali Consulting",
+          "area": "Tecnologia • Consultoria",
+          "description": "Consultor Ivalua que implementa soluções source-to-pay, configurando fluxos, integrando dados e apoiando clientes públicos e privados.",
+          "responsibilities": [
+            "Coletar requisitos e transformar em designs e especificações Ivalua.",
+            "Configurar workflows, permissões e processos de compra na plataforma.",
+            "Executar testes, migrações de dados e produzir documentação de usuário."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-18",
+          "apply_url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-consultant-6909880317",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Modali Consulting é uma consultoria de tecnologia, compras (procurement) e estratégia. É parceira da Ivalua desde 2023 e implementa soluções source-to-pay, além de atuar com cadeia de suprimentos, análise de dados e machine learning.",
+            "sector": "Consultoria de tecnologia e procurement",
+            "website": "https://www.modali.com/services/ivalua",
+            "source_url": "https://www.ivalua.com/partners/modali-consulting/",
+            "source_label": "Fonte: página de parceiro da Ivalua"
+          }
+        },
+        {
+          "slug": "licensing-coordinator-contractor-duolingo",
+          "title": "Licensing Coordinator (Contractor)",
+          "company": "Duolingo",
+          "area": "Negócios • Licenciamento",
+          "description": "Coordena o portfólio de licenças da marca Duolingo, gerenciando pipeline, onboarding de licenciados e fluxo de materiais criativos.",
+          "responsibilities": [
+            "Gerenciar o pipeline de licenciamento, acompanhando marcos e prazos.",
+            "Onboard de licenciados, fornecendo diretrizes de marca e ativos criativos.",
+            "Roteirizar submissões de produtos e amostras para revisão interna."
+          ],
+          "tags": [
+            "Gestão"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-18",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
+          "featured": false,
+          "courses": [
+            {
+              "title": "IP Law Basics: Protecting & Licensing Tech Assets",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/ip-law-basics-protecting-licensing-tech-assets"
+            }
+          ],
+          "company_about": {
+            "text": "O Duolingo é uma empresa de educação cuja missão declarada é desenvolver a melhor educação do mundo e torná-la universalmente disponível. É conhecido pelo aplicativo de aprendizado de idiomas e também oferece o Duolingo English Test, exame de proficiência em inglês.",
+            "sector": "Educação / aprendizado de idiomas",
+            "website": "https://about.duolingo.com/",
+            "source_url": "https://about.duolingo.com/",
+            "source_label": "Fonte: site da empresa"
+          }
+        },
+        {
+          "slug": "head-of-marketing-communications-garden3d",
+          "title": "Head of Marketing & Communications",
+          "company": "garden3d",
+          "area": "Marketing • Comunicação",
+          "description": "Lidera a estratégia de marketing e comunicação da garden3d, contando a história da marca e ampliando sua presença global.",
+          "responsibilities": [
+            "Definir e executar a estratégia de marketing e comunicação da empresa.",
+            "Gerenciar canais digitais e campanhas para promover projetos e parceiros.",
+            "Liderar equipe criativa, alinhando mensagens com os valores da comunidade."
+          ],
+          "tags": [
+            "Liderança",
+            "Marketing"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-17",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A garden3d se descreve como um coletivo criativo de propriedade dos trabalhadores. Reúne estúdios como XXIX (marca e identidade), Manhattan Hydraulics (design de software) e Sanctuary Computer (desenvolvimento de software), além de iniciativas de comunidade.",
+            "sector": "Coletivo criativo — design e software",
+            "website": "https://www.garden3d.net/how-garden3d-works/",
+            "source_url": "https://www.garden3d.net/how-garden3d-works/",
+            "source_label": "Fonte: site da empresa"
+          }
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-18",
+      "found": 20,
+      "jobs": [
+        {
+          "slug": "senior-salesforce-engineer-resellers-team-wellhub",
+          "title": "Senior Salesforce Engineer | Resellers Team",
+          "company": "Wellhub",
+          "area": "Tecnologia • Salesforce",
+          "description": "Como Senior Salesforce Engineer na equipe de revendedores da Wellhub, você desenvolverá e manterá soluções Salesforce que suportam a plataforma de bem‑estar, integrando parceiros e otimizando processos de vendas.",
+          "responsibilities": [
+            "Desenvolver e customizar soluções Salesforce para a equipe de revendedores.",
+            "Garantir a integração da plataforma Wellhub com parceiros via Salesforce.",
+            "Participar de revisões de código e melhorar a performance das soluções."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-18",
+          "apply_url": "https://jobicy.com/jobs/163048-senior-salesforce-engineer-resellers-team",
+          "featured": true,
+          "courses": [
+            {
+              "title": "Free Course: Accelerate Your Sales Team with High Velocity Sales from Salesforce | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/accelerate-your-sales-team-with-high-velocity-sal-70886"
+            },
+            {
+              "title": "Online Course: Salesforce CRM Training for Sales Managers from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-salesforce-crm-training-for-sales-managers-402652"
+            }
+          ]
+        },
+        {
+          "slug": "platform-engineer-compute-supabase",
+          "title": "Platform Engineer - Compute",
+          "company": "Supabase",
+          "area": "Tecnologia • Infraestrutura",
+          "description": "Como Platform Engineer na equipe Compute da Supabase, você projetará, construirá e operará sistemas de provisionamento e escalabilidade de workloads multi‑região, garantindo alta disponibilidade e eficiência.",
+          "responsibilities": [
+            "Construir e manter a oferta Supabase Cloud.",
+            "Projetar sistemas para provisionar, escalar e gerenciar workloads de compute.",
+            "Gerenciar o ciclo completo de orquestração: criação, autoscaling, redimensionamento e otimização."
+          ],
+          "tags": [
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-18",
+          "apply_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
+          "featured": false,
+          "courses": []
+        },
+        {
+          "slug": "chief-technology-officer-toptal",
+          "title": "Chief Technology Officer",
+          "company": "Toptal",
+          "area": "Tecnologia • Liderança",
+          "description": "Como CTO da Toptal, você liderará a execução dos times de produto e engenharia, colocando IA no centro das soluções e definindo a arquitetura técnica e as melhores práticas de IA‑first.",
+          "responsibilities": [
+            "Definir e conduzir a arquitetura técnica da empresa com foco em IA.",
+            "Orientar equipes de produto e engenharia na implementação de soluções AI‑first.",
+            "Estabelecer boas práticas e padrões de engenharia para projetos de IA."
+          ],
+          "tags": [
+            "Tecnologia"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-18",
+          "apply_url": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Online Course: Certified Chief Technology Officer\\(CTO\\) Mastery Program from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-chief-technology-officercto-mastery-program-499775"
+            },
+            {
+              "title": "Online Course: Executive Diploma of Chief Technology Officer from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-executive-diploma-of-chief-technology-offic-303806"
+            }
+          ]
+        },
+        {
+          "slug": "contract-senior-content-designer-fueled",
+          "title": "Contract Senior Content Designer",
+          "company": "Fueled",
+          "area": "Design • Conteúdo",
+          "description": "Como Senior Content Designer na Fueled, você criará estratégias de conteúdo que trazem clareza a experiências digitais complexas, colaborando com design, produto e engenharia para sistemas escaláveis.",
+          "responsibilities": [
+            "Liderar o design de conteúdo em projetos de clientes.",
+            "Definir estruturas, significados e fluxos de conteúdo centrados no usuário.",
+            "Colaborar com equipes de design, produto e engenharia para garantir consistência."
+          ],
+          "tags": [
+            "Sênior",
+            "Design"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-18",
+          "apply_url": "https://jobicy.com/jobs/150779-contract-senior-content-designer",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Coursera | Online Courses From Top Universities. Join for Free",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/professional-certificates/adobe-graphic-designer/reviews"
+            },
+            {
+              "title": "Adobe Graphic Designer: Design that Demands Attention Professional Certificate | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/professional-certificates/adobe-graphic-designer?recommenderId=related-roles"
+            }
+          ]
+        },
+        {
+          "slug": "sales-representative-badichi-group-llc",
+          "title": "Sales Representative",
+          "company": "Badichi Group LLC",
+          "area": "Vendas • Tecnologia",
+          "description": "Como Sales Representative da Badichi Group, você identificará clientes potenciais, promoverá produtos tecnológicos e desenvolverá oportunidades de venda, construindo relacionamentos sólidos remotamente.",
+          "responsibilities": [
+            "Prospectar e identificar clientes potenciais para os produtos de tecnologia.",
+            "Apresentar soluções, conduzir follow‑ups e avançar negociações até o fechamento.",
+            "Manter relacionamentos e atingir metas de vendas remotas."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Salesforce Sales Development Representative Professional Certificate | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/professional-certificates/sales-development-representative"
+            },
+            {
+              "title": "Roles and Responsibilities of a Sales Representative | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/roles-and-responsibilities-of-a-sales-representative"
+            }
+          ]
+        },
+        {
+          "slug": "b2b-sales-development-representative-sdr-appointment-setter-cold-calling-mie-sal",
+          "title": "B2B Sales Development Representative (SDR) / Appointment Setter - Cold Calling",
+          "company": "MIE Sales",
+          "area": "Vendas • Desenvolvimento de Negócios",
+          "description": "Como B2B Sales Development Representative (SDR) da MIE Sales, você realizará chamadas frias em alta volume para empresas dos EUA, qualificará prospects e agendará reuniões para os clientes.",
+          "responsibilities": [
+            "Realizar chamadas outbound B2B de alto volume para o mercado dos EUA.",
+            "Qualificar leads conforme requisitos da campanha e agendar reuniões.",
+            "Manter registros precisos de chamadas, prospects e detalhes de agendamentos."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/mie-sales/jobs/b2b-sales-development-representative-sdr-appointment-setter-cold-calling",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Online Course: Business Development & B2B Sales Masterclass from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-business-development-b2b-404203"
+            },
+            {
+              "title": "Online Course: Business Development & B2B Sales for Startups- Sales Valley from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-businessdevelopment-b2b-sales-for-startups-sales-valley-42050"
+            }
+          ]
+        },
+        {
+          "slug": "customer-support-specialist-hospitality-german-english-everhelp",
+          "title": "Customer Support Specialist (Hospitality) German, English",
+          "company": "Everhelp",
+          "area": "Atendimento ao Cliente • Hospitalidade",
+          "description": "Como Customer Support Specialist (Hospitality) na Everhelp, você atenderá hóspedes em inglês e alemão via múltiplos canais, resolvendo dúvidas de reserva e garantindo uma experiência excepcional.",
+          "responsibilities": [
+            "Atender hóspedes por telefone, e‑mail, chat e WhatsApp.",
+            "Resolver dúvidas de reservas, alterações e problemas de hospedagem.",
+            "Manter registro de interações e garantir satisfação do cliente."
+          ],
+          "tags": [
+            "Atendimento"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Introduction to Hospitality Management in the 21st Century | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/introduction-to-hospitality-management-in-the-21st-century"
+            },
+            {
+              "title": "Customer Service, Customer Support, Customer Experience | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/specializations/customer-service"
+            }
+          ]
+        },
+        {
+          "slug": "native-canadian-english-speakers-remote-freelance-project-deccan-ai",
+          "title": "Native Canadian English Speakers - Remote Freelance Project",
+          "company": "Deccan AI",
+          "area": "",
+          "description": "Como avaliador de IA para a Deccan AI, você testará o agente Gemini em dispositivos móveis, executando tarefas multi‑passo e avaliando precisão, fluência e adequação ao inglês canadense.",
+          "responsibilities": [
+            "Executar tarefas diárias e multi‑passo usando o agente IA em mobile.",
+            "Avaliar precisão, qualidade de respostas e adequação ao inglês canadense.",
+            "Identificar e relatar inconsistências funcionais e de linguagem."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
+          "featured": false,
+          "courses": []
+        },
+        {
+          "slug": "ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health",
+          "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+          "company": "Syneos Health",
+          "area": "Saúde • Farmacêutica",
+          "description": "Oportunidade remota para atuar como RA Regulatory Lead (Regulatory Consultant in Argentina) na Syneos Health, na área de Saúde. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "RA Regulatory Lead (Regulatory Consultant in Argentina)",
+            "Discover what your 25,000 future colleagues already know:",
+            "Experienced Regulatory Lead overseeing and delivering lifecycle maintenance regulatory submissions for a rare disease portfolio for EU & ROW"
+          ],
+          "tags": [
+            "Liderança",
+            "Saúde"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-17",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
+          "featured": false,
+          "courses": []
+        },
+        {
+          "slug": "senior-frontend-engineer-react-finstrat-management",
+          "title": "Senior Frontend Engineer (React",
+          "company": "FinStrat Management",
+          "area": "Tecnologia • Desenvolvimento",
+          "description": "Oportunidade remota para atuar como Senior Frontend Engineer (React na FinStrat Management, na área de Desenvolvimento. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.",
+            "Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.",
+            "Build interactive dashboards, chart-heavy interfaces, and financial data visualizations."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-17",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Free Video: React & TypeScript - Course for Beginners from freeCodeCamp | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/freecodecamp-react-typescript-course-for-beginners-104875"
+            },
+            {
+              "title": "Online Course: React & TypeScript - The Practical Guide from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-react-typescript-the-practical-guide-288572"
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "edition_date": "2026-12-17",
+      "found": 31,
+      "jobs": [
+        {
+          "slug": "account-executive-saas-b2b-keepgo",
+          "title": "Account Executive (SaaS, B2B)",
+          "company": "Keepgo",
+          "area": "Vendas • SaaS",
+          "description": "Responsável por impulsionar a receita das soluções B2B da Keepgo, vendendo produtos SaaS de conectividade móvel a novos clientes corporativos.",
+          "responsibilities": [
+            "Prospectar e qualificar clientes corporativos para as soluções SaaS da Keepgo.",
+            "Conduzir negociações e fechar contratos acima de US$20 mil anuais.",
+            "Gerenciar relacionamento pós‑venda para assegurar retenção e satisfação."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/keepgo/jobs/account-executive-saas-b2b",
+          "featured": true,
+          "courses": [
+            {
+              "title": "GenAI for Account Executives | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/genai-for-account-executives"
+            },
+            {
+              "title": "Online Course: Strategic Selling and Account Management from LearnQuest | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/strategic-selling-and-account-management-514921"
+            }
+          ]
+        },
+        {
+          "slug": "native-canadian-french-speakers-remote-freelance-project-deccan-ai",
+          "title": "Native Canadian French Speakers - Remote Freelance Project",
+          "company": "Deccan AI",
+          "area": "",
+          "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em francês canadense, focando em precisão, fluência e adequação cultural.",
+          "responsibilities": [
+            "Executar tarefas multi‑passo usando o agente Gemini em apps mobile.",
+            "Avaliar precisão, fluência e adequação cultural das respostas em francês canadense.",
+            "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Online Course: French Language Course: Learn French/ Speak it like Natives from Udemy | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-french-language-course-learn-french-442764"
+            }
+          ]
+        },
+        {
+          "slug": "native-us-english-speakers-remote-freelance-project-deccan-ai",
+          "title": "Native US English Speakers - Remote Freelance Project",
+          "company": "Deccan AI",
+          "area": "",
+          "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em inglês dos EUA, garantindo precisão, naturalidade e adequação cultural.",
+          "responsibilities": [
+            "Executar tarefas multi‑passo usando o agente Gemini em apps mobile.",
+            "Avaliar precisão, fluência e adequação cultural das respostas em inglês dos EUA.",
+            "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Online Course: Build Your Business English Skills as a Non-Native Speaker from LinkedIn Learning | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/linkedin-learning-build-your-business-english-skills-as-a-non-native-speaker-302009"
+            },
+            {
+              "title": "Online Course: Small Talk for Non-Native English Speakers from LinkedIn Learning | Class Central",
+              "provider": "Class Central",
+              "url": "https://classcentral.com/course/linkedin-learning-small-talk-for-non-native-english-speakers-301581"
+            }
+          ]
+        },
+        {
+          "slug": "matchmaker-remote-settled-love",
+          "title": "Matchmaker (Remote)",
+          "company": "Settled Love",
+          "area": "",
+          "description": "Conectar membros da Settled Love, identificando combinações compatíveis para encontros presenciais, sem uso de aplicativos de namoro, proporcionando experiências reais de conexão.",
+          "responsibilities": [
+            "Analisar perfis e preferências dos membros para sugerir combinações adequadas.",
+            "Facilitar a comunicação inicial entre os matches e organizar os encontros.",
+            "Coletar feedback dos encontros para aprimorar o processo de matchmaking."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-17",
+          "apply_url": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Free Video: Tutorial and Demo for Game Server Hosting - Multiplay - and Matchmaker - Unity from Unity | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/youtube-step-by-step-tutorial-and-demo-for-game-server-hosting-multiplay-and-matchmaker-unity-135430"
+            }
+          ]
+        },
+        {
+          "slug": "senior-back-end-engineer-net-azure-creative-media-social-dr-truelogic",
+          "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
+          "company": "Truelogic",
+          "area": "Tecnologia • Backend",
+          "description": "Desenvolver e manter serviços backend em .NET e Azure para cliente de agência criativa, assegurando escalabilidade, segurança e alta qualidade nas entregas.",
+          "responsibilities": [
+            "Projetar, implementar e testar APIs e serviços backend em .NET/Azure.",
+            "Aplicar boas práticas de segurança e otimização de desempenho na nuvem.",
+            "Colaborar com equipes de frontend e produto para entregas integradas."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-17",
+          "apply_url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Online Course: Building Cross-platform Mobile Apps in C\\# with Xamarin and Azure from Pluralsight | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/pluralsight-building-cross-platform-mobile-apps-c-51713"
+            },
+            {
+              "title": "Online Course: Microsoft Azure - Essentials from EDUCBA | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-microsoft-azure---essentials-467721"
+            }
+          ]
+        },
+        {
+          "slug": "senior-systems-administrator-consensys",
+          "title": "Senior Systems Administrator",
+          "company": "Consensys",
+          "area": "Tecnologia • Infraestrutura",
+          "description": "Administrar a infraestrutura que sustenta a plataforma MetaMask, garantindo disponibilidade, segurança e desempenho em escala para suportar a operação de dinheiro aberto.",
+          "responsibilities": [
+            "Gerenciar servidores, redes e serviços críticos em ambiente cloud.",
+            "Monitorar performance e responder a incidentes em tempo real.",
+            "Implementar patches, backups e procedimentos de recuperação de desastres."
+          ],
+          "tags": [
+            "Sênior",
+            "Tecnologia"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-17",
+          "apply_url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Free Course: Architecting on AWS - Online Course Supplement \\(繁體中文\\) from Amazon Web Services | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/architecting-on-aws-online-course-supplement-fan-ti-zhong-wen-422103"
+            },
+            {
+              "title": "Online Course: Intro to AWS from Cybrary | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/cybrary-intro-to-aws-99223"
+            }
+          ]
+        },
+        {
+          "slug": "product-engineer-ai-driven-ae-studio",
+          "title": "Product Engineer (AI Driven)",
+          "company": "AE Studio",
+          "area": "Tecnologia • Inteligência Artificial",
+          "description": "Oportunidade remota para atuar como Product Engineer (AI Driven) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "AE Studio is a development, data science, and design studio that works closely with founders and executives to create custom software and machine learning solut",
+            "Design and ship end-to-end applications from prototype to production across frontend, backend, and cloud.",
+            "Build clean, scalable APIs and services and integrate AI models where they create real value."
+          ],
+          "tags": [
+            "Inteligência",
+            "Artificial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-17",
+          "apply_url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Free Course: Data Science: Building Machine Learning Models from Harvard University | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/machine-learning-harvard-university-data-science-10353"
+            },
+            {
+              "title": "Online Course: Code Free Data Science from University of California, San Diego | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-code-free-data-science-13380"
+            }
+          ]
+        },
+        {
+          "slug": "applied-ai-data-scientist-brazil-ae-studio",
+          "title": "Applied AI Data Scientist (Brazil)",
+          "company": "AE Studio",
+          "area": "Tecnologia • Inteligência Artificial",
+          "description": "Oportunidade remota para atuar como Applied AI Data Scientist (Brazil) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "We want problem-solvers who are adaptable, collaborative, and excited to push boundaries. If this sounds like you, let’s talk.",
+            "Experience with LLM lifecycle: prompt design/engineering, prompting techniques (RAG, few-shot, CoT, etc.), vector databases, multimodality, fine-tuning, and eva",
+            "Proven data science experience : You’ve been a key contributor to impactful projects and know how to deliver results with real-life outcomes."
+          ],
+          "tags": [
+            "Inteligência",
+            "Artificial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-17",
+          "apply_url": "https://jobicy.com/jobs/162673-applied-ai-data-scientist-brazil",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Python for Data Science & AI: Hands-On Development | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai"
+            },
+            {
+              "title": "Online Course: Python for Data Science Course Online \\(Self-Paced\\) from Noble Desktop | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/noble-desktop-python-for-data-science-course-online-self-paced-442605"
+            }
+          ]
+        },
+        {
+          "slug": "data-ctr-operations-support-unisys",
+          "title": "Data Ctr Operations Support",
+          "company": "Unisys",
+          "area": "Tecnologia • Dados",
+          "description": "Oportunidade remota para atuar como Data Ctr Operations Support na Unisys, na área de Dados e BI. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "What success looks like in this role:",
+            "â€¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment.",
+            "â€¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner."
+          ],
+          "tags": [
+            "Dados",
+            "e",
+            "BI"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-16",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
+          "featured": false,
+          "courses": [
+            {
+              "title": "AWS Data Center Foundations | Coursera",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/aws-data-center-foundations"
+            },
+            {
+              "title": "Online Course: Data Preparation and Processing Fundamentals from Coursera | Class Central",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-data-preparation-processing-fundamentals-601504"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

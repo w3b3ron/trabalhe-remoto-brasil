@@ -32,7 +32,14 @@
           "provider": "Coursera",
           "url": "https://www.coursera.org/learn/iosswift"
         }
-      ]
+      ],
+      "company_about": {
+        "text": "A Housecall Pro oferece uma plataforma SaaS para empresas de serviços residenciais, como climatização, encanamento, elétrica e limpeza. A ferramenta reúne agendamento, despacho de equipes, orçamentos, faturas e pagamentos. Segundo a empresa, ela atende mais de 45 mil negócios desse setor.",
+        "sector": "Software para serviços residenciais",
+        "website": "https://www.housecallpro.com/",
+        "source_url": "https://www.housecallpro.com/about/",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "renewals-manager-latam-gitlab",
@@ -53,7 +60,13 @@
       "published_at": "2026-12-19",
       "apply_url": "https://jobicy.com/jobs/163189-renewals-manager-latam",
       "featured": false,
-      "courses": []
+      "courses": [],
+      "company_about": {
+        "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
+        "sector": "Software DevSecOps",
+        "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
+        "source_label": "Fonte: documento da empresa na SEC"
+      }
     },
     {
       "slug": "operations-specialist-fresh-prints",
@@ -84,7 +97,14 @@
           "provider": "Class Central · Microsoft",
           "url": "https://www.classcentral.com/course/great-learning-excel-for-beginners-492424"
         }
-      ]
+      ],
+      "company_about": {
+        "text": "A Fresh Prints produz vestuário e brindes personalizados, com foco em fraternidades, sororidades e clubes universitários nos Estados Unidos. A empresa diz trabalhar com mais de 260 campi e oferecer uma ferramenta online de design para os clientes criarem suas peças.",
+        "sector": "Vestuário personalizado",
+        "website": "https://www.freshprints.com/help-center",
+        "source_url": "https://www.freshprints.com/help-center",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "senior-performance-strategist-superside",
@@ -110,7 +130,14 @@
           "provider": "Class Central · Aalto University",
           "url": "https://www.classcentral.com/course/aalto-university-executive-education-introduction-to-performance-management-550526"
         }
-      ]
+      ],
+      "company_about": {
+        "text": "A Superside é uma agência criativa que atua como equipe de design sob demanda para marcas, em modelo de assinatura. Oferece serviços como design, vídeo, anúncios e apresentações, com fluxos de trabalho apoiados por IA. A empresa afirma atender mais de 400 marcas globais.",
+        "sector": "Serviços criativos e design",
+        "website": "https://www.superside.com/vs-freelancers",
+        "source_url": "https://www.superside.com/vs-freelancers",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "netsuite-functional-consultant-owow",
@@ -160,7 +187,14 @@
       "published_at": "2026-12-18",
       "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams",
       "featured": false,
-      "courses": []
+      "courses": [],
+      "company_about": {
+        "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
+        "sector": "Tecnologia jurídica (legal tech)",
+        "website": "https://wansom.ai",
+        "source_url": "https://wansom.ai",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "senior-full-stack-engineer-next-js-typescript-wansom-ai",
@@ -192,7 +226,14 @@
           "provider": "Class Central · Programming with Mosh",
           "url": "https://www.classcentral.com/course/youtube-next-js-tutorial-for-beginners-nextjs-13-app-router-with-typescript-207206"
         }
-      ]
+      ],
+      "company_about": {
+        "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
+        "sector": "Tecnologia jurídica (legal tech)",
+        "website": "https://wansom.ai",
+        "source_url": "https://wansom.ai",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "ivalua-consultant-modali-consulting",
@@ -210,7 +251,14 @@
       "published_at": "2026-12-18",
       "apply_url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-consultant-6909880317",
       "featured": false,
-      "courses": []
+      "courses": [],
+      "company_about": {
+        "text": "A Modali Consulting é uma consultoria de tecnologia, compras (procurement) e estratégia. É parceira da Ivalua desde 2023 e implementa soluções source-to-pay, além de atuar com cadeia de suprimentos, análise de dados e machine learning.",
+        "sector": "Consultoria de tecnologia e procurement",
+        "website": "https://www.modali.com/services/ivalua",
+        "source_url": "https://www.ivalua.com/partners/modali-consulting/",
+        "source_label": "Fonte: página de parceiro da Ivalua"
+      }
     },
     {
       "slug": "licensing-coordinator-contractor-duolingo",
@@ -236,7 +284,14 @@
           "provider": "Coursera",
           "url": "https://www.coursera.org/learn/ip-law-basics-protecting-licensing-tech-assets"
         }
-      ]
+      ],
+      "company_about": {
+        "text": "O Duolingo é uma empresa de educação cuja missão declarada é desenvolver a melhor educação do mundo e torná-la universalmente disponível. É conhecido pelo aplicativo de aprendizado de idiomas e também oferece o Duolingo English Test, exame de proficiência em inglês.",
+        "sector": "Educação / aprendizado de idiomas",
+        "website": "https://about.duolingo.com/",
+        "source_url": "https://about.duolingo.com/",
+        "source_label": "Fonte: site da empresa"
+      }
     },
     {
       "slug": "head-of-marketing-communications-garden3d",
@@ -257,7 +312,14 @@
       "published_at": "2026-12-17",
       "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
       "featured": false,
-      "courses": []
+      "courses": [],
+      "company_about": {
+        "text": "A garden3d se descreve como um coletivo criativo de propriedade dos trabalhadores. Reúne estúdios como XXIX (marca e identidade), Manhattan Hydraulics (design de software) e Sanctuary Computer (desenvolvimento de software), além de iniciativas de comunidade.",
+        "sector": "Coletivo criativo — design e software",
+        "website": "https://www.garden3d.net/how-garden3d-works/",
+        "source_url": "https://www.garden3d.net/how-garden3d-works/",
+        "source_label": "Fonte: site da empresa"
+      }
     }
   ]
 }
