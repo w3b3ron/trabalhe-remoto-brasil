@@ -1,25 +1,32 @@
 import Link from 'next/link';
 import type { Job } from '@/types';
-import { experienceLabel, formatPublished, formatSalary } from '@/lib/job-format';
+import { experienceLabel, formatDay, salaryLabel } from '@/lib/job-format';
 
 interface JobRowProps {
   job: Job;
 }
 
 /**
- * Vaga em formato horizontal (lista). Três linhas:
- *   Empresa - Título (Salário)
- *   Contrato - Senioridade - Modalidade
- *   Publicada em - há 2 dias
- * A linha inteira é um link para a página da vaga. Campos ausentes são omitidos.
+ * Vaga em formato horizontal (lista única da home). Três linhas:
+ *   Empresa - Título (Salário, só quando informado)
+ *   Área · Fonte: X
+ *   Publicada em DD/MM/AAAA (data da edição em que a vaga entrou no site)
+ * A linha inteira é um link para a página da vaga. Campos ausentes são
+ * omitidos — salário não informado não aparece aqui (fica na página da
+ * vaga), conforme pedido do Weber em 19/12/2026.
  */
 export function JobRow({ job }: JobRowProps) {
   const company = job.company?.name ?? 'Empresa não informada';
-  const meta = [job.contract_type, experienceLabel(job.experience_level), job.location]
-    .filter(Boolean)
-    .join(' - ');
-  const published = formatPublished(job.published_at);
-  const salary = formatSalary(job.salary_min, job.salary_max, job.salary_currency);
+  const meta =
+    [job.area, job.source_site ? `Fonte: ${job.source_site}` : null]
+      .filter(Boolean)
+      .join(' · ') ||
+    [job.contract_type, experienceLabel(job.experience_level), job.location]
+      .filter(Boolean)
+      .join(' - ');
+  // created_at carrega a data da edição (ver services/edition.ts).
+  const published = formatDay(job.created_at);
+  const salary = salaryLabel(job.salary_min, job.salary_max, job.salary_currency);
 
   return (
     <Link
@@ -30,20 +37,22 @@ export function JobRow({ job }: JobRowProps) {
         <span className="block text-base leading-snug">
           <span className="font-semibold text-neutral-600 dark:text-neutral-400">{company}</span>
           {' - '}
-          <span className="font-bold">{job.title}</span>{' '}
-          <span className="whitespace-nowrap font-semibold text-brand-green dark:text-brand-mint">
-            ({salary})
-          </span>
+          <span className="font-bold">{job.title}</span>
+          {salary && (
+            <>
+              {' '}
+              <span className="whitespace-nowrap font-semibold text-brand-green dark:text-brand-mint">
+                ({salary})
+              </span>
+            </>
+          )}
         </span>
         {meta && (
           <span className="block text-sm text-neutral-600 dark:text-neutral-300">{meta}</span>
         )}
         {published && (
-          <span
-            className="block text-sm text-neutral-500 dark:text-neutral-400"
-            suppressHydrationWarning
-          >
-            Publicada em - {published}
+          <span className="block text-sm text-neutral-500 dark:text-neutral-400">
+            Publicada em {published}
           </span>
         )}
       </span>
