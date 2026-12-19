@@ -8,7 +8,7 @@ import {
   incrementViewsCount,
 } from '@/services/jobs';
 import { JobDetail } from '@/components/jobs/JobDetail';
-import { editionCoursesBySlug } from '@/services/edition';
+import { editionCoursesBySlug, editionSlugs } from '@/services/edition';
 import type { Job } from '@/types';
 
 interface Props {
@@ -18,6 +18,11 @@ interface Props {
 const SITE_URL = process.env.NEXT_PUBLIC_SITE_URL ?? 'http://localhost:3000';
 
 export const revalidate = 300; // ISR: revalida a cada 5 min
+
+/** Páginas de todas as vagas retidas (hoje + últimos 7 dias). */
+export function generateStaticParams() {
+  return editionSlugs().map((slug) => ({ slug }));
+}
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const { slug } = await params;
