@@ -10,6 +10,8 @@ export interface Company {
   website: string | null;
   // Opcionais (migration docs/migrations/2026-11-job-details.sql)
   about?: string | null;
+  about_source_url?: string | null;
+  about_source_label?: string | null;
   sector?: string | null;
   size?: string | null;
   headquarters?: string | null;
