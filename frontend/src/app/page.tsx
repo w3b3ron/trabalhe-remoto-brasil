@@ -1,6 +1,11 @@
 import type { Metadata } from 'next';
 import { fetchJobs } from '@/services/jobs';
-import { editionDate, editionFound } from '@/services/edition';
+import {
+  editionDate,
+  editionFound,
+  editionJobsByDate,
+  previousEditionDates,
+} from '@/services/edition';
 import { Hero } from '@/components/home/Hero';
 import { JobList } from '@/components/jobs/JobList';
 import type { Job } from '@/types';
@@ -58,6 +63,15 @@ export default async function Page({
 
   const hasFilters = Boolean(sp.q || sp.contract || sp.level || tags.length);
 
+  // Sem busca/filtro: hoje em destaque + edições dos últimos dias (retenção
+  // de 7 dias). Com busca/filtro, a lista única cobre todo o conjunto retido.
+  const todayJobs = hasFilters ? jobs : editionJobsByDate(editionDate);
+  const previousEditions = hasFilters
+    ? []
+    : previousEditionDates
+        .map((date) => ({ date, jobs: editionJobsByDate(date) }))
+        .filter((e) => e.jobs.length > 0);
+
   return (
     <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8">
       <Hero
@@ -82,10 +96,33 @@ export default async function Page({
       <JobList
         // key: a cada nova busca, o estado da lista ("ver todas") é recriado.
         key={`${sp.q ?? ''}|${sp.contract ?? ''}|${sp.level ?? ''}`}
-        jobs={jobs}
+        jobs={todayJobs}
         query={sp.q}
         hasFilters={hasFilters}
       />
+
+      {previousEditions.length > 0 && (
+        <section className="mt-14">
+          <h2 className="text-2xl font-bold text-text-primary-light">
+            Vagas dos últimos dias
+          </h2>
+          <p className="mt-1 text-text-primary-light/70">
+            As edições anteriores ficam no site por 7 dias. Confirme no
+            anúncio original se a vaga ainda está aberta antes de se
+            candidatar.
+          </p>
+          {previousEditions.map((edition) => (
+            <div key={edition.date} className="mt-10">
+              <h3 className="text-xl font-bold text-text-primary-light">
+                Edição de {edition.date.split('-').reverse().join('/')} —{' '}
+                {edition.jobs.length}{' '}
+                {edition.jobs.length === 1 ? 'vaga' : 'vagas'}
+              </h3>
+              <JobList jobs={edition.jobs} />
+            </div>
+          ))}
+        </section>
+      )}
     </div>
   );
 }
