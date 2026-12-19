@@ -14,12 +14,17 @@ export function experienceLabel(level: string | null | undefined): string | null
   return EXPERIENCE_LABELS[level] ?? level;
 }
 
-export function formatSalary(
+/**
+ * Salário informado, ou null quando o anúncio não informa.
+ * Na home, null = omitir (Weber, 19/12/2026); a página da vaga
+ * usa formatSalary, que mantém o texto "não informado".
+ */
+export function salaryLabel(
   min: number | null,
   max: number | null,
   currency: string
-): string {
-  if (!min && !max) return 'Salário não informado no anúncio';
+): string | null {
+  if (!min && !max) return null;
   const fmt = (v: number) =>
     new Intl.NumberFormat('pt-BR', {
       style: 'currency',
@@ -30,7 +35,15 @@ export function formatSalary(
   if (min && max) return `${fmt(min)} – ${fmt(max)}`;
   if (min) return `a partir de ${fmt(min)}`;
   if (max) return `até ${fmt(max)}`;
-  return 'Salário não informado no anúncio';
+  return null;
+}
+
+export function formatSalary(
+  min: number | null,
+  max: number | null,
+  currency: string
+): string {
+  return salaryLabel(min, max, currency) ?? 'Salário não informado no anúncio';
 }
 
 /** Data relativa em pt-BR ("hoje", "há 3 dias"...). null se não houver data válida. */
@@ -49,6 +62,20 @@ export function formatPublished(iso?: string | null): string | null {
   }
   const years = Math.floor(days / 365);
   return `há ${years} ${years === 1 ? 'ano' : 'anos'}`;
+}
+
+/**
+ * Data de um dia (AAAA-MM-DD) em DD/MM/AAAA, sem deslocamento de fuso:
+ * "2026-12-19" é o dia 19 em qualquer fuso (new Date + America/Sao_Paulo
+ * voltaria para 18/12). Para timestamps completos, cai em formatDate.
+ */
+export function formatDay(iso?: string | null): string | null {
+  if (!iso) return null;
+  const day = iso.slice(0, 10);
+  if (/^\d{4}-\d{2}-\d{2}$/.test(day)) {
+    return day.split('-').reverse().join('/');
+  }
+  return formatDate(iso);
 }
 
 /** Data completa em pt-BR (ex.: 02/11/2026). null se não houver data válida. */
