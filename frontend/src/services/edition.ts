@@ -90,6 +90,12 @@ export const previousEditionDates: string[] = EDITIONS.slice(1).map(
   (e) => e.edition_date
 );
 
+/** Total de vagas retidas na janela de 7 dias (hoje + dias anteriores). */
+export const retainedJobsCount: number = EDITIONS.reduce(
+  (sum, e) => sum + e.jobs.length,
+  0
+);
+
 function toJob(j: EditionJob, edition_date: string): Job {
   const about = j.company_about;
   return {
@@ -106,6 +112,7 @@ function toJob(j: EditionJob, edition_date: string): Job {
     salary_currency: 'BRL',
     apply_url: j.apply_url,
     tags: j.tags ?? [],
+    area: j.area?.trim() ? j.area : null,
     responsibilities: j.responsibilities ?? null,
     benefits: null,
     is_featured: Boolean(j.featured),
