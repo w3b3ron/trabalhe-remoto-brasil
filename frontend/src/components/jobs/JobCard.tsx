@@ -3,8 +3,8 @@ import type { Job } from '@/types';
 import {
   companyFacts,
   experienceLabel,
-  formatPublished,
-  formatSalary,
+  formatDay,
+  salaryLabel,
   websiteHost,
 } from '@/lib/job-format';
 import { CompanyLogo } from './CompanyLogo';
@@ -27,14 +27,17 @@ export function JobCard({ job }: JobCardProps) {
   const tags = job.tags ?? [];
   const visibleTags = tags.slice(0, MAX_TAGS);
   const hiddenTags = tags.length - visibleTags.length;
-  const published = formatPublished(job.published_at);
+  // created_at carrega a data da edição em que a vaga entrou no site.
+  const published = formatDay(job.created_at);
   const host = websiteHost(company?.website);
   const facts = companyFacts(company);
+  // Salário só aparece quando informado; "não informado" fica na página da vaga.
+  const salary = salaryLabel(job.salary_min, job.salary_max, job.salary_currency);
 
   const details = [
     { label: 'Contrato', value: job.contract_type },
     { label: 'Senioridade', value: level },
-    { label: 'Modalidade', value: job.location },
+    { label: 'Fonte', value: job.source_site },
     { label: 'Publicada em', value: published },
   ].filter((d) => Boolean(d.value));
 
@@ -60,10 +63,15 @@ export function JobCard({ job }: JobCardProps) {
         )}
       </div>
 
-      {/* Título */}
-      <h3 className="line-clamp-2 text-[21px] font-bold leading-tight tracking-tight">
-        {job.title}
-      </h3>
+      {/* Título e área */}
+      <div>
+        <h3 className="line-clamp-2 text-[21px] font-bold leading-tight tracking-tight">
+          {job.title}
+        </h3>
+        {job.area && (
+          <p className="mt-1.5 text-sm font-semibold text-brand-mint">{job.area}</p>
+        )}
+      </div>
 
       {/* Chips principais */}
       <div className="flex flex-wrap gap-2">
@@ -161,11 +169,11 @@ export function JobCard({ job }: JobCardProps) {
         </div>
       )}
 
-      {/* Rodapé: salário e ações */}
+      {/* Rodapé: salário (só quando informado) e ações */}
       <div className="mt-auto space-y-3 border-t border-white/10 pt-4">
-        <p className="text-[17px] font-extrabold tracking-tight">
-          {formatSalary(job.salary_min, job.salary_max, job.salary_currency)}
-        </p>
+        {salary && (
+          <p className="text-[17px] font-extrabold tracking-tight">{salary}</p>
+        )}
         <div className="flex items-center gap-2">
           <SaveJobButton jobId={job.id} jobTitle={job.title} />
           <Link
