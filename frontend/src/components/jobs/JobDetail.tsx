@@ -47,7 +47,7 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
     { label: 'Sede', value: company?.headquarters },
   ].filter((f) => Boolean(f.value));
   const host = websiteHost(company?.website);
-  const showCompany = Boolean(company?.about) || facts.length > 0 || Boolean(host);
+  const showCompany = Boolean(company?.about) || facts.length > 0 || Boolean(host) || Boolean(job.source_site);
 
   const sidebarDetails = [
     { label: 'Contrato', value: job.contract_type },
@@ -181,9 +181,37 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
                 />
                 <h2 className={H2}>Sobre a {companyName}</h2>
               </div>
-              {company?.about && (
-                <p className="whitespace-pre-line text-base leading-[1.65] text-neutral-700 dark:text-neutral-300">
-                  {company.about}
+              {company?.about ? (
+                <div className="space-y-2">
+                  <p className="whitespace-pre-line text-base leading-[1.65] text-neutral-700 dark:text-neutral-300">
+                    {company.about}
+                  </p>
+                  {company.about_source_url && (
+                    <p className="text-sm text-neutral-500 dark:text-neutral-400">
+                      <a
+                        href={company.about_source_url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-brand-green hover:underline dark:text-brand-mint"
+                      >
+                        {company.about_source_label ?? 'Fonte'} ↗
+                      </a>
+                    </p>
+                  )}
+                </div>
+              ) : (
+                <p className="text-base leading-[1.65] text-neutral-700 dark:text-neutral-300">
+                  Ainda não temos informações públicas confirmadas sobre a{' '}
+                  {companyName}. Para conhecer a empresa, veja o{' '}
+                  <a
+                    href={job.apply_url}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="font-semibold text-brand-green hover:underline dark:text-brand-mint"
+                  >
+                    anúncio original da vaga ↗
+                  </a>
+                  .
                 </p>
               )}
               {facts.length > 0 && (
