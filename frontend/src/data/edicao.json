@@ -1,325 +1,171 @@
 {
-  "edition_date": "2026-12-19",
-  "found": 36,
+  "edition_date": "2026-12-20",
+  "found": 14,
   "jobs": [
     {
-      "slug": "senior-ios-software-engineer-brazil-housecall-pro",
-      "title": "Senior iOS Software Engineer - Brazil",
-      "company": "Housecall Pro",
-      "area": "Tecnologia • Desenvolvimento Mobile",
-      "description": "Desenvolve aplicativos iOS que ajudam profissionais de serviços domésticos a otimizar suas operações, economizando tempo e melhorando a qualidade de vida.",
-      "responsibilities": [
-        "Desenvolver e manter apps iOS focados em fluxos de trabalho de serviços residenciais.",
-        "Colaborar com equipes globais para criar soluções escaláveis e de alta qualidade.",
-        "Participar de revisões de código e garantir boas práticas de desenvolvimento."
-      ],
-      "tags": [
-        "Sênior",
-        "Desenvolvimento"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-19",
-      "apply_url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
+      "apply_url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
+      "area": "Atendimento • Interpretação",
+      "company": "Language Services Associates",
+      "company_about": {
+        "sector": "Serviços de interpretação e tradução",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://lsa.inc/what-we-do/",
+        "text": "A Language Services Associates (LSA) conecta organizações a intérpretes qualificados em centenas de idiomas, com atendimento 24/7/365. Os serviços incluem interpretação por telefone, vídeo remoto, presencial, tradução e localização, além de soluções para telessaúde e língua de sinais americana (ASL).",
+        "website": "https://lsa.inc/"
+      },
+      "courses": [],
+      "description": "Interprete de áudio/vídeo em espanhol, atendendo chamadas sob demanda para facilitar a comunicação de falantes com domínio limitado de inglês em diversos contextos.",
       "featured": true,
-      "courses": [
-        {
-          "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
-          "provider": "Class Central · Udemy",
-          "url": "https://www.classcentral.com/course/udemy-ios-13-app-development-bootcamp-61182"
-        },
-        {
-          "title": "Toward the Future of iOS Development with Swift",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/iosswift"
-        }
-      ],
-      "company_about": {
-        "text": "A Housecall Pro oferece uma plataforma SaaS para empresas de serviços residenciais, como climatização, encanamento, elétrica e limpeza. A ferramenta reúne agendamento, despacho de equipes, orçamentos, faturas e pagamentos. Segundo a empresa, ela atende mais de 45 mil negócios desse setor.",
-        "sector": "Software para serviços residenciais",
-        "website": "https://www.housecallpro.com/",
-        "source_url": "https://www.housecallpro.com/about/",
-        "source_label": "Fonte: site da empresa"
-      }
-    },
-    {
-      "slug": "renewals-manager-latam-gitlab",
-      "title": "Renewals Manager - LATAM",
-      "company": "GitLab",
-      "area": "Negócios • Gestão de Contas",
-      "description": "Responsável por conduzir a renovação de contratos com clientes da América Latina, garantindo retenção e expansão de receita para a plataforma GitLab.",
+      "published_at": "2026-12-20",
       "responsibilities": [
-        "Gerenciar o ciclo completo de renovações de clientes LATAM.",
-        "Trabalhar junto a vendas e sucesso do cliente para identificar oportunidades de retenção.",
-        "Aplicar ferramentas de IA para otimizar processos de renovação."
+        "Realizar interpretação de áudio e vídeo em plataforma web.",
+        "Atender chamadas inbound de forma ágil, garantindo atendimento ao cliente.",
+        "Manter confidencialidade e seguir normas profissionais e de políticas internas."
       ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
+      "slug": "international-audio-video-remote-spanish-interpreter-language-services-associates",
       "source": "Jobicy",
-      "published_at": "2026-12-19",
-      "apply_url": "https://jobicy.com/jobs/163189-renewals-manager-latam",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
-        "sector": "Software DevSecOps",
-        "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
-        "source_label": "Fonte: documento da empresa na SEC"
-      }
-    },
-    {
-      "slug": "operations-specialist-fresh-prints",
-      "title": "Operations Specialist",
-      "company": "Fresh Prints",
-      "area": "Operações • Estratégia Operacional",
-      "description": "Coordena operações de implantação para clientes enterprise da Pavus, garantindo execução tática e comunicação eficaz entre equipes técnicas e clientes.",
-      "responsibilities": [
-        "Organizar processos operacionais durante a fase de implantação de clientes.",
-        "Facilitar a comunicação entre equipes de produto e clientes durante eventos de sourcing.",
-        "Apoiar a execução tática e o acompanhamento de métricas de implantação."
-      ],
-      "tags": [
-        "Administração"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-19",
-      "apply_url": "https://jobicy.com/jobs/163186-operations-specialist",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Excel for Beginners",
-          "provider": "Class Central · Davidson College",
-          "url": "https://www.classcentral.com/course/excel-davidson-college-excel-for-beginners-85794"
-        },
-        {
-          "title": "Excel for Beginners",
-          "provider": "Class Central · Microsoft",
-          "url": "https://www.classcentral.com/course/great-learning-excel-for-beginners-492424"
-        }
-      ],
-      "company_about": {
-        "text": "A Fresh Prints produz vestuário e brindes personalizados, com foco em fraternidades, sororidades e clubes universitários nos Estados Unidos. A empresa diz trabalhar com mais de 260 campi e oferecer uma ferramenta online de design para os clientes criarem suas peças.",
-        "sector": "Vestuário personalizado",
-        "website": "https://www.freshprints.com/help-center",
-        "source_url": "https://www.freshprints.com/help-center",
-        "source_label": "Fonte: site da empresa"
-      }
-    },
-    {
-      "slug": "senior-performance-strategist-superside",
-      "title": "Senior Performance Strategist",
-      "company": "Superside",
-      "area": "Marketing • Performance",
-      "description": "Define estratégias de performance para campanhas, usando dados para orientar criativos e otimizar resultados de marcas globais.",
-      "responsibilities": [
-        "Integrar dados de performance em briefings estratégicos.",
-        "Conduzir projetos focados em otimização e testes criativos.",
-        "Desenvolver roteiros de teste e métricas de medição para campanhas."
-      ],
-      "tags": [
-        "Sênior"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-19",
-      "apply_url": "https://jobicy.com/jobs/163177-senior-performance-strategist",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Introduction to Performance Management",
-          "provider": "Class Central · Aalto University",
-          "url": "https://www.classcentral.com/course/aalto-university-executive-education-introduction-to-performance-management-550526"
-        }
-      ],
-      "company_about": {
-        "text": "A Superside é uma agência criativa que atua como equipe de design sob demanda para marcas, em modelo de assinatura. Oferece serviços como design, vídeo, anúncios e apresentações, com fluxos de trabalho apoiados por IA. A empresa afirma atender mais de 400 marcas globais.",
-        "sector": "Serviços criativos e design",
-        "website": "https://www.superside.com/vs-freelancers",
-        "source_url": "https://www.superside.com/vs-freelancers",
-        "source_label": "Fonte: site da empresa"
-      }
-    },
-    {
-      "slug": "netsuite-functional-consultant-owow",
-      "title": "NetSuite Functional Consultant",
-      "company": "OWOW",
-      "area": "Tecnologia • ERP",
-      "description": "Consultor funcional de NetSuite que configura e aprimora a estrutura financeira de clientes, atuando em contabilidade e processos do ERP.",
-      "responsibilities": [
-        "Conduzir workshops de requisitos com equipes financeiras dos clientes.",
-        "Configurar GL, contas a pagar/receber e processos de fechamento contábil.",
-        "Migrar dados financeiros, treinar usuários e apoiar o go-live."
-      ],
       "tags": [],
-      "source": "Himalayas",
-      "published_at": "2026-12-18",
-      "apply_url": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-      "featured": false,
-      "courses": [
-        {
-          "title": "NetSuite for Consultants",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/packt-netsuite-for-consultants"
-        },
-        {
-          "title": "NetSuite ERP: The Ultimate Complete ERP Training Course 2026",
-          "provider": "Class Central · Udemy",
-          "url": "https://www.classcentral.com/course/udemy-netsuite-erp-fundamentals-535342"
-        }
-      ]
+      "title": "International Audio/Video Remote Spanish Interpreter"
     },
     {
-      "slug": "customer-success-manager-legal-teams-wansom-ai",
-      "title": "Customer Success Manager (Legal Teams)",
-      "company": "Wansom AI",
-      "area": "Negócios • Sucesso do Cliente",
-      "description": "Gerencia a adoção da plataforma Wansom AI por escritórios de advocacia e equipes jurídicas, garantindo valor rápido e renovação de contratos.",
-      "responsibilities": [
-        "Realizar onboarding, treinamentos e webinars para novos times jurídicos.",
-        "Monitorar a saúde das contas e antecipar riscos de churn.",
-        "Colaborar com vendas em renovações e transformar feedback em melhorias de produto."
-      ],
-      "tags": [
-        "Liderança",
-        "Atendimento"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-18",
-      "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams",
-      "featured": false,
-      "courses": [],
+      "apply_url": "https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience",
+      "area": "Tecnologia • Backend",
+      "company": "Wellhub",
       "company_about": {
-        "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
-        "sector": "Tecnologia jurídica (legal tech)",
-        "website": "https://wansom.ai",
-        "source_url": "https://wansom.ai",
-        "source_label": "Fonte: site da empresa"
-      }
-    },
-    {
-      "slug": "senior-full-stack-engineer-next-js-typescript-wansom-ai",
-      "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
-      "company": "Wansom AI",
-      "area": "Tecnologia • Desenvolvimento Full-Stack",
-      "description": "Desenvolve funcionalidades de ponta a ponta para a plataforma Wansom AI, usando Next.js, TypeScript e Postgres, integrando design e IA.",
+        "sector": "Bem-estar corporativo",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://wellhub.com/en-us/companies/how-it-works/",
+        "text": "A Wellhub é uma plataforma de bem-estar corporativo que conecta funcionários a opções de atividade física, mindfulness, nutrição e sono em uma única assinatura. Segundo a empresa, a rede global reúne mais de 120 mil academias e estúdios, além de aplicativos de bem-estar.",
+        "website": "https://wellhub.com/en-us/companies/how-it-works/"
+      },
+      "courses": [],
+      "description": "Desenvolve serviços backend que sustentam a experiência de identidade da plataforma Wellhub, assegurando escalabilidade, segurança e integração com demais áreas.",
+      "featured": false,
+      "published_at": "2026-12-20",
       "responsibilities": [
-        "Construir interfaces front-end em Next.js e integrar APIs.",
-        "Desenvolver e manter a camada de dados em Postgres.",
-        "Colaborar com produto, design e equipe de IA para entregar recursos confiáveis."
+        "Desenvolver APIs backend escaláveis para gerenciamento de identidade.",
+        "Colaborar com times de produto e frontend para integrar funcionalidades.",
+        "Garantir qualidade de código por meio de testes automatizados e revisões."
       ],
+      "slug": "senior-backend-software-engineer-identity-experience-wellhub",
+      "source": "Jobicy",
       "tags": [
         "Sênior",
         "Desenvolvimento"
       ],
-      "source": "Himalayas",
-      "published_at": "2026-12-18",
-      "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Full-Stack Next.js, TypeScript, and AWS Course",
-          "provider": "Class Central · freeCodeCamp",
-          "url": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-and-aws-course-code-a-quote-generator-188152"
-        },
-        {
-          "title": "Next.js Tutorial for Beginners - Nextjs 13 with TypeScript",
-          "provider": "Class Central · Programming with Mosh",
-          "url": "https://www.classcentral.com/course/youtube-next-js-tutorial-for-beginners-nextjs-13-app-router-with-typescript-207206"
-        }
-      ],
-      "company_about": {
-        "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
-        "sector": "Tecnologia jurídica (legal tech)",
-        "website": "https://wansom.ai",
-        "source_url": "https://wansom.ai",
-        "source_label": "Fonte: site da empresa"
-      }
+      "title": "Senior Backend Software Engineer | Identity Experience"
     },
     {
-      "slug": "ivalua-consultant-modali-consulting",
-      "title": "Ivalua Consultant",
-      "company": "Modali Consulting",
-      "area": "Tecnologia • Consultoria",
-      "description": "Consultor Ivalua que implementa soluções source-to-pay, configurando fluxos, integrando dados e apoiando clientes públicos e privados.",
-      "responsibilities": [
-        "Coletar requisitos e transformar em designs e especificações Ivalua.",
-        "Configurar workflows, permissões e processos de compra na plataforma.",
-        "Executar testes, migrações de dados e produzir documentação de usuário."
-      ],
-      "tags": [],
-      "source": "Himalayas",
-      "published_at": "2026-12-18",
-      "apply_url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-consultant-6909880317",
-      "featured": false,
+      "apply_url": "https://jobicy.com/jobs/163368-programs-manager-client-revenue-growth",
+      "area": "Negócios • Gestão de Programas",
+      "company": "Wellhub",
+      "company_about": {
+        "sector": "Bem-estar corporativo",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://wellhub.com/en-us/companies/how-it-works/",
+        "text": "A Wellhub é uma plataforma de bem-estar corporativo que conecta funcionários a opções de atividade física, mindfulness, nutrição e sono em uma única assinatura. Segundo a empresa, a rede global reúne mais de 120 mil academias e estúdios, além de aplicativos de bem-estar.",
+        "website": "https://wellhub.com/en-us/companies/how-it-works/"
+      },
       "courses": [],
-      "company_about": {
-        "text": "A Modali Consulting é uma consultoria de tecnologia, compras (procurement) e estratégia. É parceira da Ivalua desde 2023 e implementa soluções source-to-pay, além de atuar com cadeia de suprimentos, análise de dados e machine learning.",
-        "sector": "Consultoria de tecnologia e procurement",
-        "website": "https://www.modali.com/services/ivalua",
-        "source_url": "https://www.ivalua.com/partners/modali-consulting/",
-        "source_label": "Fonte: página de parceiro da Ivalua"
-      }
-    },
-    {
-      "slug": "licensing-coordinator-contractor-duolingo",
-      "title": "Licensing Coordinator (Contractor)",
-      "company": "Duolingo",
-      "area": "Negócios • Licenciamento",
-      "description": "Coordena o portfólio de licenças da marca Duolingo, gerenciando pipeline, onboarding de licenciados e fluxo de materiais criativos.",
-      "responsibilities": [
-        "Gerenciar o pipeline de licenciamento, acompanhando marcos e prazos.",
-        "Onboard de licenciados, fornecendo diretrizes de marca e ativos criativos.",
-        "Roteirizar submissões de produtos e amostras para revisão interna."
-      ],
-      "tags": [
-        "Gestão"
-      ],
-      "source": "Remote OK",
-      "published_at": "2026-12-18",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
+      "description": "Gerencia programas voltados ao crescimento de receita de clientes, atuando na função global de Revenue Growth e alinhando iniciativas locais e internacionais.",
       "featured": false,
-      "courses": [
-        {
-          "title": "IP Law Basics: Protecting & Licensing Tech Assets",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/ip-law-basics-protecting-licensing-tech-assets"
-        }
-      ],
-      "company_about": {
-        "text": "O Duolingo é uma empresa de educação cuja missão declarada é desenvolver a melhor educação do mundo e torná-la universalmente disponível. É conhecido pelo aplicativo de aprendizado de idiomas e também oferece o Duolingo English Test, exame de proficiência em inglês.",
-        "sector": "Educação / aprendizado de idiomas",
-        "website": "https://about.duolingo.com/",
-        "source_url": "https://about.duolingo.com/",
-        "source_label": "Fonte: site da empresa"
-      }
-    },
-    {
-      "slug": "head-of-marketing-communications-garden3d",
-      "title": "Head of Marketing & Communications",
-      "company": "garden3d",
-      "area": "Marketing • Comunicação",
-      "description": "Lidera a estratégia de marketing e comunicação da garden3d, contando a história da marca e ampliando sua presença global.",
+      "published_at": "2026-12-20",
       "responsibilities": [
-        "Definir e executar a estratégia de marketing e comunicação da empresa.",
-        "Gerenciar canais digitais e campanhas para promover projetos e parceiros.",
-        "Liderar equipe criativa, alinhando mensagens com os valores da comunidade."
+        "Gerenciar e escalar programas de crescimento de receita para clientes.",
+        "Coordenar iniciativas globais de revenue com equipes locais.",
+        "Analisar métricas de desempenho e otimizar processos de entrega."
       ],
+      "slug": "programs-manager-client-revenue-growth-wellhub",
+      "source": "Jobicy",
       "tags": [
         "Liderança",
         "Marketing"
       ],
-      "source": "Remote OK",
-      "published_at": "2026-12-17",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
-      "featured": false,
-      "courses": [],
+      "title": "Programs Manager - Client Revenue Growth"
+    },
+    {
+      "apply_url": "https://jobicy.com/jobs/163363-regional-sales-account-manager",
+      "area": "Vendas • Governo",
+      "company": "FreeBalance",
       "company_about": {
-        "text": "A garden3d se descreve como um coletivo criativo de propriedade dos trabalhadores. Reúne estúdios como XXIX (marca e identidade), Manhattan Hydraulics (design de software) e Sanctuary Computer (desenvolvimento de software), além de iniciativas de comunidade.",
-        "sector": "Coletivo criativo — design e software",
-        "website": "https://www.garden3d.net/how-garden3d-works/",
-        "source_url": "https://www.garden3d.net/how-garden3d-works/",
-        "source_label": "Fonte: site da empresa"
-      }
+        "sector": "Software de gestão financeira pública",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://www.freebalance.com/en/about",
+        "text": "A FreeBalance trabalha exclusivamente com governos em gestão das finanças públicas (PFM). Seu produto, o FreeBalance Accountability Suite, é um sistema modular de gestão financeira para orçamento, contabilidade, despesas e receitas do setor público.",
+        "website": "https://www.freebalance.com/en"
+      },
+      "courses": [],
+      "description": "Responsável por desenvolver novos negócios e vendas no setor público da América Latina, além de expandir contas existentes e fortalecer a presença da empresa no mercado governamental.",
+      "featured": false,
+      "published_at": "2026-12-20",
+      "responsibilities": [
+        "Prospectar e fechar oportunidades de negócio no setor público latino-americano.",
+        "Conduzir apresentações de vendas e elaborar propostas comerciais.",
+        "Gerenciar relacionamento com clientes e registrar atividades no CRM."
+      ],
+      "slug": "regional-sales-account-manager-freebalance",
+      "source": "Jobicy",
+      "tags": [
+        "Liderança",
+        "Comercial"
+      ],
+      "title": "Regional Sales Account Manager"
+    },
+    {
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
+      "area": "Suporte Técnico • Liderança",
+      "company": "Cloudbeds",
+      "company_about": {
+        "sector": "Software de gestão hoteleira",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://www.cloudbeds.com/our-story/",
+        "text": "A Cloudbeds é um sistema de gestão hoteleira que unifica operações, distribuição, experiência do hóspede e marketing de receita em uma única plataforma. Segundo a empresa, ela é usada por dezenas de milhares de propriedades em mais de 150 países e foi fundada em 2012.",
+        "website": "https://www.cloudbeds.com/our-story/"
+      },
+      "courses": [],
+      "description": "Lidera a equipe de Advanced Support da Cloudbeds, resolvendo problemas técnicos complexos e integrações, garantindo alta disponibilidade e satisfação dos clientes da plataforma hoteleira.",
+      "featured": false,
+      "published_at": "2026-12-19",
+      "responsibilities": [
+        "Liderar equipe de suporte avançado, garantindo resolução de incidentes complexos.",
+        "Coordenar integrações e suporte técnico para clientes globais da plataforma.",
+        "Promover melhoria contínua dos processos de suporte e treinamento da equipe."
+      ],
+      "slug": "advanced-support-lead-cloudbeds",
+      "source": "Remote OK",
+      "tags": [
+        "Liderança",
+        "Atendimento"
+      ],
+      "title": "Advanced Support Lead"
+    },
+    {
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
+      "area": "Tecnologia • Desenvolvimento Full Stack",
+      "company": "Motorola Solutions",
+      "company_about": {
+        "sector": "Tecnologia de segurança pública",
+        "source_label": "Fonte: site da empresa",
+        "source_url": "https://www.motorolasolutions.com/en_us.html",
+        "text": "A Motorola Solutions desenvolve tecnologias de segurança, incluindo rádios, software que unifica voz, vídeo e dados em centros de comando, e soluções de vídeo-segurança e controle de acesso. A empresa atende agências de segurança pública e empresas.",
+        "website": "https://www.motorolasolutions.com/en_us.html"
+      },
+      "courses": [],
+      "description": "Desenvolve a aplicação de relatórios unificados com IA para clientes de segurança pública, usando C#/.NET e Angular, colaborando com equipes distribuídas globalmente.",
+      "featured": false,
+      "published_at": "2026-12-18",
+      "responsibilities": [
+        "Desenvolver funcionalidades full stack usando C#/.NET e Angular.",
+        "Implementar recursos de IA e chat para consulta de dados operacionais.",
+        "Colaborar com times distribuídos para entrega de produto de alta qualidade."
+      ],
+      "slug": "senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions",
+      "source": "Remote OK",
+      "tags": [
+        "Sênior",
+        "Desenvolvimento"
+      ],
+      "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)"
     }
   ]
 }
