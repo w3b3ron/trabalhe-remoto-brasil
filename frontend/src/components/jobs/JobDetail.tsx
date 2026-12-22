@@ -3,7 +3,7 @@ import type { Job } from '@/types';
 import {
   companyFacts,
   experienceLabel,
-  formatDate,
+  formatDay,
   formatSalary,
   websiteHost,
 } from '@/lib/job-format';
@@ -37,7 +37,9 @@ export function JobDetail({ job, similarJobs }: JobDetailProps) {
   const isRemoteOK = job.source_site === 'remoteok';
   const companyName = company?.name ?? 'Empresa não informada';
   const level = experienceLabel(job.experience_level);
-  const published = formatDate(job.published_at);
+  // formatDay, não formatDate: published_at é só o dia (AAAA-MM-DD) e
+  // new Date + fuso voltaria um dia (22/12 viraria 21/12 em São Paulo).
+  const published = formatDay(job.published_at);
   const tags = job.tags ?? [];
   const responsibilities = (job.responsibilities ?? []).filter(Boolean);
   const benefits = (job.benefits ?? []).filter(Boolean);
