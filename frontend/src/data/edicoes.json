@@ -1,6 +1,382 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-22",
+      "found": 19,
+      "jobs": [
+        {
+          "slug": "analytics-engineer-campaign-intelligence-vtex",
+          "title": "Analytics Engineer - Campaign Intelligence",
+          "company": "VTEX",
+          "area": "Tecnologia • Dados",
+          "description": "Engenheiro de Analytics sênior responsável por criar e manter modelos de dados integrados para a plataforma VTEX Ads, garantindo que anunciantes, publishers e eventos sejam representados de forma confiável para equipes de produto, ciência de dados e negócios.",
+          "responsibilities": [
+            "Modelar dados de anúncios, campanhas e performance para o lakehouse.",
+            "Construir pipelines de produção escaláveis e confiáveis.",
+            "Servir dados consistentes às equipes de produto, ciência de dados e negócios."
+          ],
+          "tags": [
+            "Dados e BI"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-22",
+          "apply_url": "https://jobicy.com/jobs/163705-analytics-engineer-campaign-intelligence",
+          "featured": true,
+          "courses": [
+            {
+              "title": "Code Free Data Science",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-code-free-data-science-13380"
+            },
+            {
+              "title": "Multiparadigm Data Science",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/wolfram-u-data-science-multiparadigm-data-science-293001"
+            }
+          ],
+          "company_about": {
+            "text": "A VTEX é uma plataforma de comércio digital completa e composable para marcas, varejistas e fabricantes, com operações B2B e B2C. Segundo a empresa, são 3.500 lojas online ativas e 2.600 clientes globais em 43 países. A plataforma inclui soluções como a VTEX Ads Platform, voltada a mídia de varejo.",
+            "sector": "Comércio digital",
+            "website": "https://www.vtex.com/",
+            "source_url": "https://www.vtex.com/es-mx/sobre-nosotros",
+            "source_label": "Fonte: site oficial da VTEX"
+          }
+        },
+        {
+          "slug": "senior-software-engineer-3y-health",
+          "title": "Senior Software Engineer",
+          "company": "3Y Health",
+          "area": "Tecnologia • Software",
+          "description": "Engenheiro de Software sênior que desenvolve agentes de IA e fluxos automatizados, entregando funcionalidades completas desde o design até a produção, colaborando diretamente com clínicos e operadores.",
+          "responsibilities": [
+            "Projetar e implementar agentes de IA e workflows automatizados.",
+            "Desenvolver soluções full-stack que atendam às necessidades clínicas.",
+            "Monitorar e otimizar o desempenho das funcionalidades em produção."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-22",
+          "apply_url": "https://jobicy.com/jobs/163686-senior-software-engineer-27",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A 3Y Health está construindo uma plataforma com IA para ajudar clínicos a abrir, operar e fazer crescer suas práticas de saúde. Além do software, a empresa atua como organização de serviços gerenciados, cuidando do back office das clínicas parceiras, incluindo faturamento, seguros e conformidade. Hoje atende práticas de terapia ABA e está expandindo para outras especialidades terapêuticas e psiquiatria.",
+            "sector": "Tecnologia em saúde",
+            "website": "https://www.3yhealth.com",
+            "source_url": "https://jobs.ashbyhq.com/3y-health/a4b58a17-4319-4841-8a9b-5b56a99f3d27",
+            "source_label": "Fonte: página oficial de vagas da 3Y Health"
+          }
+        },
+        {
+          "slug": "strategic-account-executive-financial-services-brazil-gitlab",
+          "title": "Strategic Account Executive, Financial Services - Brazil",
+          "company": "GitLab",
+          "area": "Negócios • Vendas",
+          "description": "Executivo de Contas Estratégicas focado no setor financeiro no Brasil, promovendo a plataforma GitLab para grandes organizações, alinhando soluções DevSecOps às necessidades de negócios.",
+          "responsibilities": [
+            "Prospectar e qualificar oportunidades em serviços financeiros.",
+            "Conduzir negociações e fechar contratos de longo prazo.",
+            "Manter relacionamento estratégico com clientes e parceiros."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-22",
+          "apply_url": "https://jobicy.com/jobs/156239-strategic-account-executive-financial-services-brazil",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Strategic Account Management",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/strategic-management-queens-university-strategic--17206"
+            },
+            {
+              "title": "How to Develop an Account Strategy",
+              "provider": "Coursera",
+              "url": "https://coursera.org/learn/how-to-develop-an-account-strategy"
+            }
+          ],
+          "company_about": {
+            "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
+            "sector": "Software DevSecOps",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
+            "source_label": "Fonte: documento da empresa na SEC"
+          }
+        },
+        {
+          "slug": "strategic-account-executive-brazil-gitlab",
+          "title": "Strategic Account Executive - Brazil",
+          "company": "GitLab",
+          "area": "Negócios • Vendas",
+          "description": "Executivo de Contas Estratégicas para o Brasil, responsável por expandir a adoção da plataforma GitLab, apresentando valor de DevSecOps e impulsionando o crescimento de clientes.",
+          "responsibilities": [
+            "Identificar e engajar prospects corporativos no Brasil.",
+            "Apresentar soluções GitLab e conduzir o ciclo de vendas.",
+            "Gerenciar contas estratégicas e garantir satisfação do cliente."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-22",
+          "apply_url": "https://jobicy.com/jobs/156238-strategic-account-executive-brazil-3",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Strategic Account Management",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/strategic-management-queens-university-strategic--17206"
+            },
+            {
+              "title": "How to Develop an Account Strategy",
+              "provider": "Coursera",
+              "url": "https://coursera.org/learn/how-to-develop-an-account-strategy"
+            }
+          ],
+          "company_about": {
+            "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
+            "sector": "Software DevSecOps",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
+            "source_label": "Fonte: documento da empresa na SEC"
+          }
+        },
+        {
+          "slug": "head-of-growth-snoozle",
+          "title": "Head of Growth",
+          "company": "Snoozle",
+          "area": "Marketing • Growth",
+          "description": "Líder de Growth que define e executa estratégias de aquisição de usuários para o app Snoozle, gerenciando campanhas pagas, parcerias com criadores e otimização de loja e paywall.",
+          "responsibilities": [
+            "Planejar e operar campanhas pagas em Meta, TikTok e Apple Search Ads.",
+            "Colaborar com criadores de conteúdo e otimizar listagens da loja.",
+            "Testar e melhorar a estratégia de paywall e guias de sono."
+          ],
+          "tags": [
+            "Liderança",
+            "Marketing"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-21",
+          "apply_url": "https://himalayas.app/companies/snoozle/jobs/head-of-growth",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Full Beginners Course to Growth Hacking with Ward van Gasteren",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/growthhackers-full-beginners-course-to-growth-hacking-with-ward-van-gasteren-532331"
+            }
+          ],
+          "company_about": {
+            "text": "A Snoozle é um aplicativo de registro de sono e sonecas de bebês para iPhone e Android, lançado nas lojas em dezembro de 2026. O app permite iniciar e parar um sono com um toque, funciona sem conta e tem assinatura Premium. Familiares podem acompanhar a rotina em seus próprios telefones.",
+            "sector": "Aplicativo de sono infantil",
+            "website": "https://snoozlebaby.com/",
+            "source_url": "https://himalayas.app/companies/snoozle/jobs/head-of-growth",
+            "source_label": "Fonte: anúncio original na Himalayas"
+          }
+        },
+        {
+          "slug": "gaming-rl-game-build-review-global-freelance-opportunity-deccan-ai",
+          "title": "Gaming RL – Game Build Review | Global Freelance Opportunity",
+          "company": "Deccan AI",
+          "area": "",
+          "description": "Freelancer responsável por revisar builds de jogos 3D desenvolvidos em Unity ou Godot, avaliando mecânicas, bugs e consistência, e fornecendo feedback detalhado.",
+          "responsibilities": [
+            "Assistir a vídeos de gameplay e comparar com jogos de referência.",
+            "Identificar bugs, inconsistências e problemas de mecânicas.",
+            "Documentar observações com feedback claro e timestamps."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-21",
+          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/gaming-rl-game-build-review-global-freelance-opportunity",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Foundational C# with Microsoft Certification",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/freecodecamp-foundational-c-sharp-with-microsoft-284467"
+            },
+            {
+              "title": "Learn C#",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/codecademy-learn-c-sharp-60023"
+            }
+          ],
+          "company_about": {
+            "text": "A Deccan AI fornece dados de pós-treinamento e avaliação para laboratórios de IA de fronteira e empresas. A empresa atua com avaliações, benchmarks e conjuntos de dados para melhorar o desempenho de modelos. Seu site oficial apresenta a plataforma como apoio para construir, implantar e avaliar soluções de IA.",
+            "sector": "Dados e avaliação de IA",
+            "website": "https://www.deccan.ai/",
+            "source_url": "https://www.deccan.ai/",
+            "source_label": "Fonte: site oficial da Deccan AI"
+          }
+        },
+        {
+          "slug": "inbound-sales-closer-and-client-concierge-dreamweaver",
+          "title": "Inbound Sales Closer and Client Concierge",
+          "company": "Dreamweaver",
+          "area": "Negócios • Vendas",
+          "description": "Profissional de vendas inbound que atende leads de agentes imobiliários, esclarece dúvidas, apresenta preços e garante o fechamento de transações, atuando como ponto de contato principal.",
+          "responsibilities": [
+            "Responder rapidamente a leads inbound e entender suas necessidades.",
+            "Explicar preços e próximos passos, facilitando o fechamento.",
+            "Manter comunicação clara entre agentes e clientes durante a transação."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-21",
+          "apply_url": "https://himalayas.app/companies/dreamweaver/jobs/inbound-sales-closer-and-client-concierge",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Inbound Sales",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-inbound-sales-1-277892"
+            },
+            {
+              "title": "Inbound Sales",
+              "provider": "Coursera",
+              "url": "https://coursera.org/learn/inbound-sales-1"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo o anúncio original, a Dreamweaver é uma startup de Palo Alto que constrói um serviço de concierge para transações imobiliárias. A equipe atende agentes imobiliários dos Estados Unidos que já buscam ajuda, sem ligações frias. A ambição declarada é cuidar de toda a transação de compra e venda de imóveis.",
+            "sector": "Serviços imobiliários",
+            "source_url": "https://himalayas.app/companies/dreamweaver/jobs/inbound-sales-closer-and-client-concierge",
+            "source_label": "Fonte: anúncio original na Himalayas"
+          }
+        },
+        {
+          "slug": "chief-of-staff-cozl-labs",
+          "title": "Chief of Staff",
+          "company": "Cozl Labs",
+          "area": "",
+          "description": "Chief of Staff que apoia o CEO da Cozl Labs, transformando prioridades em planos executáveis, coordenando reuniões de liderança e preparando materiais para investidores e clientes.",
+          "responsibilities": [
+            "Converter prioridades do CEO em planos, responsáveis e prazos.",
+            "Gerir ritmo operacional, incluindo reuniões de liderança e atualizações.",
+            "Preparar briefings e materiais para clientes, conselheiros e investidores."
+          ],
+          "tags": [
+            "Sênior"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-21",
+          "apply_url": "https://himalayas.app/companies/cozl-labs/jobs/chief-of-staff",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Become a Chief of Staff",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/linkedin-learning-become-a-chief-of-staff-61115"
+            }
+          ],
+          "company_about": {
+            "text": "A Cozl Labs é uma startup de IA causal que ajuda marcas de consumo a descobrir quais clientes realmente respondem a um desconto ou oferta. Seu produto simula promoções em uma cópia digital dos clientes e mede a incrementalidade de cada campanha. A equipe reúne especialistas em estatística, modelagem de uplift e varejo.",
+            "sector": "Inteligência artificial causal",
+            "website": "https://www.cozl.ai/",
+            "source_url": "https://www.cozl.ai/",
+            "source_label": "Fonte: site oficial da Cozl Labs"
+          }
+        },
+        {
+          "slug": "senior-manager-software-engineering-freenome",
+          "title": "Senior Manager, Software Engineering",
+          "company": "Freenome",
+          "area": "Tecnologia • Engenharia de Software",
+          "description": "Gerente sênior de engenharia de software que lidera equipe responsável pela plataforma de software de diagnóstico da Freenome, colaborando com produto, regulatório e ciência.",
+          "responsibilities": [
+            "Liderar equipe de engenheiros com prioridades claras e gestão prática.",
+            "Desenvolver capacidades técnicas e mentorar para alta performance.",
+            "Colaborar com produto, qualidade e ciência para entregar a plataforma."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-21",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-manager-software-engineering-freenome-1139343",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Freenome é uma empresa de detecção precoce de câncer que desenvolve testes de rastreamento baseados em sangue. Sua abordagem combina testes multiômicos com soluções digitais para apoiar a triagem personalizada. A empresa tem parcerias com Abbott e Roche e abriu capital na Nasdaq em julho de 2026.",
+            "sector": "Biotecnologia e diagnóstico",
+            "website": "https://www.freenome.com/",
+            "source_url": "https://www.freenome.com/newsroom/freenome-debuts-as-a-publicly-traded-company-focused-on-blood-based-early-cancer-detection/",
+            "source_label": "Fonte: site oficial da Freenome"
+          }
+        },
+        {
+          "slug": "senior-account-manager-revx",
+          "title": "Senior Account Manager",
+          "company": "RevX",
+          "area": "Negócios • Vendas",
+          "description": "Gerente de Contas Sênior na RevX, responsável por gerir clientes de publicidade programática mobile, desenvolvendo estratégias de aquisição e retenção de usuários de apps.",
+          "responsibilities": [
+            "Gerenciar relacionamento com clientes e entender suas metas de campanha.",
+            "Desenvolver estratégias de mídia programática para apps.",
+            "Acompanhar resultados e otimizar campanhas para crescimento."
+          ],
+          "tags": [
+            "Sênior",
+            "Gestão"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-20",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-account-manager-revx-1139342",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A RevX, empresa do grupo Affle, atua há mais de uma década com publicidade programática para profissionais de marketing de aplicativos. A empresa ajuda marcas a adquirir, engajar e converter usuários em canais como mobile e TV conectada. Segundo o site oficial, já atendeu mais de 400 clientes globalmente.",
+            "sector": "Publicidade programática",
+            "website": "https://www.revx.io",
+            "source_url": "https://launchpad.revx.io/about-revx/",
+            "source_label": "Fonte: site oficial da RevX"
+          }
+        },
+        {
+          "slug": "cmc-product-lead-regulatory-consultant-in-argentina-syneos-health",
+          "title": "CMC Product Lead (Regulatory Consultant in Argentina)",
+          "company": "Syneos Health",
+          "area": "Saúde • Regulatória",
+          "description": "Líder de Produto CMC que atua como consultor regulatório na Argentina, apoiando clientes de ciências da vida em questões de fabricação, controle de qualidade e conformidade.",
+          "responsibilities": [
+            "Assessorar clientes sobre requisitos regulatórios de CMC.",
+            "Elaborar estratégias de submissão e documentação regulatória.",
+            "Colaborar com equipes multidisciplinares para garantir conformidade."
+          ],
+          "tags": [
+            "Liderança",
+            "Saúde"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-20",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-cmc-product-lead-regulatory-consultant-in-argentina-syneos-health-1139339",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Regulatory Compliance and Risk Management",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-regulatory-compliance-risk-management-595107"
+            }
+          ],
+          "company_about": {
+            "text": "A Syneos Health ajuda empresas biofarmacêuticas a navegar do desenvolvimento à comercialização de produtos. A organização reúne serviços de desenvolvimento clínico, soluções comerciais e tecnologia em todo o ciclo de vida biofarmacêutico. Segundo a empresa, são mais de 26 mil profissionais atuando em 61 países.",
+            "sector": "Serviços biofarmacêuticos",
+            "website": "https://www.syneoshealth.com/",
+            "source_url": "https://www.syneoshealth.com/who-we-are/about-us",
+            "source_label": "Fonte: site oficial da Syneos Health"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-21",
       "found": 17,
       "jobs": [
