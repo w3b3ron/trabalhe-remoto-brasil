@@ -1,6 +1,144 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-24",
+      "found": 4,
+      "jobs": [
+        {
+          "slug": "c-b-specialist-head-office-boosta",
+          "title": "C&B Specialist | Head Office",
+          "company": "Boosta",
+          "area": "Recursos Humanos • Compensação e Benefícios",
+          "description": "Responsável por desenvolver e manter políticas de remuneração e benefícios na Boosta, realizando benchmarking de mercado, definição de grades, esquemas de bônus e análise de custos, além de automatizar processos com HRIS e IA.",
+          "responsibilities": [
+            "Conduzir benchmarking de mercado e desenvolver faixas de remuneração.",
+            "Criar e manter catálogo de cargos, perfis e estrutura de grades.",
+            "Auditar, projetar e modelar esquemas de bônus e analisar impactos financeiros dos benefícios."
+          ],
+          "tags": [
+            "Liderança",
+            "Administração"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-24",
+          "apply_url": "https://himalayas.app/companies/boosta/jobs/c-b-specialist-head-office",
+          "featured": true,
+          "courses": [],
+          "company_about": {
+            "text": "A Boosta é uma holding de tecnologia que cria, escala e investe em negócios digitais com potencial global. Segundo a empresa, são mais de 800 especialistas e mais de 15 negócios no ecossistema, em 12 anos de mercado.",
+            "sector": "Holding de tecnologia",
+            "website": "https://boosta.com",
+            "source_url": "https://job-boards.greenhouse.io/boosta/jobs/5024817101",
+            "source_label": "Fonte: página oficial de vagas da Boosta"
+          }
+        },
+        {
+          "slug": "visual-and-motion-designer-consensys",
+          "title": "Visual and Motion Designer",
+          "company": "Consensys",
+          "area": "Design • Motion Design",
+          "description": "Designer de Visual e Motion na Consensys, atuando na criação de interfaces e animações para a MetaMask, plataforma de dinheiro aberto, colaborando em um time remoto e global.",
+          "responsibilities": [
+            "Conceber layouts e motion graphics para a aplicação MetaMask.",
+            "Traduzir conceitos de experiência de usuário em animações fluidas.",
+            "Colaborar com equipes remotas para garantir consistência visual."
+          ],
+          "tags": [
+            "Design"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-24",
+          "apply_url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Motion Design with Figma: Animations, Motion Graphics, UX/UI",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/ztm-learn-motion-design-304905"
+            },
+            {
+              "title": "Motion Graphics and Visual Effects Fundamentals",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/motion-graphics-visual-effects-fundamentals"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo a Consensys Software Inc., a empresa opera a plataforma MetaMask, descrita como plataforma financeira self-custodial para guardar, gastar, poupar e fazer crescer dinheiro em ativos cripto e tradicionais. Em setembro de 2026, a companhia anunciou a separação entre o negócio de consumo MetaMask e uma nova Consensys focada em protocolos Ethereum e infraestrutura institucional, com conclusão esperada até o fim de 2026.",
+            "sector": "Tecnologia blockchain e finanças digitais",
+            "website": "https://consensys.com",
+            "source_url": "https://consensys.com/blog/consensys-software-inc-to-become-two-independent-companies-metamask-the-consumer-platform-and-consensys-the-protocols-and-institutional-infrastructure-company",
+            "source_label": "Fonte: site oficial da Consensys"
+          }
+        },
+        {
+          "slug": "associate-publisher-support-manager-emea-or-latam-only-freestar",
+          "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
+          "company": "Freestar",
+          "area": "Operações • Suporte a Publicadores",
+          "description": "Gerente Associado de Suporte a Publicadores na Freestar, auxiliando na resolução de problemas em sites, habilitação de recursos e tráfego de campanhas, em contato com diversas áreas para maximizar receita.",
+          "responsibilities": [
+            "Diagnosticar e solucionar questões técnicas nos sites dos publicadores.",
+            "Ativar funcionalidades e produtos conforme necessidade dos clientes.",
+            "Coordenar com equipes internas para otimizar campanhas e aumentar receita."
+          ],
+          "tags": [
+            "Liderança",
+            "Atendimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-23",
+          "apply_url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Freestar se apresenta como parceira premium de monetização para publicadores digitais, de líderes de nicho a marcas globais de mídia. A empresa combina tecnologia de nível empresarial com serviço dedicado, atuando como extensão da equipe do publicador em header bidding, otimização de receita e analytics.",
+            "sector": "Monetização para publicadores digitais",
+            "website": "https://freestar.com/",
+            "source_url": "https://freestar.com/",
+            "source_label": "Fonte: site oficial da Freestar"
+          }
+        },
+        {
+          "slug": "206840-data-architect-snr-orion-innovation",
+          "title": "206840 - Data Architect-Snr",
+          "company": "Orion Innovation",
+          "area": "Tecnologia • Arquitetura de Dados",
+          "description": "Arquiteto de Dados Sênior na Orion Innovation, liderando projetos de arquitetura Azure Databricks, MDM e governança de dados, apoiando iniciativas de modernização e migração em ambientes globais.",
+          "responsibilities": [
+            "Projetar e implementar arquitetura de dados em Azure Databricks.",
+            "Definir modelos de dados, integração e governança para MDM/SuccessFactors.",
+            "Liderar migrações e modernizações de plataformas de dados."
+          ],
+          "tags": [
+            "Dados e BI"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-23",
+          "apply_url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Data Architect from Udacity",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udacity-data-architect-nanodegree--nd038-33263"
+            },
+            {
+              "title": "Data Architect Capstone Project",
+              "provider": "Coursera",
+              "url": "https://coursera.org/learn/data-architect-capstone-project"
+            }
+          ],
+          "company_about": {
+            "text": "A Orion Innovation é uma parceira de serviços de engenharia de software que entrega ofertas de IA, dados, nuvem e experiência digital. Segundo a empresa, são mais de 6 mil associados globais e 12 grandes centros de entrega. A atuação ajuda organizações a modernizar tecnologia e acelerar crescimento.",
+            "sector": "Serviços de engenharia de software, dados e IA",
+            "website": "https://www.orioninnovation.com",
+            "source_url": "https://www.orioninnovation.com/about/who-we-are/",
+            "source_label": "Fonte: site oficial da Orion Innovation"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-23",
       "found": 13,
       "jobs": [
@@ -1549,281 +1687,6 @@
               "title": "Online Course: React & TypeScript - The Practical Guide from Udemy | Class Central",
               "provider": "Class Central",
               "url": "https://www.classcentral.com/course/udemy-react-typescript-the-practical-guide-288572"
-            }
-          ]
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-17",
-      "found": 31,
-      "jobs": [
-        {
-          "slug": "account-executive-saas-b2b-keepgo",
-          "title": "Account Executive (SaaS, B2B)",
-          "company": "Keepgo",
-          "area": "Vendas • SaaS",
-          "description": "Responsável por impulsionar a receita das soluções B2B da Keepgo, vendendo produtos SaaS de conectividade móvel a novos clientes corporativos.",
-          "responsibilities": [
-            "Prospectar e qualificar clientes corporativos para as soluções SaaS da Keepgo.",
-            "Conduzir negociações e fechar contratos acima de US$20 mil anuais.",
-            "Gerenciar relacionamento pós‑venda para assegurar retenção e satisfação."
-          ],
-          "tags": [
-            "Comercial"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/keepgo/jobs/account-executive-saas-b2b",
-          "featured": true,
-          "courses": [
-            {
-              "title": "GenAI for Account Executives | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/genai-for-account-executives"
-            },
-            {
-              "title": "Online Course: Strategic Selling and Account Management from LearnQuest | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/strategic-selling-and-account-management-514921"
-            }
-          ]
-        },
-        {
-          "slug": "native-canadian-french-speakers-remote-freelance-project-deccan-ai",
-          "title": "Native Canadian French Speakers - Remote Freelance Project",
-          "company": "Deccan AI",
-          "area": "",
-          "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em francês canadense, focando em precisão, fluência e adequação cultural.",
-          "responsibilities": [
-            "Executar tarefas multi‑passo usando o agente Gemini em apps mobile.",
-            "Avaliar precisão, fluência e adequação cultural das respostas em francês canadense.",
-            "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-french-speakers-remote-freelance-project",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Online Course: French Language Course: Learn French/ Speak it like Natives from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-french-language-course-learn-french-442764"
-            }
-          ]
-        },
-        {
-          "slug": "native-us-english-speakers-remote-freelance-project-deccan-ai",
-          "title": "Native US English Speakers - Remote Freelance Project",
-          "company": "Deccan AI",
-          "area": "",
-          "description": "Avaliar o agente de IA Gemini em dispositivos móveis, testando sua compreensão e respostas em inglês dos EUA, garantindo precisão, naturalidade e adequação cultural.",
-          "responsibilities": [
-            "Executar tarefas multi‑passo usando o agente Gemini em apps mobile.",
-            "Avaliar precisão, fluência e adequação cultural das respostas em inglês dos EUA.",
-            "Registrar inconsistências, problemas de desempenho e fornecer feedback detalhado."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-us-english-speakers-remote-freelance-project",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Online Course: Build Your Business English Skills as a Non-Native Speaker from LinkedIn Learning | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/linkedin-learning-build-your-business-english-skills-as-a-non-native-speaker-302009"
-            },
-            {
-              "title": "Online Course: Small Talk for Non-Native English Speakers from LinkedIn Learning | Class Central",
-              "provider": "Class Central",
-              "url": "https://classcentral.com/course/linkedin-learning-small-talk-for-non-native-english-speakers-301581"
-            }
-          ]
-        },
-        {
-          "slug": "matchmaker-remote-settled-love",
-          "title": "Matchmaker (Remote)",
-          "company": "Settled Love",
-          "area": "",
-          "description": "Conectar membros da Settled Love, identificando combinações compatíveis para encontros presenciais, sem uso de aplicativos de namoro, proporcionando experiências reais de conexão.",
-          "responsibilities": [
-            "Analisar perfis e preferências dos membros para sugerir combinações adequadas.",
-            "Facilitar a comunicação inicial entre os matches e organizar os encontros.",
-            "Coletar feedback dos encontros para aprimorar o processo de matchmaking."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/settled-love/jobs/matchmaker-remote",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Free Video: Tutorial and Demo for Game Server Hosting - Multiplay - and Matchmaker - Unity from Unity | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/youtube-step-by-step-tutorial-and-demo-for-game-server-hosting-multiplay-and-matchmaker-unity-135430"
-            }
-          ]
-        },
-        {
-          "slug": "senior-back-end-engineer-net-azure-creative-media-social-dr-truelogic",
-          "title": "Senior Back-End Engineer (.NET/Azure) - Creative, Media & Social (DR)",
-          "company": "Truelogic",
-          "area": "Tecnologia • Backend",
-          "description": "Desenvolver e manter serviços backend em .NET e Azure para cliente de agência criativa, assegurando escalabilidade, segurança e alta qualidade nas entregas.",
-          "responsibilities": [
-            "Projetar, implementar e testar APIs e serviços backend em .NET/Azure.",
-            "Aplicar boas práticas de segurança e otimização de desempenho na nuvem.",
-            "Colaborar com equipes de frontend e produto para entregas integradas."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-17",
-          "apply_url": "https://jobicy.com/jobs/169513-senior-back-end-engineer-net-azure-creative-media-social-dr",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Online Course: Building Cross-platform Mobile Apps in C\\# with Xamarin and Azure from Pluralsight | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/pluralsight-building-cross-platform-mobile-apps-c-51713"
-            },
-            {
-              "title": "Online Course: Microsoft Azure - Essentials from EDUCBA | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/coursera-microsoft-azure---essentials-467721"
-            }
-          ]
-        },
-        {
-          "slug": "senior-systems-administrator-consensys",
-          "title": "Senior Systems Administrator",
-          "company": "Consensys",
-          "area": "Tecnologia • Infraestrutura",
-          "description": "Administrar a infraestrutura que sustenta a plataforma MetaMask, garantindo disponibilidade, segurança e desempenho em escala para suportar a operação de dinheiro aberto.",
-          "responsibilities": [
-            "Gerenciar servidores, redes e serviços críticos em ambiente cloud.",
-            "Monitorar performance e responder a incidentes em tempo real.",
-            "Implementar patches, backups e procedimentos de recuperação de desastres."
-          ],
-          "tags": [
-            "Sênior",
-            "Tecnologia"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-17",
-          "apply_url": "https://jobicy.com/jobs/162679-senior-systems-administrator-2",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Free Course: Architecting on AWS - Online Course Supplement \\(繁體中文\\) from Amazon Web Services | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/architecting-on-aws-online-course-supplement-fan-ti-zhong-wen-422103"
-            },
-            {
-              "title": "Online Course: Intro to AWS from Cybrary | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/cybrary-intro-to-aws-99223"
-            }
-          ]
-        },
-        {
-          "slug": "product-engineer-ai-driven-ae-studio",
-          "title": "Product Engineer (AI Driven)",
-          "company": "AE Studio",
-          "area": "Tecnologia • Inteligência Artificial",
-          "description": "Oportunidade remota para atuar como Product Engineer (AI Driven) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
-          "responsibilities": [
-            "AE Studio is a development, data science, and design studio that works closely with founders and executives to create custom software and machine learning solut",
-            "Design and ship end-to-end applications from prototype to production across frontend, backend, and cloud.",
-            "Build clean, scalable APIs and services and integrate AI models where they create real value."
-          ],
-          "tags": [
-            "Inteligência",
-            "Artificial"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-17",
-          "apply_url": "https://jobicy.com/jobs/162678-product-engineer-ai-driven",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Free Course: Data Science: Building Machine Learning Models from Harvard University | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/machine-learning-harvard-university-data-science-10353"
-            },
-            {
-              "title": "Online Course: Code Free Data Science from University of California, San Diego | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/coursera-code-free-data-science-13380"
-            }
-          ]
-        },
-        {
-          "slug": "applied-ai-data-scientist-brazil-ae-studio",
-          "title": "Applied AI Data Scientist (Brazil)",
-          "company": "AE Studio",
-          "area": "Tecnologia • Inteligência Artificial",
-          "description": "Oportunidade remota para atuar como Applied AI Data Scientist (Brazil) na AE Studio, na área de Inteligência Artificial. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
-          "responsibilities": [
-            "We want problem-solvers who are adaptable, collaborative, and excited to push boundaries. If this sounds like you, let’s talk.",
-            "Experience with LLM lifecycle: prompt design/engineering, prompting techniques (RAG, few-shot, CoT, etc.), vector databases, multimodality, fine-tuning, and eva",
-            "Proven data science experience : You’ve been a key contributor to impactful projects and know how to deliver results with real-life outcomes."
-          ],
-          "tags": [
-            "Inteligência",
-            "Artificial"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-17",
-          "apply_url": "https://jobicy.com/jobs/162673-applied-ai-data-scientist-brazil",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Python for Data Science & AI: Hands-On Development | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/python-for-applied-data-science-ai"
-            },
-            {
-              "title": "Online Course: Python for Data Science Course Online \\(Self-Paced\\) from Noble Desktop | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/noble-desktop-python-for-data-science-course-online-self-paced-442605"
-            }
-          ]
-        },
-        {
-          "slug": "data-ctr-operations-support-unisys",
-          "title": "Data Ctr Operations Support",
-          "company": "Unisys",
-          "area": "Tecnologia • Dados",
-          "description": "Oportunidade remota para atuar como Data Ctr Operations Support na Unisys, na área de Dados e BI. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
-          "responsibilities": [
-            "What success looks like in this role:",
-            "â€¢ Provides operational and technical support for assigned data center computer systems and associated peripheral equipment.",
-            "â€¢ Monitors performance of on-line systems utilizing software support tools to complete all scheduled jobs in a timely manner."
-          ],
-          "tags": [
-            "Dados",
-            "e",
-            "BI"
-          ],
-          "source": "Remote OK",
-          "published_at": "2026-12-16",
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-data-ctr-operations-support-unisys-1139043",
-          "featured": false,
-          "courses": [
-            {
-              "title": "AWS Data Center Foundations | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/aws-data-center-foundations"
-            },
-            {
-              "title": "Online Course: Data Preparation and Processing Fundamentals from Coursera | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/coursera-data-preparation-processing-fundamentals-601504"
             }
           ]
         }

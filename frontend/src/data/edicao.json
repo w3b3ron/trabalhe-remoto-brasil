@@ -1,279 +1,137 @@
 {
-  "edition_date": "2026-12-23",
-  "found": 13,
+  "edition_date": "2026-12-24",
+  "found": 4,
   "jobs": [
     {
-      "slug": "sales-manager-highgrowth-io",
-      "title": "Sales Manager",
-      "company": "HighGrowth.io",
-      "area": "Negócios • Vendas",
-      "description": "Responsável por liderar a implementação de equipes de vendas outbound para clientes B2B, alinhando estratégia com o fundador e aprimorando o playbook de prospecção.",
+      "slug": "c-b-specialist-head-office-boosta",
+      "title": "C&B Specialist | Head Office",
+      "company": "Boosta",
+      "area": "Recursos Humanos • Compensação e Benefícios",
+      "description": "Responsável por desenvolver e manter políticas de remuneração e benefícios na Boosta, realizando benchmarking de mercado, definição de grades, esquemas de bônus e análise de custos, além de automatizar processos com HRIS e IA.",
       "responsibilities": [
-        "Liderar a implementação end-to-end das equipes de vendas dos clientes.",
-        "Coordenar operações de vendas e ajustar o playbook junto ao fundador.",
-        "Gerenciar a entrega ao cliente, garantindo alinhamento de prioridades e melhoria contínua."
+        "Conduzir benchmarking de mercado e desenvolver faixas de remuneração.",
+        "Criar e manter catálogo de cargos, perfis e estrutura de grades.",
+        "Auditar, projetar e modelar esquemas de bônus e analisar impactos financeiros dos benefícios."
       ],
       "tags": [
         "Liderança",
-        "Comercial"
+        "Administração"
       ],
       "source": "Himalayas",
-      "published_at": "2026-12-23",
-      "apply_url": "https://himalayas.app/companies/highgrowth-io/jobs/sales-manager-17971857",
+      "published_at": "2026-12-24",
+      "apply_url": "https://himalayas.app/companies/boosta/jobs/c-b-specialist-head-office",
       "featured": true,
       "courses": [],
       "company_about": {
-        "text": "Segundo o anúncio original, a HighGrowth.io constrói e amplia equipes de vendas outbound para empresas B2B bootstrapped, lideradas pelos fundadores, com receita recorrente anual entre US$ 500 mil e US$ 5 milhões. A atuação é voltada a clientes nos Estados Unidos e na Europa. O trabalho usa processos de vendas e coaching para ajudar essas empresas a escalar.",
-        "sector": "Vendas outbound B2B",
-        "source_url": "https://himalayas.app/companies/highgrowth-io/jobs/sales-manager-17971857",
-        "source_label": "Fonte: anúncio original na Himalayas"
+        "text": "A Boosta é uma holding de tecnologia que cria, escala e investe em negócios digitais com potencial global. Segundo a empresa, são mais de 800 especialistas e mais de 15 negócios no ecossistema, em 12 anos de mercado.",
+        "sector": "Holding de tecnologia",
+        "website": "https://boosta.com",
+        "source_url": "https://job-boards.greenhouse.io/boosta/jobs/5024817101",
+        "source_label": "Fonte: página oficial de vagas da Boosta"
       }
     },
     {
-      "slug": "business-analyst-salescode-ai",
-      "title": "Business Analyst",
-      "company": "Salescode.ai",
-      "area": "Tecnologia • Análise de Negócios",
-      "description": "Analisa e gerencia projetos de software SaaS para clientes de CPG na América Latina, garantindo requisitos funcionais e alinhamento com a plataforma AI-native.",
+      "slug": "visual-and-motion-designer-consensys",
+      "title": "Visual and Motion Designer",
+      "company": "Consensys",
+      "area": "Design • Motion Design",
+      "description": "Designer de Visual e Motion na Consensys, atuando na criação de interfaces e animações para a MetaMask, plataforma de dinheiro aberto, colaborando em um time remoto e global.",
       "responsibilities": [
-        "Levantar e documentar requisitos de negócios para projetos SaaS.",
-        "Coordenar comunicação entre equipes técnicas e stakeholders latino-americanos.",
-        "Apoiar o planejamento e acompanhamento de entregas de produto."
+        "Conceber layouts e motion graphics para a aplicação MetaMask.",
+        "Traduzir conceitos de experiência de usuário em animações fluidas.",
+        "Colaborar com equipes remotas para garantir consistência visual."
       ],
       "tags": [
-        "Dados e BI"
+        "Design"
       ],
-      "source": "Himalayas",
-      "published_at": "2026-12-23",
-      "apply_url": "https://himalayas.app/companies/salescode-ai/jobs/business-aanalyst",
+      "source": "Jobicy",
+      "published_at": "2026-12-24",
+      "apply_url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
       "featured": false,
       "courses": [
         {
-          "title": "The Data-Driven Business Analyst",
+          "title": "Motion Design with Figma: Animations, Motion Graphics, UX/UI",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/the-data-driven-business-analyst-528293"
+          "url": "https://www.classcentral.com/course/ztm-learn-motion-design-304905"
         },
         {
-          "title": "Microsoft Business Analyst Professional Certificate",
+          "title": "Motion Graphics and Visual Effects Fundamentals",
           "provider": "Coursera",
-          "url": "https://www.coursera.org/professional-certificates/microsoft-business-analyst"
+          "url": "https://www.coursera.org/learn/motion-graphics-visual-effects-fundamentals"
         }
       ],
       "company_about": {
-        "text": "A Salescode.ai se apresenta como uma plataforma AI-native de route-to-market para empresas de bens de consumo (CPG e FMCG). A plataforma gera tarefas e metas por loja para representantes, automatiza operações de distribuidores e personaliza o pedido de cada varejista. Segundo a empresa, são mais de 85 marcas de CPG e FMCG em mais de 25 países.",
-        "sector": "Tecnologia para bens de consumo",
-        "website": "https://www.salescode.ai/",
-        "source_url": "https://salescode.ai/about",
-        "source_label": "Fonte: site oficial da Salescode.ai"
+        "text": "Segundo a Consensys Software Inc., a empresa opera a plataforma MetaMask, descrita como plataforma financeira self-custodial para guardar, gastar, poupar e fazer crescer dinheiro em ativos cripto e tradicionais. Em setembro de 2026, a companhia anunciou a separação entre o negócio de consumo MetaMask e uma nova Consensys focada em protocolos Ethereum e infraestrutura institucional, com conclusão esperada até o fim de 2026.",
+        "sector": "Tecnologia blockchain e finanças digitais",
+        "website": "https://consensys.com",
+        "source_url": "https://consensys.com/blog/consensys-software-inc-to-become-two-independent-companies-metamask-the-consumer-platform-and-consensys-the-protocols-and-institutional-infrastructure-company",
+        "source_label": "Fonte: site oficial da Consensys"
       }
     },
     {
-      "slug": "senior-sap-s-4hana-migration-consultant-owow",
-      "title": "Senior SAP S/4HANA Migration Consultant",
-      "company": "OWOW",
-      "area": "",
-      "description": "Conduz migrações de clientes de SAP ECC para S/4HANA, liderando workstreams de configuração, data migration e suporte ao cutover.",
+      "slug": "associate-publisher-support-manager-emea-or-latam-only-freestar",
+      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
+      "company": "Freestar",
+      "area": "Operações • Suporte a Publicadores",
+      "description": "Gerente Associado de Suporte a Publicadores na Freestar, auxiliando na resolução de problemas em sites, habilitação de recursos e tráfego de campanhas, em contato com diversas áreas para maximizar receita.",
       "responsibilities": [
-        "Liderar workstreams de migração ECC → S/4HANA, do design ao cutover.",
-        "Configurar módulos FI/CO, SD ou MM conforme processos do cliente.",
-        "Planejar e executar extração, limpeza e carga de dados, além de testes e hypercare."
-      ],
-      "tags": [
-        "Sênior"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-23",
-      "apply_url": "https://himalayas.app/companies/owow/jobs/senior-sap-s-4hana-migration-consultant",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Migrating Data to SAP S/4HANA Cloud, Public Edition",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/sap-learning-migrating-data-to-sap-s-4hana-cloud-public-edition-300427"
-        },
-        {
-          "title": "Data Migration to SAP S/4HANA",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/sap-learning-data-migration-to-sap-s-4hana-9983"
-        }
-      ]
-    },
-    {
-      "slug": "account-manager-growth-sales-the-winter-companies",
-      "title": "Account Manager – Growth & Sales",
-      "company": "The Winter Companies",
-      "area": "Negócios • Contas",
-      "description": "Gerencia contas de clientes de serviços residenciais, identificando oportunidades de crescimento e aumentando volume de leads e receita.",
-      "responsibilities": [
-        "Analisar métricas diárias de volume, aceitação e preço de cada conta.",
-        "Identificar bloqueios e propor aumento de caps, novos produtos ou preços.",
-        "Cumprir metas mensais de crescimento e comunicar resultados ao cliente."
+        "Diagnosticar e solucionar questões técnicas nos sites dos publicadores.",
+        "Ativar funcionalidades e produtos conforme necessidade dos clientes.",
+        "Coordenar com equipes internas para otimizar campanhas e aumentar receita."
       ],
       "tags": [
         "Liderança",
-        "Marketing"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-23",
-      "apply_url": "https://himalayas.app/companies/the-winter-companies/jobs/account-manager-growth-sales",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Strategic Selling and Account Management",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/specializations/strategic-selling-and-account-management"
-        },
-        {
-          "title": "Pipeline Management, Forecasting, and Account Growth",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/pipeline-management-forecasting-and-account-growth"
-        }
-      ],
-      "company_about": {
-        "text": "Segundo a página oficial da vaga, a The Winter Companies conecta proprietários de imóveis a empresas de serviços residenciais, como telhados, janelas, banheiros e climatização. Os clientes compram leads e ligações em um marketplace de marketing de performance.",
-        "sector": "Marketing de performance para serviços residenciais",
-        "source_url": "https://thewintercompanies.com/apply?role=account-manager",
-        "source_label": "Fonte: página oficial da vaga na The Winter Companies"
-      }
-    },
-    {
-      "slug": "hr-business-partner-hrbp-1-year-limited-term-alimentiv",
-      "title": "HR Business Partner (HRBP) (1 year limited term)",
-      "company": "Alimentiv",
-      "area": "Recursos Humanos • Business Partner",
-      "description": "Atua como parceiro estratégico de RH, alinhando políticas e práticas de pessoas com os objetivos da empresa de desenvolvimento de terapias gastrointestinais.",
-      "responsibilities": [
-        "Planejar e implementar estratégias de recursos humanos em conjunto com a diretoria.",
-        "Alinhar iniciativas de talento, desempenho e desenvolvimento organizacional.",
-        "Apoiar gestores na gestão de mudanças e questões de pessoal."
-      ],
-      "tags": [
-        "Recursos Humanos"
+        "Atendimento"
       ],
       "source": "Jobicy",
       "published_at": "2026-12-23",
-      "apply_url": "https://jobicy.com/jobs/170716-hr-business-partner-hrbp-1-year-limited-term-2",
+      "apply_url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
       "featured": false,
-      "courses": [
-        {
-          "title": "Certification in Human Resource Business Partnering",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-certification-in-human-resource-business-partnering-466894"
-        }
-      ],
+      "courses": [],
       "company_about": {
-        "text": "A Alimentiv é uma organização de pesquisa clínica (CRO) focada em gastroenterologia, com raízes na pesquisa acadêmica em doenças gastrointestinais. Seu propósito declarado é transformar a vida de pessoas com distúrbios gastrointestinais por meio de pesquisa e desenvolvimento de ensaios clínicos. A empresa atua com rede global de centros de pesquisa.",
-        "sector": "Pesquisa clínica em gastroenterologia",
-        "website": "https://alimentiv.com/",
-        "source_url": "https://alimentiv.com/about-us/",
-        "source_label": "Fonte: site oficial da Alimentiv"
+        "text": "A Freestar se apresenta como parceira premium de monetização para publicadores digitais, de líderes de nicho a marcas globais de mídia. A empresa combina tecnologia de nível empresarial com serviço dedicado, atuando como extensão da equipe do publicador em header bidding, otimização de receita e analytics.",
+        "sector": "Monetização para publicadores digitais",
+        "website": "https://freestar.com/",
+        "source_url": "https://freestar.com/",
+        "source_label": "Fonte: site oficial da Freestar"
       }
     },
     {
-      "slug": "data-services-import-analyst-cloudbeds",
-      "title": "Data Services Import Analyst",
-      "company": "Cloudbeds",
-      "area": "Tecnologia • Dados",
-      "description": "Responsável por importar, validar e reportar dados de clientes, conectando serviços de dados ao time de sucesso do cliente na plataforma de hospitalidade.",
+      "slug": "206840-data-architect-snr-orion-innovation",
+      "title": "206840 - Data Architect-Snr",
+      "company": "Orion Innovation",
+      "area": "Tecnologia • Arquitetura de Dados",
+      "description": "Arquiteto de Dados Sênior na Orion Innovation, liderando projetos de arquitetura Azure Databricks, MDM e governança de dados, apoiando iniciativas de modernização e migração em ambientes globais.",
       "responsibilities": [
-        "Executar importação e limpeza de dados de clientes para a plataforma.",
-        "Gerar relatórios e dashboards que suportam decisões de negócios.",
-        "Colaborar com equipes de sucesso do cliente para resolver questões de dados."
+        "Projetar e implementar arquitetura de dados em Azure Databricks.",
+        "Definir modelos de dados, integração e governança para MDM/SuccessFactors.",
+        "Liderar migrações e modernizações de plataformas de dados."
       ],
       "tags": [
         "Dados e BI"
       ],
       "source": "Jobicy",
       "published_at": "2026-12-23",
-      "apply_url": "https://jobicy.com/jobs/170570-data-services-import-analyst-2",
+      "apply_url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
       "featured": false,
       "courses": [
         {
-          "title": "Learn Microsoft Excel + AI: Go From Beginner to Expert Fast",
+          "title": "Data Architect from Udacity",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-thebestexcel-24970"
+          "url": "https://www.classcentral.com/course/udacity-data-architect-nanodegree--nd038-33263"
         },
         {
-          "title": "Excel Fundamentals",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/datacamp-excel-fundamentals-426101"
-        }
-      ],
-      "company_about": {
-        "text": "A Cloudbeds é um sistema de gestão hoteleira que unifica operações, distribuição, experiência do hóspede e marketing de receita em uma única plataforma. Segundo a empresa, a solução é usada por dezenas de milhares de propriedades em mais de 150 países. A Cloudbeds foi fundada em 2012.",
-        "sector": "Tecnologia para hotelaria",
-        "website": "https://www.cloudbeds.com/our-story/",
-        "source_url": "https://www.cloudbeds.com/our-story/",
-        "source_label": "Fonte: site oficial da Cloudbeds"
-      }
-    },
-    {
-      "slug": "solutions-consultant-ii-hudl",
-      "title": "Solutions Consultant II",
-      "company": "Hudl",
-      "area": "",
-      "description": "Atua como consultor de soluções, aplicando ciência de dados para clientes, facilitando a adoção dos produtos Hudl e traduzindo necessidades em insights.",
-      "responsibilities": [
-        "Entender necessidades dos clientes e propor soluções baseadas em dados.",
-        "Demonstrar funcionalidades dos produtos e conduzir provas de conceito.",
-        "Apoiar a implementação e adoção de análises de desempenho esportivo."
-      ],
-      "tags": [],
-      "source": "Jobicy",
-      "published_at": "2026-12-23",
-      "apply_url": "https://jobicy.com/jobs/170563-solutions-consultant-ii",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Master in IT Solution Design",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-excellence-in-solutions-design-121812"
-        }
-      ],
-      "company_about": {
-        "text": "A Hudl é uma empresa de tecnologia esportiva que usa vídeo, dados e inteligência artificial para ajudar atletas, treinadores e torcedores. Sua plataforma cobre captura de vídeo, desempenho de equipes e atletas, recrutamento, engajamento de fãs e operações. Segundo a empresa, a plataforma atende todos os níveis do esporte ao redor do mundo.",
-        "sector": "Tecnologia esportiva",
-        "website": "https://sc.hudl.com",
-        "source_url": "https://sc.hudl.com",
-        "source_label": "Fonte: site oficial da Hudl"
-      }
-    },
-    {
-      "slug": "advanced-support-specialist-reports-cloudbeds",
-      "title": "Advanced Support Specialist, Reports",
-      "company": "Cloudbeds",
-      "area": "Tecnologia • Suporte",
-      "description": "Especialista avançado de suporte para pagamentos, resolve chargebacks, disputas e reconciliações, garantindo operação fluida da solução CB Pay.",
-      "responsibilities": [
-        "Diagnosticar e solucionar chargebacks, disputas e problemas de pagamento.",
-        "Gerenciar processos de reconciliação e garantir conformidade financeira.",
-        "Atuar como ponto de referência para a equipe de suporte em questões de pagamentos."
-      ],
-      "tags": [
-        "Atendimento"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-22",
-      "apply_url": "https://jobicy.com/jobs/170506-advanced-support-specialist-reports",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Support & Reporting",
+          "title": "Data Architect Capstone Project",
           "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/support-and-reporting"
-        },
-        {
-          "title": "Creating Data for Advanced Reports with SAS Visual Analytics",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/network-path-text-analyses-sas-va"
+          "url": "https://coursera.org/learn/data-architect-capstone-project"
         }
       ],
       "company_about": {
-        "text": "A Cloudbeds é um sistema de gestão hoteleira que unifica operações, distribuição, experiência do hóspede e marketing de receita em uma única plataforma. Segundo a empresa, a solução é usada por dezenas de milhares de propriedades em mais de 150 países. A Cloudbeds foi fundada em 2012.",
-        "sector": "Tecnologia para hotelaria",
-        "website": "https://www.cloudbeds.com/our-story/",
-        "source_url": "https://www.cloudbeds.com/our-story/",
-        "source_label": "Fonte: site oficial da Cloudbeds"
+        "text": "A Orion Innovation é uma parceira de serviços de engenharia de software que entrega ofertas de IA, dados, nuvem e experiência digital. Segundo a empresa, são mais de 6 mil associados globais e 12 grandes centros de entrega. A atuação ajuda organizações a modernizar tecnologia e acelerar crescimento.",
+        "sector": "Serviços de engenharia de software, dados e IA",
+        "website": "https://www.orioninnovation.com",
+        "source_url": "https://www.orioninnovation.com/about/who-we-are/",
+        "source_label": "Fonte: site oficial da Orion Innovation"
       }
     }
   ]
