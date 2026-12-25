@@ -1,137 +1,244 @@
 {
-  "edition_date": "2026-12-24",
-  "found": 4,
+  "edition_date": "2026-12-25",
+  "found": 17,
   "jobs": [
     {
-      "slug": "c-b-specialist-head-office-boosta",
-      "title": "C&B Specialist | Head Office",
-      "company": "Boosta",
-      "area": "Recursos Humanos • Compensação e Benefícios",
-      "description": "Responsável por desenvolver e manter políticas de remuneração e benefícios na Boosta, realizando benchmarking de mercado, definição de grades, esquemas de bônus e análise de custos, além de automatizar processos com HRIS e IA.",
+      "slug": "senior-technology-market-analyst-semiconductor-materials-yole-group",
+      "title": "Senior Technology & Market Analyst - Semiconductor Materials",
+      "company": "Yole Group",
+      "area": "Tecnologia • Semicondutores",
+      "description": "Analista sênior responsável por analisar tendências tecnológicas, cenários competitivos e dinâmicas de mercado de materiais semicondutores, apoiando o lançamento de novos relatórios da Yole Group.",
       "responsibilities": [
-        "Conduzir benchmarking de mercado e desenvolver faixas de remuneração.",
-        "Criar e manter catálogo de cargos, perfis e estrutura de grades.",
-        "Auditar, projetar e modelar esquemas de bônus e analisar impactos financeiros dos benefícios."
+        "Analisar tendências tecnológicas e de mercado em materiais semicondutores.",
+        "Avaliar paisagens competitivas e estratégias de players da cadeia de suprimentos.",
+        "Contribuir ao desenvolvimento e publicação de relatórios especializados."
       ],
       "tags": [
-        "Liderança",
-        "Administração"
+        "Sênior",
+        "Dados e BI"
       ],
       "source": "Himalayas",
-      "published_at": "2026-12-24",
-      "apply_url": "https://himalayas.app/companies/boosta/jobs/c-b-specialist-head-office",
+      "published_at": "2026-12-25",
+      "apply_url": "https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials",
       "featured": true,
-      "courses": [],
-      "company_about": {
-        "text": "A Boosta é uma holding de tecnologia que cria, escala e investe em negócios digitais com potencial global. Segundo a empresa, são mais de 800 especialistas e mais de 15 negócios no ecossistema, em 12 anos de mercado.",
-        "sector": "Holding de tecnologia",
-        "website": "https://boosta.com",
-        "source_url": "https://job-boards.greenhouse.io/boosta/jobs/5024817101",
-        "source_label": "Fonte: página oficial de vagas da Boosta"
-      }
-    },
-    {
-      "slug": "visual-and-motion-designer-consensys",
-      "title": "Visual and Motion Designer",
-      "company": "Consensys",
-      "area": "Design • Motion Design",
-      "description": "Designer de Visual e Motion na Consensys, atuando na criação de interfaces e animações para a MetaMask, plataforma de dinheiro aberto, colaborando em um time remoto e global.",
-      "responsibilities": [
-        "Conceber layouts e motion graphics para a aplicação MetaMask.",
-        "Traduzir conceitos de experiência de usuário em animações fluidas.",
-        "Colaborar com equipes remotas para garantir consistência visual."
-      ],
-      "tags": [
-        "Design"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-24",
-      "apply_url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
-      "featured": false,
       "courses": [
         {
-          "title": "Motion Design with Figma: Animations, Motion Graphics, UX/UI",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/ztm-learn-motion-design-304905"
+          "title": "Market Analysis",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/entrepreneurship-market-analysis?specialization=it-entrepreneurship-startup"
         },
         {
-          "title": "Motion Graphics and Visual Effects Fundamentals",
+          "title": "Market Research and Analysis for Tech Industries",
           "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/motion-graphics-visual-effects-fundamentals"
+          "url": "https://www.coursera.org/learn/market-research-and-analysis-for-tech-industries"
         }
       ],
       "company_about": {
-        "text": "Segundo a Consensys Software Inc., a empresa opera a plataforma MetaMask, descrita como plataforma financeira self-custodial para guardar, gastar, poupar e fazer crescer dinheiro em ativos cripto e tradicionais. Em setembro de 2026, a companhia anunciou a separação entre o negócio de consumo MetaMask e uma nova Consensys focada em protocolos Ethereum e infraestrutura institucional, com conclusão esperada até o fim de 2026.",
-        "sector": "Tecnologia blockchain e finanças digitais",
-        "website": "https://consensys.com",
-        "source_url": "https://consensys.com/blog/consensys-software-inc-to-become-two-independent-companies-metamask-the-consumer-platform-and-consensys-the-protocols-and-institutional-infrastructure-company",
-        "source_label": "Fonte: site oficial da Consensys"
+        "text": "A Yole Group é uma empresa internacional reconhecida pela análise de mercados, desenvolvimentos tecnológicos e cadeias de suprimentos dos setores de semicondutores, fotônica e eletrônica. Atende empresas industriais, investidores e organizações de P&D com pesquisa de mercado, análise de tecnologia, estratégia e custos.",
+        "sector": "Pesquisa de mercado de semicondutores e eletrônica",
+        "website": "http://www.yolegroup.com",
+        "source_url": "https://www.linkedin.com/company/yole-group",
+        "source_label": "Fonte: página oficial da Yole Group no LinkedIn"
       }
     },
     {
-      "slug": "associate-publisher-support-manager-emea-or-latam-only-freestar",
-      "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
-      "company": "Freestar",
-      "area": "Operações • Suporte a Publicadores",
-      "description": "Gerente Associado de Suporte a Publicadores na Freestar, auxiliando na resolução de problemas em sites, habilitação de recursos e tráfego de campanhas, em contato com diversas áreas para maximizar receita.",
+      "slug": "manager-training-and-enablement-cloudbeds",
+      "title": "Manager, Training and Enablement",
+      "company": "Cloudbeds",
+      "area": "Recursos Humanos • Capacitação",
+      "description": "Gerente que lidera a equipe de treinamento e capacitação, desenvolvendo programas de formação de colaboradores e clientes da Cloudbeds sobre o uso da plataforma e operações hoteleiras.",
       "responsibilities": [
-        "Diagnosticar e solucionar questões técnicas nos sites dos publicadores.",
-        "Ativar funcionalidades e produtos conforme necessidade dos clientes.",
-        "Coordenar com equipes internas para otimizar campanhas e aumentar receita."
+        "Liderar a equipe de treinamento e capacitação de colaboradores e clientes.",
+        "Desenvolver e entregar programas de formação sobre a plataforma e operações hoteleiras.",
+        "Medir a eficácia dos treinamentos e ajustar conteúdos conforme necessidade."
       ],
       "tags": [
         "Liderança",
-        "Atendimento"
+        "Gestão"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-23",
-      "apply_url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
+      "published_at": "2026-12-25",
+      "apply_url": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3",
       "featured": false,
       "courses": [],
       "company_about": {
-        "text": "A Freestar se apresenta como parceira premium de monetização para publicadores digitais, de líderes de nicho a marcas globais de mídia. A empresa combina tecnologia de nível empresarial com serviço dedicado, atuando como extensão da equipe do publicador em header bidding, otimização de receita e analytics.",
-        "sector": "Monetização para publicadores digitais",
-        "website": "https://freestar.com/",
-        "source_url": "https://freestar.com/",
-        "source_label": "Fonte: site oficial da Freestar"
+        "text": "A Cloudbeds é um sistema de gestão hoteleira fundado em 2012, cuja plataforma unifica operações, distribuição, experiência do hóspede e marketing de receita. Segundo a empresa, é usado por dezenas de milhares de propriedades em mais de 150 países.",
+        "sector": "Software de gestão hoteleira",
+        "website": "https://www.cloudbeds.com/",
+        "source_url": "https://www.cloudbeds.com/our-story/",
+        "source_label": "Fonte: site oficial da Cloudbeds"
       }
     },
     {
-      "slug": "206840-data-architect-snr-orion-innovation",
-      "title": "206840 - Data Architect-Snr",
-      "company": "Orion Innovation",
-      "area": "Tecnologia • Arquitetura de Dados",
-      "description": "Arquiteto de Dados Sênior na Orion Innovation, liderando projetos de arquitetura Azure Databricks, MDM e governança de dados, apoiando iniciativas de modernização e migração em ambientes globais.",
+      "slug": "1209-technical-business-analyst-gofasti",
+      "title": "1209 - Technical Business Analyst",
+      "company": "GoFasti",
+      "area": "Tecnologia • Análise de Negócios",
+      "description": "Analista de Negócios Técnico que domina a plataforma Sunlight Enterprise, realiza demonstrações, configura regras de subscrição e processos, e elabora requisitos para clientes e prospects.",
       "responsibilities": [
-        "Projetar e implementar arquitetura de dados em Azure Databricks.",
-        "Definir modelos de dados, integração e governança para MDM/SuccessFactors.",
-        "Liderar migrações e modernizações de plataformas de dados."
+        "Dominar a plataforma Sunlight Enterprise e seus módulos de política, sinistros e cobrança.",
+        "Realizar demonstrações de produto e configurar regras de subscrição e fluxos.",
+        "Levantar e documentar requisitos de clientes e prospects."
       ],
       "tags": [
         "Dados e BI"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-23",
-      "apply_url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
+      "published_at": "2026-12-25",
+      "apply_url": "https://jobicy.com/jobs/171378-1209-technical-business-analyst",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "A GoFasti, lançada em fevereiro de 2021, conecta profissionais qualificados da América Latina a empresas ao redor do mundo para montar equipes remotas. A empresa faz a seleção e a contratação dos especialistas e declara mais de dez anos de experiência da equipe contratando na região.",
+        "sector": "Recrutamento de talentos remotos da América Latina",
+        "website": "https://www.gofasti.com",
+        "source_url": "https://www.gofasti.com/about-us",
+        "source_label": "Fonte: site oficial da GoFasti"
+      }
+    },
+    {
+      "slug": "scout-junior-quality-coordinator-portuguese-brazil-welo-global",
+      "title": "*Scout Junior Quality Coordinator - Portuguese (Brazil)",
+      "company": "Welo Global",
+      "area": "Qualidade • Avaliação",
+      "description": "Coordenador júnior de qualidade que apoia o projeto de avaliação de buscas, analisando desempenho, produzindo relatórios estatísticos e fornecendo feedback a avaliadores em português e inglês.",
+      "responsibilities": [
+        "Analisar dados de desempenho de qualidade e gerar relatórios estatísticos.",
+        "Fornecer feedback e suporte aos avaliadores sobre melhores práticas.",
+        "Auxiliar na criação de documentação e avaliações internas."
+      ],
+      "tags": [
+        "Júnior",
+        "Gestão"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-25",
+      "apply_url": "https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "A Welo Global oferece soluções multilíngues de conteúdo, dados e IA, incluindo localização empresarial, dados para treinamento de modelos de IA e tradução regulada. Segundo a empresa, atende mais de 2.000 clientes em mais de 300 idiomas.",
+        "sector": "Soluções multilíngues de conteúdo, dados e IA",
+        "website": "http://www.weloglobal.com",
+        "source_url": "https://www.weloglobal.com/",
+        "source_label": "Fonte: site oficial da Welo Global"
+      }
+    },
+    {
+      "slug": "principal-product-manager-hts-api-marketplace-hopper",
+      "title": "Principal Product Manager, HTS API Marketplace",
+      "company": "Hopper",
+      "area": "Tecnologia • Produto",
+      "description": "Product Manager sênior que cria e define o marketplace de APIs HTS da Hopper, estruturando ofertas, precificação e experiência de integração para parceiros corporativos, trabalhando de 0 a 1.",
+      "responsibilities": [
+        "Definir a oferta, precificação e experiência de integração do marketplace de APIs.",
+        "Trabalhar com PMs de capacidades técnicas para empacotar produtos comerciais.",
+        "Utilizar ferramentas de IA e prototipagem rápida para validar fluxos de parceiros."
+      ],
+      "tags": [
+        "Sênior",
+        "Gestão"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-24",
+      "apply_url": "https://jobicy.com/jobs/171295-principal-product-manager-hts-api-marketplace-2",
       "featured": false,
       "courses": [
         {
-          "title": "Data Architect from Udacity",
+          "title": "Product Management",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udacity-data-architect-nanodegree--nd038-33263"
+          "url": "https://www.classcentral.com/course/udemy-product-management-a-110764"
         },
         {
-          "title": "Data Architect Capstone Project",
-          "provider": "Coursera",
-          "url": "https://coursera.org/learn/data-architect-capstone-project"
+          "title": "Product Management Essentials",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/product-management-essentials-56526"
         }
       ],
       "company_about": {
-        "text": "A Orion Innovation é uma parceira de serviços de engenharia de software que entrega ofertas de IA, dados, nuvem e experiência digital. Segundo a empresa, são mais de 6 mil associados globais e 12 grandes centros de entrega. A atuação ajuda organizações a modernizar tecnologia e acelerar crescimento.",
-        "sector": "Serviços de engenharia de software, dados e IA",
-        "website": "https://www.orioninnovation.com",
-        "source_url": "https://www.orioninnovation.com/about/who-we-are/",
-        "source_label": "Fonte: site oficial da Orion Innovation"
+        "text": "A Hopper é uma plataforma global de tecnologia de viagens que opera os canais de consumo da marca, como o aplicativo e o site, e os canais diretos de parceiros por meio da HTS (Hopper Technology Solutions), sua divisão B2B. A HTS trabalha com bancos, companhias aéreas e provedores de viagens.",
+        "sector": "Tecnologia de viagens",
+        "website": "https://hts.hopper.com/",
+        "source_url": "https://hts.hopper.com/industry-recognition-awards/hopper-and-hts-hopper-technology-solutions-rank-among-top-companies-in-the",
+        "source_label": "Fonte: site oficial da HTS (Hopper)"
+      }
+    },
+    {
+      "slug": "head-of-product-marketing-lattice",
+      "title": "Head of Product Marketing",
+      "company": "Lattice",
+      "area": "Marketing • Produto",
+      "description": "Head de Product Marketing que define posicionamento, mensagens e estratégias de go-to-market para a plataforma Lattice e o novo produto Pace, liderando a equipe e impulsionando crescimento up-market.",
+      "responsibilities": [
+        "Criar posicionamento, mensagens e diferenciação competitiva para Lattice e Pace.",
+        "Desenvolver estratégias segmentadas de GTM em colaboração com vendas e sucesso do cliente.",
+        "Liderar a equipe de product marketing e medir resultados de aquisição e retenção."
+      ],
+      "tags": [
+        "Liderança",
+        "Marketing"
+      ],
+      "source": "Remote OK",
+      "published_at": "2026-12-24",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Learn Product Marketing: Go-To-Market Strategy with Projects",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/udemy-learn-product-marketing-go-to-market-strategy-with-projects-404690"
+        },
+        {
+          "title": "Product Marketing Foundations",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/product-marketing-foundations"
+        }
+      ],
+      "company_about": {
+        "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
+        "sector": "Software de RH e gestão de performance",
+        "website": "https://lattice.com",
+        "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
+        "source_label": "Fonte: site oficial da Lattice"
+      }
+    },
+    {
+      "slug": "creative-director-lattice",
+      "title": "Creative Director",
+      "company": "Lattice",
+      "area": "Marketing • Criação",
+      "description": "Diretor criativo responsável por definir a visão e identidade visual da Lattice, traduzindo estratégias de negócios em campanhas, branding e experiências criativas, liderando equipe de criação.",
+      "responsibilities": [
+        "Definir a direção criativa, identidade visual e expressão de marca da Lattice.",
+        "Transformar estratégias de negócios em conceitos e campanhas criativas.",
+        "Liderar a equipe de criação e garantir consistência em todas as peças de comunicação."
+      ],
+      "tags": [
+        "Liderança",
+        "Gestão"
+      ],
+      "source": "Remote OK",
+      "published_at": "2026-12-24",
+      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Introduction to Creative Direction: Pitch Your \"Big Idea\"",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/skillshare-introduction-to-creative-direction-pitch-your-big-idea-82962"
+        },
+        {
+          "title": "Branding Essentials for Designers",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/creativelive-how-build-brand-essentials-designers-37152"
+        }
+      ],
+      "company_about": {
+        "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
+        "sector": "Software de RH e gestão de performance",
+        "website": "https://lattice.com",
+        "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
+        "source_label": "Fonte: site oficial da Lattice"
       }
     }
   ]

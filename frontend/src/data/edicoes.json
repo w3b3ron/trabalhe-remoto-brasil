@@ -1,6 +1,251 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-25",
+      "found": 17,
+      "jobs": [
+        {
+          "slug": "senior-technology-market-analyst-semiconductor-materials-yole-group",
+          "title": "Senior Technology & Market Analyst - Semiconductor Materials",
+          "company": "Yole Group",
+          "area": "Tecnologia • Semicondutores",
+          "description": "Analista sênior responsável por analisar tendências tecnológicas, cenários competitivos e dinâmicas de mercado de materiais semicondutores, apoiando o lançamento de novos relatórios da Yole Group.",
+          "responsibilities": [
+            "Analisar tendências tecnológicas e de mercado em materiais semicondutores.",
+            "Avaliar paisagens competitivas e estratégias de players da cadeia de suprimentos.",
+            "Contribuir ao desenvolvimento e publicação de relatórios especializados."
+          ],
+          "tags": [
+            "Sênior",
+            "Dados e BI"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-25",
+          "apply_url": "https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials",
+          "featured": true,
+          "courses": [
+            {
+              "title": "Market Analysis",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/entrepreneurship-market-analysis?specialization=it-entrepreneurship-startup"
+            },
+            {
+              "title": "Market Research and Analysis for Tech Industries",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/market-research-and-analysis-for-tech-industries"
+            }
+          ],
+          "company_about": {
+            "text": "A Yole Group é uma empresa internacional reconhecida pela análise de mercados, desenvolvimentos tecnológicos e cadeias de suprimentos dos setores de semicondutores, fotônica e eletrônica. Atende empresas industriais, investidores e organizações de P&D com pesquisa de mercado, análise de tecnologia, estratégia e custos.",
+            "sector": "Pesquisa de mercado de semicondutores e eletrônica",
+            "website": "http://www.yolegroup.com",
+            "source_url": "https://www.linkedin.com/company/yole-group",
+            "source_label": "Fonte: página oficial da Yole Group no LinkedIn"
+          }
+        },
+        {
+          "slug": "manager-training-and-enablement-cloudbeds",
+          "title": "Manager, Training and Enablement",
+          "company": "Cloudbeds",
+          "area": "Recursos Humanos • Capacitação",
+          "description": "Gerente que lidera a equipe de treinamento e capacitação, desenvolvendo programas de formação de colaboradores e clientes da Cloudbeds sobre o uso da plataforma e operações hoteleiras.",
+          "responsibilities": [
+            "Liderar a equipe de treinamento e capacitação de colaboradores e clientes.",
+            "Desenvolver e entregar programas de formação sobre a plataforma e operações hoteleiras.",
+            "Medir a eficácia dos treinamentos e ajustar conteúdos conforme necessidade."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-25",
+          "apply_url": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Cloudbeds é um sistema de gestão hoteleira fundado em 2012, cuja plataforma unifica operações, distribuição, experiência do hóspede e marketing de receita. Segundo a empresa, é usado por dezenas de milhares de propriedades em mais de 150 países.",
+            "sector": "Software de gestão hoteleira",
+            "website": "https://www.cloudbeds.com/",
+            "source_url": "https://www.cloudbeds.com/our-story/",
+            "source_label": "Fonte: site oficial da Cloudbeds"
+          }
+        },
+        {
+          "slug": "1209-technical-business-analyst-gofasti",
+          "title": "1209 - Technical Business Analyst",
+          "company": "GoFasti",
+          "area": "Tecnologia • Análise de Negócios",
+          "description": "Analista de Negócios Técnico que domina a plataforma Sunlight Enterprise, realiza demonstrações, configura regras de subscrição e processos, e elabora requisitos para clientes e prospects.",
+          "responsibilities": [
+            "Dominar a plataforma Sunlight Enterprise e seus módulos de política, sinistros e cobrança.",
+            "Realizar demonstrações de produto e configurar regras de subscrição e fluxos.",
+            "Levantar e documentar requisitos de clientes e prospects."
+          ],
+          "tags": [
+            "Dados e BI"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-25",
+          "apply_url": "https://jobicy.com/jobs/171378-1209-technical-business-analyst",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A GoFasti, lançada em fevereiro de 2021, conecta profissionais qualificados da América Latina a empresas ao redor do mundo para montar equipes remotas. A empresa faz a seleção e a contratação dos especialistas e declara mais de dez anos de experiência da equipe contratando na região.",
+            "sector": "Recrutamento de talentos remotos da América Latina",
+            "website": "https://www.gofasti.com",
+            "source_url": "https://www.gofasti.com/about-us",
+            "source_label": "Fonte: site oficial da GoFasti"
+          }
+        },
+        {
+          "slug": "scout-junior-quality-coordinator-portuguese-brazil-welo-global",
+          "title": "*Scout Junior Quality Coordinator - Portuguese (Brazil)",
+          "company": "Welo Global",
+          "area": "Qualidade • Avaliação",
+          "description": "Coordenador júnior de qualidade que apoia o projeto de avaliação de buscas, analisando desempenho, produzindo relatórios estatísticos e fornecendo feedback a avaliadores em português e inglês.",
+          "responsibilities": [
+            "Analisar dados de desempenho de qualidade e gerar relatórios estatísticos.",
+            "Fornecer feedback e suporte aos avaliadores sobre melhores práticas.",
+            "Auxiliar na criação de documentação e avaliações internas."
+          ],
+          "tags": [
+            "Júnior",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-25",
+          "apply_url": "https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Welo Global oferece soluções multilíngues de conteúdo, dados e IA, incluindo localização empresarial, dados para treinamento de modelos de IA e tradução regulada. Segundo a empresa, atende mais de 2.000 clientes em mais de 300 idiomas.",
+            "sector": "Soluções multilíngues de conteúdo, dados e IA",
+            "website": "http://www.weloglobal.com",
+            "source_url": "https://www.weloglobal.com/",
+            "source_label": "Fonte: site oficial da Welo Global"
+          }
+        },
+        {
+          "slug": "principal-product-manager-hts-api-marketplace-hopper",
+          "title": "Principal Product Manager, HTS API Marketplace",
+          "company": "Hopper",
+          "area": "Tecnologia • Produto",
+          "description": "Product Manager sênior que cria e define o marketplace de APIs HTS da Hopper, estruturando ofertas, precificação e experiência de integração para parceiros corporativos, trabalhando de 0 a 1.",
+          "responsibilities": [
+            "Definir a oferta, precificação e experiência de integração do marketplace de APIs.",
+            "Trabalhar com PMs de capacidades técnicas para empacotar produtos comerciais.",
+            "Utilizar ferramentas de IA e prototipagem rápida para validar fluxos de parceiros."
+          ],
+          "tags": [
+            "Sênior",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-24",
+          "apply_url": "https://jobicy.com/jobs/171295-principal-product-manager-hts-api-marketplace-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Product Management",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-product-management-a-110764"
+            },
+            {
+              "title": "Product Management Essentials",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/product-management-essentials-56526"
+            }
+          ],
+          "company_about": {
+            "text": "A Hopper é uma plataforma global de tecnologia de viagens que opera os canais de consumo da marca, como o aplicativo e o site, e os canais diretos de parceiros por meio da HTS (Hopper Technology Solutions), sua divisão B2B. A HTS trabalha com bancos, companhias aéreas e provedores de viagens.",
+            "sector": "Tecnologia de viagens",
+            "website": "https://hts.hopper.com/",
+            "source_url": "https://hts.hopper.com/industry-recognition-awards/hopper-and-hts-hopper-technology-solutions-rank-among-top-companies-in-the",
+            "source_label": "Fonte: site oficial da HTS (Hopper)"
+          }
+        },
+        {
+          "slug": "head-of-product-marketing-lattice",
+          "title": "Head of Product Marketing",
+          "company": "Lattice",
+          "area": "Marketing • Produto",
+          "description": "Head de Product Marketing que define posicionamento, mensagens e estratégias de go-to-market para a plataforma Lattice e o novo produto Pace, liderando a equipe e impulsionando crescimento up-market.",
+          "responsibilities": [
+            "Criar posicionamento, mensagens e diferenciação competitiva para Lattice e Pace.",
+            "Desenvolver estratégias segmentadas de GTM em colaboração com vendas e sucesso do cliente.",
+            "Liderar a equipe de product marketing e medir resultados de aquisição e retenção."
+          ],
+          "tags": [
+            "Liderança",
+            "Marketing"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-24",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Learn Product Marketing: Go-To-Market Strategy with Projects",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-learn-product-marketing-go-to-market-strategy-with-projects-404690"
+            },
+            {
+              "title": "Product Marketing Foundations",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/product-marketing-foundations"
+            }
+          ],
+          "company_about": {
+            "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
+            "sector": "Software de RH e gestão de performance",
+            "website": "https://lattice.com",
+            "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
+            "source_label": "Fonte: site oficial da Lattice"
+          }
+        },
+        {
+          "slug": "creative-director-lattice",
+          "title": "Creative Director",
+          "company": "Lattice",
+          "area": "Marketing • Criação",
+          "description": "Diretor criativo responsável por definir a visão e identidade visual da Lattice, traduzindo estratégias de negócios em campanhas, branding e experiências criativas, liderando equipe de criação.",
+          "responsibilities": [
+            "Definir a direção criativa, identidade visual e expressão de marca da Lattice.",
+            "Transformar estratégias de negócios em conceitos e campanhas criativas.",
+            "Liderar a equipe de criação e garantir consistência em todas as peças de comunicação."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-24",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Introduction to Creative Direction: Pitch Your \"Big Idea\"",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/skillshare-introduction-to-creative-direction-pitch-your-big-idea-82962"
+            },
+            {
+              "title": "Branding Essentials for Designers",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/creativelive-how-build-brand-essentials-designers-37152"
+            }
+          ],
+          "company_about": {
+            "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
+            "sector": "Software de RH e gestão de performance",
+            "website": "https://lattice.com",
+            "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
+            "source_label": "Fonte: site oficial da Lattice"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-24",
       "found": 4,
       "jobs": [
@@ -1404,291 +1649,6 @@
             "source_url": "https://www.garden3d.net/how-garden3d-works/",
             "source_label": "Fonte: site da empresa"
           }
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-18",
-      "found": 20,
-      "jobs": [
-        {
-          "slug": "senior-salesforce-engineer-resellers-team-wellhub",
-          "title": "Senior Salesforce Engineer | Resellers Team",
-          "company": "Wellhub",
-          "area": "Tecnologia • Salesforce",
-          "description": "Como Senior Salesforce Engineer na equipe de revendedores da Wellhub, você desenvolverá e manterá soluções Salesforce que suportam a plataforma de bem‑estar, integrando parceiros e otimizando processos de vendas.",
-          "responsibilities": [
-            "Desenvolver e customizar soluções Salesforce para a equipe de revendedores.",
-            "Garantir a integração da plataforma Wellhub com parceiros via Salesforce.",
-            "Participar de revisões de código e melhorar a performance das soluções."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-18",
-          "apply_url": "https://jobicy.com/jobs/163048-senior-salesforce-engineer-resellers-team",
-          "featured": true,
-          "courses": [
-            {
-              "title": "Free Course: Accelerate Your Sales Team with High Velocity Sales from Salesforce | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/accelerate-your-sales-team-with-high-velocity-sal-70886"
-            },
-            {
-              "title": "Online Course: Salesforce CRM Training for Sales Managers from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-salesforce-crm-training-for-sales-managers-402652"
-            }
-          ]
-        },
-        {
-          "slug": "platform-engineer-compute-supabase",
-          "title": "Platform Engineer - Compute",
-          "company": "Supabase",
-          "area": "Tecnologia • Infraestrutura",
-          "description": "Como Platform Engineer na equipe Compute da Supabase, você projetará, construirá e operará sistemas de provisionamento e escalabilidade de workloads multi‑região, garantindo alta disponibilidade e eficiência.",
-          "responsibilities": [
-            "Construir e manter a oferta Supabase Cloud.",
-            "Projetar sistemas para provisionar, escalar e gerenciar workloads de compute.",
-            "Gerenciar o ciclo completo de orquestração: criação, autoscaling, redimensionamento e otimização."
-          ],
-          "tags": [
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-18",
-          "apply_url": "https://jobicy.com/jobs/162979-platform-engineer-compute",
-          "featured": false,
-          "courses": []
-        },
-        {
-          "slug": "chief-technology-officer-toptal",
-          "title": "Chief Technology Officer",
-          "company": "Toptal",
-          "area": "Tecnologia • Liderança",
-          "description": "Como CTO da Toptal, você liderará a execução dos times de produto e engenharia, colocando IA no centro das soluções e definindo a arquitetura técnica e as melhores práticas de IA‑first.",
-          "responsibilities": [
-            "Definir e conduzir a arquitetura técnica da empresa com foco em IA.",
-            "Orientar equipes de produto e engenharia na implementação de soluções AI‑first.",
-            "Estabelecer boas práticas e padrões de engenharia para projetos de IA."
-          ],
-          "tags": [
-            "Tecnologia"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-18",
-          "apply_url": "https://jobicy.com/jobs/153308-chief-technology-officer-3",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Online Course: Certified Chief Technology Officer\\(CTO\\) Mastery Program from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-chief-technology-officercto-mastery-program-499775"
-            },
-            {
-              "title": "Online Course: Executive Diploma of Chief Technology Officer from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-executive-diploma-of-chief-technology-offic-303806"
-            }
-          ]
-        },
-        {
-          "slug": "contract-senior-content-designer-fueled",
-          "title": "Contract Senior Content Designer",
-          "company": "Fueled",
-          "area": "Design • Conteúdo",
-          "description": "Como Senior Content Designer na Fueled, você criará estratégias de conteúdo que trazem clareza a experiências digitais complexas, colaborando com design, produto e engenharia para sistemas escaláveis.",
-          "responsibilities": [
-            "Liderar o design de conteúdo em projetos de clientes.",
-            "Definir estruturas, significados e fluxos de conteúdo centrados no usuário.",
-            "Colaborar com equipes de design, produto e engenharia para garantir consistência."
-          ],
-          "tags": [
-            "Sênior",
-            "Design"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-18",
-          "apply_url": "https://jobicy.com/jobs/150779-contract-senior-content-designer",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Coursera | Online Courses From Top Universities. Join for Free",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/professional-certificates/adobe-graphic-designer/reviews"
-            },
-            {
-              "title": "Adobe Graphic Designer: Design that Demands Attention Professional Certificate | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/professional-certificates/adobe-graphic-designer?recommenderId=related-roles"
-            }
-          ]
-        },
-        {
-          "slug": "sales-representative-badichi-group-llc",
-          "title": "Sales Representative",
-          "company": "Badichi Group LLC",
-          "area": "Vendas • Tecnologia",
-          "description": "Como Sales Representative da Badichi Group, você identificará clientes potenciais, promoverá produtos tecnológicos e desenvolverá oportunidades de venda, construindo relacionamentos sólidos remotamente.",
-          "responsibilities": [
-            "Prospectar e identificar clientes potenciais para os produtos de tecnologia.",
-            "Apresentar soluções, conduzir follow‑ups e avançar negociações até o fechamento.",
-            "Manter relacionamentos e atingir metas de vendas remotas."
-          ],
-          "tags": [
-            "Comercial"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/badichi-group-llc/jobs/sales-representative",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Salesforce Sales Development Representative Professional Certificate | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/professional-certificates/sales-development-representative"
-            },
-            {
-              "title": "Roles and Responsibilities of a Sales Representative | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/roles-and-responsibilities-of-a-sales-representative"
-            }
-          ]
-        },
-        {
-          "slug": "b2b-sales-development-representative-sdr-appointment-setter-cold-calling-mie-sal",
-          "title": "B2B Sales Development Representative (SDR) / Appointment Setter - Cold Calling",
-          "company": "MIE Sales",
-          "area": "Vendas • Desenvolvimento de Negócios",
-          "description": "Como B2B Sales Development Representative (SDR) da MIE Sales, você realizará chamadas frias em alta volume para empresas dos EUA, qualificará prospects e agendará reuniões para os clientes.",
-          "responsibilities": [
-            "Realizar chamadas outbound B2B de alto volume para o mercado dos EUA.",
-            "Qualificar leads conforme requisitos da campanha e agendar reuniões.",
-            "Manter registros precisos de chamadas, prospects e detalhes de agendamentos."
-          ],
-          "tags": [
-            "Comercial"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/mie-sales/jobs/b2b-sales-development-representative-sdr-appointment-setter-cold-calling",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Online Course: Business Development & B2B Sales Masterclass from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-business-development-b2b-404203"
-            },
-            {
-              "title": "Online Course: Business Development & B2B Sales for Startups- Sales Valley from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-businessdevelopment-b2b-sales-for-startups-sales-valley-42050"
-            }
-          ]
-        },
-        {
-          "slug": "customer-support-specialist-hospitality-german-english-everhelp",
-          "title": "Customer Support Specialist (Hospitality) German, English",
-          "company": "Everhelp",
-          "area": "Atendimento ao Cliente • Hospitalidade",
-          "description": "Como Customer Support Specialist (Hospitality) na Everhelp, você atenderá hóspedes em inglês e alemão via múltiplos canais, resolvendo dúvidas de reserva e garantindo uma experiência excepcional.",
-          "responsibilities": [
-            "Atender hóspedes por telefone, e‑mail, chat e WhatsApp.",
-            "Resolver dúvidas de reservas, alterações e problemas de hospedagem.",
-            "Manter registro de interações e garantir satisfação do cliente."
-          ],
-          "tags": [
-            "Atendimento"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/everhelp/jobs/customer-support-specialist-hospitality-german-english",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Introduction to Hospitality Management in the 21st Century | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/introduction-to-hospitality-management-in-the-21st-century"
-            },
-            {
-              "title": "Customer Service, Customer Support, Customer Experience | Coursera",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/specializations/customer-service"
-            }
-          ]
-        },
-        {
-          "slug": "native-canadian-english-speakers-remote-freelance-project-deccan-ai",
-          "title": "Native Canadian English Speakers - Remote Freelance Project",
-          "company": "Deccan AI",
-          "area": "",
-          "description": "Como avaliador de IA para a Deccan AI, você testará o agente Gemini em dispositivos móveis, executando tarefas multi‑passo e avaliando precisão, fluência e adequação ao inglês canadense.",
-          "responsibilities": [
-            "Executar tarefas diárias e multi‑passo usando o agente IA em mobile.",
-            "Avaliar precisão, qualidade de respostas e adequação ao inglês canadense.",
-            "Identificar e relatar inconsistências funcionais e de linguagem."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-17",
-          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/native-canadian-english-speakers-remote-freelance-project",
-          "featured": false,
-          "courses": []
-        },
-        {
-          "slug": "ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health",
-          "title": "RA Regulatory Lead (Regulatory Consultant in Argentina)",
-          "company": "Syneos Health",
-          "area": "Saúde • Farmacêutica",
-          "description": "Oportunidade remota para atuar como RA Regulatory Lead (Regulatory Consultant in Argentina) na Syneos Health, na área de Saúde. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
-          "responsibilities": [
-            "RA Regulatory Lead (Regulatory Consultant in Argentina)",
-            "Discover what your 25,000 future colleagues already know:",
-            "Experienced Regulatory Lead overseeing and delivering lifecycle maintenance regulatory submissions for a rare disease portfolio for EU & ROW"
-          ],
-          "tags": [
-            "Liderança",
-            "Saúde"
-          ],
-          "source": "Remote OK",
-          "published_at": "2026-12-17",
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-ra-regulatory-lead-regulatory-consultant-in-argentina-syneos-health-1139087",
-          "featured": false,
-          "courses": []
-        },
-        {
-          "slug": "senior-frontend-engineer-react-finstrat-management",
-          "title": "Senior Frontend Engineer (React",
-          "company": "FinStrat Management",
-          "area": "Tecnologia • Desenvolvimento",
-          "description": "Oportunidade remota para atuar como Senior Frontend Engineer (React na FinStrat Management, na área de Desenvolvimento. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
-          "responsibilities": [
-            "FinStrat Management provides outsourced accounting, finance, and strategic advisory services to startups, venture-backed companies, and investment funds.",
-            "Create intuitive and visually compelling UI/UX for enterprise accounting and financial applications.",
-            "Build interactive dashboards, chart-heavy interfaces, and financial data visualizations."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Remote OK",
-          "published_at": "2026-12-17",
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-frontend-engineer-react-finstrat-management-1139081",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Free Video: React & TypeScript - Course for Beginners from freeCodeCamp | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/freecodecamp-react-typescript-course-for-beginners-104875"
-            },
-            {
-              "title": "Online Course: React & TypeScript - The Practical Guide from Udemy | Class Central",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udemy-react-typescript-the-practical-guide-288572"
-            }
-          ]
         }
       ]
     }
