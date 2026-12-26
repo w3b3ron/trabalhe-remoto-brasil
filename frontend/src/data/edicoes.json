@@ -1,6 +1,287 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-26",
+      "found": 22,
+      "jobs": [
+        {
+          "slug": "software-engineer-marketing-ai-automation-trm-labs",
+          "title": "Software Engineer, Marketing AI & Automation",
+          "company": "TRM Labs",
+          "area": "Tecnologia • Engenharia de Software",
+          "description": "Desenvolver produtos de IA que automatizam fluxos de trabalho de marketing na TRM Labs, criando agentes inteligentes e sistemas que geram insights acionáveis para acelerar a geração de oportunidades.",
+          "responsibilities": [
+            "Construir produtos de IA zero-to-one que transformam a operação de Marketing.",
+            "Desenvolver agentes autônomos que automatizam fluxos de trabalho complexos de marketing.",
+            "Criar sistemas que fornecem insights acionáveis e aceleram a geração de pipeline."
+          ],
+          "tags": [
+            "Inteligência Artificial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-26",
+          "apply_url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
+          "featured": true,
+          "courses": [
+            {
+              "title": "SALESmanago - Marketing Automation Academy",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-salesmanago-marketing-automation-academy-48477"
+            },
+            {
+              "title": "Introduction - Pardot (Salesforce B2B Marketing Automation)",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-introduction-pardot-salesforce-68901"
+            }
+          ],
+          "company_about": {
+            "text": "A TRM Labs é uma empresa de inteligência em blockchain que ajuda instituições financeiras, empresas de criptoativos e órgãos governamentais a detectar, investigar e responder a crimes financeiros relacionados a criptoativos. Seus produtos rastreiam fluxos ligados a golpes, ataques e financiamento ao terrorismo.",
+            "sector": "Inteligência em blockchain e conformidade",
+            "website": "https://www.trmlabs.com",
+            "source_url": "https://www.trmlabs.com/resources/blog/how-data-engineering-makes-trms-blockchain-intelligence-possible",
+            "source_label": "Fonte: site oficial da TRM Labs"
+          }
+        },
+        {
+          "slug": "head-of-sales-searadar",
+          "title": "Head of Sales",
+          "company": "SEARADAR",
+          "area": "Negócios • Vendas",
+          "description": "Liderar a área comercial da SEARADAR, definindo estratégias de vendas, formando e gerenciando equipe e impulsionando o crescimento de receita.",
+          "responsibilities": [
+            "Desenvolver e executar estratégia de vendas alinhada aos objetivos de crescimento da empresa.",
+            "Recrutar, treinar e gerir equipe de vendas com metas claras e acompanhamento de performance.",
+            "Conduzir o aumento de receita, superando metas e fornecendo relatórios e previsões para a diretoria."
+          ],
+          "tags": [
+            "Liderança",
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/searadar/jobs/head-of-sales",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Sales 101: How to Sell Anything (49 Amazing Sales Tips)",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-sales-101-how-to-sell-anything-49-amazing-sales-tips-402726"
+            }
+          ],
+          "company_about": {
+            "text": "A SEARADAR é uma plataforma de viagens de iate com IA que desenha experiências de navegação personalizadas no mundo todo. Fundada em 2017, evoluiu de marketplace tradicional de fretamento para plataforma tecnológica de viagens, com acesso a mais de 20.000 iates. Tem sede em Portugal e opera de forma remote-first.",
+            "sector": "Plataforma de viagens e fretamento de iates",
+            "website": "https://searadar.com/",
+            "source_url": "https://www.linkedin.com/company/searadar",
+            "source_label": "Fonte: página oficial da SEARADAR no LinkedIn"
+          }
+        },
+        {
+          "slug": "founding-harness-engineer-clera",
+          "title": "Founding Harness Engineer",
+          "company": "Clera",
+          "area": "Tecnologia • Engenharia de Software",
+          "description": "Construir a infraestrutura central que permite que agentes de IA utilizem ferramentas de forma confiável, segura e com tomada de decisão contextual.",
+          "responsibilities": [
+            "Projetar e implementar runtime de agente para coleta de contexto, decisões, uso de ferramentas e aprovações.",
+            "Escrever prompts de sistema e criar testes de regressão para garantir comportamento seguro e útil.",
+            "Melhorar a confiabilidade em execuções longas, interrupções e implementar barreiras de segurança como portões de aprovação."
+          ],
+          "tags": [
+            "Desenvolvimento"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Claude Code: Harness Engineering Fundamentals",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/claude-code-harness-engineering-fundamentals"
+            }
+          ],
+          "company_about": {
+            "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+            "sector": "Recrutamento com inteligência artificial",
+            "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_label": "Fonte: página da Clera no Himalayas"
+          }
+        },
+        {
+          "slug": "senior-user-acquisition-manager-clera",
+          "title": "Senior User Acquisition Manager",
+          "company": "Clera",
+          "area": "Marketing • Aquisição de Usuários",
+          "description": "Gerenciar a aquisição paga no Meta para SaaS, otimizando orçamento, criativos e segmentação para maximizar retorno e atrair empresas de médio porte.",
+          "responsibilities": [
+            "Administrar alocação de orçamento e estratégia de campanhas Meta visando ROAS e LTV:CAC.",
+            "Analisar dados de performance, identificar padrões criativos e gerar briefs estruturados para a equipe de criação.",
+            "Executar testes de alta velocidade em audiências, criativos e estruturas, além de automatizar fluxos usando IA."
+          ],
+          "tags": [
+            "Sênior",
+            "Gestão"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/clera/jobs/senior-user-acquisition-manager-2608505786",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Analyze and Optimize User Retention",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/analyze-and-optimize-user-retention"
+            }
+          ],
+          "company_about": {
+            "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+            "sector": "Recrutamento com inteligência artificial",
+            "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_label": "Fonte: página da Clera no Himalayas"
+          }
+        },
+        {
+          "slug": "msr-project-portuguese-brazil-quality-control-welo-global",
+          "title": "MSR Project - Portuguese (Brazil) Quality Control",
+          "company": "Welo Global",
+          "area": "Qualidade • Avaliação de IA",
+          "description": "Avaliar respostas de modelo de IA em buscas em português, identificando falhas de relevância, qualidade e adequação regional, e documentar critérios de correção.",
+          "responsibilities": [
+            "Criar consultas de busca realistas para testar o modelo de IA.",
+            "Identificar e registrar falhas como relevância local, qualidade de fonte, informações desatualizadas ou linguagem inadequada.",
+            "Redigir instruções e critérios de avaliação para respostas corretas."
+          ],
+          "tags": [],
+          "source": "Jobicy",
+          "published_at": "2026-12-26",
+          "apply_url": "https://jobicy.com/jobs/171713-msr-project-portuguese-brazil-quality-control",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Welo Global oferece soluções multilíngues de conteúdo, dados e IA, incluindo localização empresarial, dados para treinamento de modelos de IA e tradução regulada. Segundo a empresa, atende mais de 2.000 clientes em mais de 300 idiomas.",
+            "sector": "Soluções multilíngues de conteúdo, dados e IA",
+            "website": "http://www.weloglobal.com",
+            "source_url": "https://www.weloglobal.com/",
+            "source_label": "Fonte: site oficial da Welo Global"
+          }
+        },
+        {
+          "slug": "senior-revenue-accountant-clera",
+          "title": "Senior Revenue Accountant",
+          "company": "Clera",
+          "area": "Finanças • Contabilidade",
+          "description": "Responsável pela contabilidade de receita, fechamento e supervisão de faturamento, garantindo conformidade com US GAAP e ASC 606 para contratos complexos.",
+          "responsibilities": [
+            "Aplicar US GAAP/ASC 606 a contratos, alocações e cronogramas de receita, documentando conclusões.",
+            "Executar atividades de fechamento de receita, incluindo lançamentos, provisões e reclassificações.",
+            "Conciliar contas a receber, receitas diferidas e saldos de barter, resolvendo discrepâncias de faturamento."
+          ],
+          "tags": [
+            "Sênior"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/clera/jobs/senior-revenue-accountant-6516604907",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Revenue and Expense Recognition",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-revenue-and-expense-recognition-534100"
+            }
+          ],
+          "company_about": {
+            "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+            "sector": "Recrutamento com inteligência artificial",
+            "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+            "source_label": "Fonte: página da Clera no Himalayas"
+          }
+        },
+        {
+          "slug": "senior-analytics-specialist-qventus",
+          "title": "Senior Analytics Specialist",
+          "company": "Qventus",
+          "area": "Tecnologia • Análise de Dados",
+          "description": "Conduzir projetos de análise avançada, criando produtos analíticos confiáveis e apoiando equipes de produto com insights baseados em dados.",
+          "responsibilities": [
+            "Liderar projetos de analytics desde a concepção até a entrega final.",
+            "Desenvolver produtos analíticos que gerem confiança e valor para os usuários.",
+            "Colaborar com equipes de produto para transformar dados em recomendações acionáveis."
+          ],
+          "tags": [
+            "Sênior",
+            "Dados e BI"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-26",
+          "apply_url": "https://jobicy.com/jobs/171691-senior-analytics-specialist-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Introduction to Analytics",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/great-learning-introduction-to-analytics-492454"
+            },
+            {
+              "title": "The Analytics Edge",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/edx-the-analytics-edge-1623"
+            }
+          ],
+          "company_about": {
+            "text": "A Qventus é uma empresa de automação de operações de saúde cuja plataforma une dados em tempo real, IA, machine learning e ciência comportamental para otimizar fluxos de ponta a ponta em hospitais. A plataforma se integra ao prontuário eletrônico (EHR) e inclui assistentes operacionais de IA para tarefas administrativas.",
+            "sector": "Automação de operações hospitalares com IA",
+            "website": "https://www.qventus.com",
+            "source_url": "https://www.qventus.com/solutions/healthcare-automation-platform/",
+            "source_label": "Fonte: site oficial da Qventus"
+          }
+        },
+        {
+          "slug": "sr-clinical-research-associate-brazil-alimentiv",
+          "title": "Sr. Clinical Research Associate (Brazil)",
+          "company": "Alimentiv",
+          "area": "Saúde • Pesquisa Clínica",
+          "description": "Monitorar sites clínicos no Brasil, assegurando que os estudos cumpram protocolos, normas regulatórias e padrões da Alimentiv.",
+          "responsibilities": [
+            "Realizar e coordenar atividades de monitoramento em sites clínicos.",
+            "Garantir a conformidade dos estudos com protocolos e requisitos da empresa.",
+            "Documentar achados, reportar desvios e assegurar a qualidade dos dados coletados."
+          ],
+          "tags": [
+            "Sênior",
+            "Saúde"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-25",
+          "apply_url": "https://jobicy.com/jobs/171664-sr-clinical-research-associate-brazil-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Drug Development and Clinical Research",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-drug-development-clinical-research-542321"
+            },
+            {
+              "title": "Improving Healthcare Through Clinical Research",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/clinical-research-4046"
+            }
+          ],
+          "company_about": {
+            "text": "A Alimentiv é uma organização de pesquisa clínica (CRO) focada em gastroenterologia, com raízes na pesquisa acadêmica em doenças gastrointestinais. Seu propósito declarado é transformar a vida de pessoas com distúrbios gastrointestinais por meio de pesquisa e desenvolvimento de ensaios clínicos. A empresa atua com rede global de centros de pesquisa.",
+            "sector": "Pesquisa clínica em gastroenterologia",
+            "website": "https://alimentiv.com/",
+            "source_url": "https://alimentiv.com/about-us/",
+            "source_label": "Fonte: site oficial da Alimentiv"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-25",
       "found": 17,
       "jobs": [
@@ -1324,331 +1605,6 @@
             "Desenvolvimento"
           ],
           "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)"
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-19",
-      "found": 36,
-      "jobs": [
-        {
-          "slug": "senior-ios-software-engineer-brazil-housecall-pro",
-          "title": "Senior iOS Software Engineer - Brazil",
-          "company": "Housecall Pro",
-          "area": "Tecnologia • Desenvolvimento Mobile",
-          "description": "Desenvolve aplicativos iOS que ajudam profissionais de serviços domésticos a otimizar suas operações, economizando tempo e melhorando a qualidade de vida.",
-          "responsibilities": [
-            "Desenvolver e manter apps iOS focados em fluxos de trabalho de serviços residenciais.",
-            "Colaborar com equipes globais para criar soluções escaláveis e de alta qualidade.",
-            "Participar de revisões de código e garantir boas práticas de desenvolvimento."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-19",
-          "apply_url": "https://jobicy.com/jobs/169953-senior-ios-software-engineer-brazil-2",
-          "featured": true,
-          "courses": [
-            {
-              "title": "iOS & Swift - The Complete iOS App Development Bootcamp",
-              "provider": "Class Central · Udemy",
-              "url": "https://www.classcentral.com/course/udemy-ios-13-app-development-bootcamp-61182"
-            },
-            {
-              "title": "Toward the Future of iOS Development with Swift",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/iosswift"
-            }
-          ],
-          "company_about": {
-            "text": "A Housecall Pro oferece uma plataforma SaaS para empresas de serviços residenciais, como climatização, encanamento, elétrica e limpeza. A ferramenta reúne agendamento, despacho de equipes, orçamentos, faturas e pagamentos. Segundo a empresa, ela atende mais de 45 mil negócios desse setor.",
-            "sector": "Software para serviços residenciais",
-            "website": "https://www.housecallpro.com/",
-            "source_url": "https://www.housecallpro.com/about/",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "renewals-manager-latam-gitlab",
-          "title": "Renewals Manager - LATAM",
-          "company": "GitLab",
-          "area": "Negócios • Gestão de Contas",
-          "description": "Responsável por conduzir a renovação de contratos com clientes da América Latina, garantindo retenção e expansão de receita para a plataforma GitLab.",
-          "responsibilities": [
-            "Gerenciar o ciclo completo de renovações de clientes LATAM.",
-            "Trabalhar junto a vendas e sucesso do cliente para identificar oportunidades de retenção.",
-            "Aplicar ferramentas de IA para otimizar processos de renovação."
-          ],
-          "tags": [
-            "Liderança",
-            "Gestão"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-19",
-          "apply_url": "https://jobicy.com/jobs/163189-renewals-manager-latam",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
-            "sector": "Software DevSecOps",
-            "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
-            "source_label": "Fonte: documento da empresa na SEC"
-          }
-        },
-        {
-          "slug": "operations-specialist-fresh-prints",
-          "title": "Operations Specialist",
-          "company": "Fresh Prints",
-          "area": "Operações • Estratégia Operacional",
-          "description": "Coordena operações de implantação para clientes enterprise da Pavus, garantindo execução tática e comunicação eficaz entre equipes técnicas e clientes.",
-          "responsibilities": [
-            "Organizar processos operacionais durante a fase de implantação de clientes.",
-            "Facilitar a comunicação entre equipes de produto e clientes durante eventos de sourcing.",
-            "Apoiar a execução tática e o acompanhamento de métricas de implantação."
-          ],
-          "tags": [
-            "Administração"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-19",
-          "apply_url": "https://jobicy.com/jobs/163186-operations-specialist",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Excel for Beginners",
-              "provider": "Class Central · Davidson College",
-              "url": "https://www.classcentral.com/course/excel-davidson-college-excel-for-beginners-85794"
-            },
-            {
-              "title": "Excel for Beginners",
-              "provider": "Class Central · Microsoft",
-              "url": "https://www.classcentral.com/course/great-learning-excel-for-beginners-492424"
-            }
-          ],
-          "company_about": {
-            "text": "A Fresh Prints produz vestuário e brindes personalizados, com foco em fraternidades, sororidades e clubes universitários nos Estados Unidos. A empresa diz trabalhar com mais de 260 campi e oferecer uma ferramenta online de design para os clientes criarem suas peças.",
-            "sector": "Vestuário personalizado",
-            "website": "https://www.freshprints.com/help-center",
-            "source_url": "https://www.freshprints.com/help-center",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "senior-performance-strategist-superside",
-          "title": "Senior Performance Strategist",
-          "company": "Superside",
-          "area": "Marketing • Performance",
-          "description": "Define estratégias de performance para campanhas, usando dados para orientar criativos e otimizar resultados de marcas globais.",
-          "responsibilities": [
-            "Integrar dados de performance em briefings estratégicos.",
-            "Conduzir projetos focados em otimização e testes criativos.",
-            "Desenvolver roteiros de teste e métricas de medição para campanhas."
-          ],
-          "tags": [
-            "Sênior"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-19",
-          "apply_url": "https://jobicy.com/jobs/163177-senior-performance-strategist",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Introduction to Performance Management",
-              "provider": "Class Central · Aalto University",
-              "url": "https://www.classcentral.com/course/aalto-university-executive-education-introduction-to-performance-management-550526"
-            }
-          ],
-          "company_about": {
-            "text": "A Superside é uma agência criativa que atua como equipe de design sob demanda para marcas, em modelo de assinatura. Oferece serviços como design, vídeo, anúncios e apresentações, com fluxos de trabalho apoiados por IA. A empresa afirma atender mais de 400 marcas globais.",
-            "sector": "Serviços criativos e design",
-            "website": "https://www.superside.com/vs-freelancers",
-            "source_url": "https://www.superside.com/vs-freelancers",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "netsuite-functional-consultant-owow",
-          "title": "NetSuite Functional Consultant",
-          "company": "OWOW",
-          "area": "Tecnologia • ERP",
-          "description": "Consultor funcional de NetSuite que configura e aprimora a estrutura financeira de clientes, atuando em contabilidade e processos do ERP.",
-          "responsibilities": [
-            "Conduzir workshops de requisitos com equipes financeiras dos clientes.",
-            "Configurar GL, contas a pagar/receber e processos de fechamento contábil.",
-            "Migrar dados financeiros, treinar usuários e apoiar o go-live."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-18",
-          "apply_url": "https://himalayas.app/companies/owow/jobs/netsuite-functional-consultant",
-          "featured": false,
-          "courses": [
-            {
-              "title": "NetSuite for Consultants",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/packt-netsuite-for-consultants"
-            },
-            {
-              "title": "NetSuite ERP: The Ultimate Complete ERP Training Course 2026",
-              "provider": "Class Central · Udemy",
-              "url": "https://www.classcentral.com/course/udemy-netsuite-erp-fundamentals-535342"
-            }
-          ]
-        },
-        {
-          "slug": "customer-success-manager-legal-teams-wansom-ai",
-          "title": "Customer Success Manager (Legal Teams)",
-          "company": "Wansom AI",
-          "area": "Negócios • Sucesso do Cliente",
-          "description": "Gerencia a adoção da plataforma Wansom AI por escritórios de advocacia e equipes jurídicas, garantindo valor rápido e renovação de contratos.",
-          "responsibilities": [
-            "Realizar onboarding, treinamentos e webinars para novos times jurídicos.",
-            "Monitorar a saúde das contas e antecipar riscos de churn.",
-            "Colaborar com vendas em renovações e transformar feedback em melhorias de produto."
-          ],
-          "tags": [
-            "Liderança",
-            "Atendimento"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-18",
-          "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/customer-success-manager-legal-teams",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
-            "sector": "Tecnologia jurídica (legal tech)",
-            "website": "https://wansom.ai",
-            "source_url": "https://wansom.ai",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "senior-full-stack-engineer-next-js-typescript-wansom-ai",
-          "title": "Senior Full-Stack Engineer (Next.js / TypeScript)",
-          "company": "Wansom AI",
-          "area": "Tecnologia • Desenvolvimento Full-Stack",
-          "description": "Desenvolve funcionalidades de ponta a ponta para a plataforma Wansom AI, usando Next.js, TypeScript e Postgres, integrando design e IA.",
-          "responsibilities": [
-            "Construir interfaces front-end em Next.js e integrar APIs.",
-            "Desenvolver e manter a camada de dados em Postgres.",
-            "Colaborar com produto, design e equipe de IA para entregar recursos confiáveis."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-18",
-          "apply_url": "https://himalayas.app/companies/wansom-ai/jobs/senior-full-stack-engineer-next-js-typescript",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Full-Stack Next.js, TypeScript, and AWS Course",
-              "provider": "Class Central · freeCodeCamp",
-              "url": "https://www.classcentral.com/course/freecodecamp-full-stack-next-js-typescript-and-aws-course-code-a-quote-generator-188152"
-            },
-            {
-              "title": "Next.js Tutorial for Beginners - Nextjs 13 with TypeScript",
-              "provider": "Class Central · Programming with Mosh",
-              "url": "https://www.classcentral.com/course/youtube-next-js-tutorial-for-beginners-nextjs-13-app-router-with-typescript-207206"
-            }
-          ],
-          "company_about": {
-            "text": "A Wansom AI oferece um espaço de trabalho jurídico com IA para advogados e escritórios. A plataforma cobre revisão de contratos, redação jurídica assistida, pesquisa em fontes primárias e acompanhamento regulatório em mais de 40 países.",
-            "sector": "Tecnologia jurídica (legal tech)",
-            "website": "https://wansom.ai",
-            "source_url": "https://wansom.ai",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "ivalua-consultant-modali-consulting",
-          "title": "Ivalua Consultant",
-          "company": "Modali Consulting",
-          "area": "Tecnologia • Consultoria",
-          "description": "Consultor Ivalua que implementa soluções source-to-pay, configurando fluxos, integrando dados e apoiando clientes públicos e privados.",
-          "responsibilities": [
-            "Coletar requisitos e transformar em designs e especificações Ivalua.",
-            "Configurar workflows, permissões e processos de compra na plataforma.",
-            "Executar testes, migrações de dados e produzir documentação de usuário."
-          ],
-          "tags": [],
-          "source": "Himalayas",
-          "published_at": "2026-12-18",
-          "apply_url": "https://himalayas.app/companies/modali-consulting/jobs/ivalua-consultant-6909880317",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A Modali Consulting é uma consultoria de tecnologia, compras (procurement) e estratégia. É parceira da Ivalua desde 2023 e implementa soluções source-to-pay, além de atuar com cadeia de suprimentos, análise de dados e machine learning.",
-            "sector": "Consultoria de tecnologia e procurement",
-            "website": "https://www.modali.com/services/ivalua",
-            "source_url": "https://www.ivalua.com/partners/modali-consulting/",
-            "source_label": "Fonte: página de parceiro da Ivalua"
-          }
-        },
-        {
-          "slug": "licensing-coordinator-contractor-duolingo",
-          "title": "Licensing Coordinator (Contractor)",
-          "company": "Duolingo",
-          "area": "Negócios • Licenciamento",
-          "description": "Coordena o portfólio de licenças da marca Duolingo, gerenciando pipeline, onboarding de licenciados e fluxo de materiais criativos.",
-          "responsibilities": [
-            "Gerenciar o pipeline de licenciamento, acompanhando marcos e prazos.",
-            "Onboard de licenciados, fornecendo diretrizes de marca e ativos criativos.",
-            "Roteirizar submissões de produtos e amostras para revisão interna."
-          ],
-          "tags": [
-            "Gestão"
-          ],
-          "source": "Remote OK",
-          "published_at": "2026-12-18",
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-licensing-coordinator-contractor-duolingo-1139194",
-          "featured": false,
-          "courses": [
-            {
-              "title": "IP Law Basics: Protecting & Licensing Tech Assets",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/ip-law-basics-protecting-licensing-tech-assets"
-            }
-          ],
-          "company_about": {
-            "text": "O Duolingo é uma empresa de educação cuja missão declarada é desenvolver a melhor educação do mundo e torná-la universalmente disponível. É conhecido pelo aplicativo de aprendizado de idiomas e também oferece o Duolingo English Test, exame de proficiência em inglês.",
-            "sector": "Educação / aprendizado de idiomas",
-            "website": "https://about.duolingo.com/",
-            "source_url": "https://about.duolingo.com/",
-            "source_label": "Fonte: site da empresa"
-          }
-        },
-        {
-          "slug": "head-of-marketing-communications-garden3d",
-          "title": "Head of Marketing & Communications",
-          "company": "garden3d",
-          "area": "Marketing • Comunicação",
-          "description": "Lidera a estratégia de marketing e comunicação da garden3d, contando a história da marca e ampliando sua presença global.",
-          "responsibilities": [
-            "Definir e executar a estratégia de marketing e comunicação da empresa.",
-            "Gerenciar canais digitais e campanhas para promover projetos e parceiros.",
-            "Liderar equipe criativa, alinhando mensagens com os valores da comunidade."
-          ],
-          "tags": [
-            "Liderança",
-            "Marketing"
-          ],
-          "source": "Remote OK",
-          "published_at": "2026-12-17",
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-marketing-communications-garden3d-1139114",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A garden3d se descreve como um coletivo criativo de propriedade dos trabalhadores. Reúne estúdios como XXIX (marca e identidade), Manhattan Hydraulics (design de software) e Sanctuary Computer (desenvolvimento de software), além de iniciativas de comunidade.",
-            "sector": "Coletivo criativo — design e software",
-            "website": "https://www.garden3d.net/how-garden3d-works/",
-            "source_url": "https://www.garden3d.net/how-garden3d-works/",
-            "source_label": "Fonte: site da empresa"
-          }
         }
       ]
     }

@@ -1,119 +1,161 @@
 {
-  "edition_date": "2026-12-25",
-  "found": 17,
+  "edition_date": "2026-12-26",
+  "found": 22,
   "jobs": [
     {
-      "slug": "senior-technology-market-analyst-semiconductor-materials-yole-group",
-      "title": "Senior Technology & Market Analyst - Semiconductor Materials",
-      "company": "Yole Group",
-      "area": "Tecnologia • Semicondutores",
-      "description": "Analista sênior responsável por analisar tendências tecnológicas, cenários competitivos e dinâmicas de mercado de materiais semicondutores, apoiando o lançamento de novos relatórios da Yole Group.",
+      "slug": "software-engineer-marketing-ai-automation-trm-labs",
+      "title": "Software Engineer, Marketing AI & Automation",
+      "company": "TRM Labs",
+      "area": "Tecnologia • Engenharia de Software",
+      "description": "Desenvolver produtos de IA que automatizam fluxos de trabalho de marketing na TRM Labs, criando agentes inteligentes e sistemas que geram insights acionáveis para acelerar a geração de oportunidades.",
       "responsibilities": [
-        "Analisar tendências tecnológicas e de mercado em materiais semicondutores.",
-        "Avaliar paisagens competitivas e estratégias de players da cadeia de suprimentos.",
-        "Contribuir ao desenvolvimento e publicação de relatórios especializados."
+        "Construir produtos de IA zero-to-one que transformam a operação de Marketing.",
+        "Desenvolver agentes autônomos que automatizam fluxos de trabalho complexos de marketing.",
+        "Criar sistemas que fornecem insights acionáveis e aceleram a geração de pipeline."
       ],
       "tags": [
-        "Sênior",
-        "Dados e BI"
+        "Inteligência Artificial"
       ],
-      "source": "Himalayas",
-      "published_at": "2026-12-25",
-      "apply_url": "https://himalayas.app/companies/yole-group/jobs/senior-technology-market-analyst-semiconductor-materials",
+      "source": "Jobicy",
+      "published_at": "2026-12-26",
+      "apply_url": "https://jobicy.com/jobs/171758-software-engineer-marketing-ai-automation",
       "featured": true,
       "courses": [
         {
-          "title": "Market Analysis",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/entrepreneurship-market-analysis?specialization=it-entrepreneurship-startup"
+          "title": "SALESmanago - Marketing Automation Academy",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/udemy-salesmanago-marketing-automation-academy-48477"
         },
         {
-          "title": "Market Research and Analysis for Tech Industries",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/market-research-and-analysis-for-tech-industries"
+          "title": "Introduction - Pardot (Salesforce B2B Marketing Automation)",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/udemy-introduction-pardot-salesforce-68901"
         }
       ],
       "company_about": {
-        "text": "A Yole Group é uma empresa internacional reconhecida pela análise de mercados, desenvolvimentos tecnológicos e cadeias de suprimentos dos setores de semicondutores, fotônica e eletrônica. Atende empresas industriais, investidores e organizações de P&D com pesquisa de mercado, análise de tecnologia, estratégia e custos.",
-        "sector": "Pesquisa de mercado de semicondutores e eletrônica",
-        "website": "http://www.yolegroup.com",
-        "source_url": "https://www.linkedin.com/company/yole-group",
-        "source_label": "Fonte: página oficial da Yole Group no LinkedIn"
+        "text": "A TRM Labs é uma empresa de inteligência em blockchain que ajuda instituições financeiras, empresas de criptoativos e órgãos governamentais a detectar, investigar e responder a crimes financeiros relacionados a criptoativos. Seus produtos rastreiam fluxos ligados a golpes, ataques e financiamento ao terrorismo.",
+        "sector": "Inteligência em blockchain e conformidade",
+        "website": "https://www.trmlabs.com",
+        "source_url": "https://www.trmlabs.com/resources/blog/how-data-engineering-makes-trms-blockchain-intelligence-possible",
+        "source_label": "Fonte: site oficial da TRM Labs"
       }
     },
     {
-      "slug": "manager-training-and-enablement-cloudbeds",
-      "title": "Manager, Training and Enablement",
-      "company": "Cloudbeds",
-      "area": "Recursos Humanos • Capacitação",
-      "description": "Gerente que lidera a equipe de treinamento e capacitação, desenvolvendo programas de formação de colaboradores e clientes da Cloudbeds sobre o uso da plataforma e operações hoteleiras.",
+      "slug": "head-of-sales-searadar",
+      "title": "Head of Sales",
+      "company": "SEARADAR",
+      "area": "Negócios • Vendas",
+      "description": "Liderar a área comercial da SEARADAR, definindo estratégias de vendas, formando e gerenciando equipe e impulsionando o crescimento de receita.",
       "responsibilities": [
-        "Liderar a equipe de treinamento e capacitação de colaboradores e clientes.",
-        "Desenvolver e entregar programas de formação sobre a plataforma e operações hoteleiras.",
-        "Medir a eficácia dos treinamentos e ajustar conteúdos conforme necessidade."
+        "Desenvolver e executar estratégia de vendas alinhada aos objetivos de crescimento da empresa.",
+        "Recrutar, treinar e gerir equipe de vendas com metas claras e acompanhamento de performance.",
+        "Conduzir o aumento de receita, superando metas e fornecendo relatórios e previsões para a diretoria."
       ],
       "tags": [
         "Liderança",
-        "Gestão"
+        "Comercial"
       ],
-      "source": "Jobicy",
-      "published_at": "2026-12-25",
-      "apply_url": "https://jobicy.com/jobs/171415-manager-training-and-enablement-3",
+      "source": "Himalayas",
+      "published_at": "2026-12-26",
+      "apply_url": "https://himalayas.app/companies/searadar/jobs/head-of-sales",
       "featured": false,
-      "courses": [],
+      "courses": [
+        {
+          "title": "Sales 101: How to Sell Anything (49 Amazing Sales Tips)",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/udemy-sales-101-how-to-sell-anything-49-amazing-sales-tips-402726"
+        }
+      ],
       "company_about": {
-        "text": "A Cloudbeds é um sistema de gestão hoteleira fundado em 2012, cuja plataforma unifica operações, distribuição, experiência do hóspede e marketing de receita. Segundo a empresa, é usado por dezenas de milhares de propriedades em mais de 150 países.",
-        "sector": "Software de gestão hoteleira",
-        "website": "https://www.cloudbeds.com/",
-        "source_url": "https://www.cloudbeds.com/our-story/",
-        "source_label": "Fonte: site oficial da Cloudbeds"
+        "text": "A SEARADAR é uma plataforma de viagens de iate com IA que desenha experiências de navegação personalizadas no mundo todo. Fundada em 2017, evoluiu de marketplace tradicional de fretamento para plataforma tecnológica de viagens, com acesso a mais de 20.000 iates. Tem sede em Portugal e opera de forma remote-first.",
+        "sector": "Plataforma de viagens e fretamento de iates",
+        "website": "https://searadar.com/",
+        "source_url": "https://www.linkedin.com/company/searadar",
+        "source_label": "Fonte: página oficial da SEARADAR no LinkedIn"
       }
     },
     {
-      "slug": "1209-technical-business-analyst-gofasti",
-      "title": "1209 - Technical Business Analyst",
-      "company": "GoFasti",
-      "area": "Tecnologia • Análise de Negócios",
-      "description": "Analista de Negócios Técnico que domina a plataforma Sunlight Enterprise, realiza demonstrações, configura regras de subscrição e processos, e elabora requisitos para clientes e prospects.",
+      "slug": "founding-harness-engineer-clera",
+      "title": "Founding Harness Engineer",
+      "company": "Clera",
+      "area": "Tecnologia • Engenharia de Software",
+      "description": "Construir a infraestrutura central que permite que agentes de IA utilizem ferramentas de forma confiável, segura e com tomada de decisão contextual.",
       "responsibilities": [
-        "Dominar a plataforma Sunlight Enterprise e seus módulos de política, sinistros e cobrança.",
-        "Realizar demonstrações de produto e configurar regras de subscrição e fluxos.",
-        "Levantar e documentar requisitos de clientes e prospects."
+        "Projetar e implementar runtime de agente para coleta de contexto, decisões, uso de ferramentas e aprovações.",
+        "Escrever prompts de sistema e criar testes de regressão para garantir comportamento seguro e útil.",
+        "Melhorar a confiabilidade em execuções longas, interrupções e implementar barreiras de segurança como portões de aprovação."
       ],
       "tags": [
-        "Dados e BI"
+        "Desenvolvimento"
       ],
-      "source": "Jobicy",
-      "published_at": "2026-12-25",
-      "apply_url": "https://jobicy.com/jobs/171378-1209-technical-business-analyst",
+      "source": "Himalayas",
+      "published_at": "2026-12-26",
+      "apply_url": "https://himalayas.app/companies/clera/jobs/founding-harness-engineer-1864797819",
       "featured": false,
-      "courses": [],
+      "courses": [
+        {
+          "title": "Claude Code: Harness Engineering Fundamentals",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/claude-code-harness-engineering-fundamentals"
+        }
+      ],
       "company_about": {
-        "text": "A GoFasti, lançada em fevereiro de 2021, conecta profissionais qualificados da América Latina a empresas ao redor do mundo para montar equipes remotas. A empresa faz a seleção e a contratação dos especialistas e declara mais de dez anos de experiência da equipe contratando na região.",
-        "sector": "Recrutamento de talentos remotos da América Latina",
-        "website": "https://www.gofasti.com",
-        "source_url": "https://www.gofasti.com/about-us",
-        "source_label": "Fonte: site oficial da GoFasti"
+        "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+        "sector": "Recrutamento com inteligência artificial",
+        "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_label": "Fonte: página da Clera no Himalayas"
       }
     },
     {
-      "slug": "scout-junior-quality-coordinator-portuguese-brazil-welo-global",
-      "title": "*Scout Junior Quality Coordinator - Portuguese (Brazil)",
+      "slug": "senior-user-acquisition-manager-clera",
+      "title": "Senior User Acquisition Manager",
+      "company": "Clera",
+      "area": "Marketing • Aquisição de Usuários",
+      "description": "Gerenciar a aquisição paga no Meta para SaaS, otimizando orçamento, criativos e segmentação para maximizar retorno e atrair empresas de médio porte.",
+      "responsibilities": [
+        "Administrar alocação de orçamento e estratégia de campanhas Meta visando ROAS e LTV:CAC.",
+        "Analisar dados de performance, identificar padrões criativos e gerar briefs estruturados para a equipe de criação.",
+        "Executar testes de alta velocidade em audiências, criativos e estruturas, além de automatizar fluxos usando IA."
+      ],
+      "tags": [
+        "Sênior",
+        "Gestão"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-26",
+      "apply_url": "https://himalayas.app/companies/clera/jobs/senior-user-acquisition-manager-2608505786",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Analyze and Optimize User Retention",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/analyze-and-optimize-user-retention"
+        }
+      ],
+      "company_about": {
+        "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+        "sector": "Recrutamento com inteligência artificial",
+        "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_label": "Fonte: página da Clera no Himalayas"
+      }
+    },
+    {
+      "slug": "msr-project-portuguese-brazil-quality-control-welo-global",
+      "title": "MSR Project - Portuguese (Brazil) Quality Control",
       "company": "Welo Global",
-      "area": "Qualidade • Avaliação",
-      "description": "Coordenador júnior de qualidade que apoia o projeto de avaliação de buscas, analisando desempenho, produzindo relatórios estatísticos e fornecendo feedback a avaliadores em português e inglês.",
+      "area": "Qualidade • Avaliação de IA",
+      "description": "Avaliar respostas de modelo de IA em buscas em português, identificando falhas de relevância, qualidade e adequação regional, e documentar critérios de correção.",
       "responsibilities": [
-        "Analisar dados de desempenho de qualidade e gerar relatórios estatísticos.",
-        "Fornecer feedback e suporte aos avaliadores sobre melhores práticas.",
-        "Auxiliar na criação de documentação e avaliações internas."
+        "Criar consultas de busca realistas para testar o modelo de IA.",
+        "Identificar e registrar falhas como relevância local, qualidade de fonte, informações desatualizadas ou linguagem inadequada.",
+        "Redigir instruções e critérios de avaliação para respostas corretas."
       ],
-      "tags": [
-        "Júnior",
-        "Gestão"
-      ],
+      "tags": [],
       "source": "Jobicy",
-      "published_at": "2026-12-25",
-      "apply_url": "https://jobicy.com/jobs/171373-scout-junior-quality-coordinator-portuguese-brazil-2",
+      "published_at": "2026-12-26",
+      "apply_url": "https://jobicy.com/jobs/171713-msr-project-portuguese-brazil-quality-control",
       "featured": false,
       "courses": [],
       "company_about": {
@@ -125,120 +167,114 @@
       }
     },
     {
-      "slug": "principal-product-manager-hts-api-marketplace-hopper",
-      "title": "Principal Product Manager, HTS API Marketplace",
-      "company": "Hopper",
-      "area": "Tecnologia • Produto",
-      "description": "Product Manager sênior que cria e define o marketplace de APIs HTS da Hopper, estruturando ofertas, precificação e experiência de integração para parceiros corporativos, trabalhando de 0 a 1.",
+      "slug": "senior-revenue-accountant-clera",
+      "title": "Senior Revenue Accountant",
+      "company": "Clera",
+      "area": "Finanças • Contabilidade",
+      "description": "Responsável pela contabilidade de receita, fechamento e supervisão de faturamento, garantindo conformidade com US GAAP e ASC 606 para contratos complexos.",
       "responsibilities": [
-        "Definir a oferta, precificação e experiência de integração do marketplace de APIs.",
-        "Trabalhar com PMs de capacidades técnicas para empacotar produtos comerciais.",
-        "Utilizar ferramentas de IA e prototipagem rápida para validar fluxos de parceiros."
+        "Aplicar US GAAP/ASC 606 a contratos, alocações e cronogramas de receita, documentando conclusões.",
+        "Executar atividades de fechamento de receita, incluindo lançamentos, provisões e reclassificações.",
+        "Conciliar contas a receber, receitas diferidas e saldos de barter, resolvendo discrepâncias de faturamento."
+      ],
+      "tags": [
+        "Sênior"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-26",
+      "apply_url": "https://himalayas.app/companies/clera/jobs/senior-revenue-accountant-6516604907",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Revenue and Expense Recognition",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/coursera-revenue-and-expense-recognition-534100"
+        }
+      ],
+      "company_about": {
+        "text": "A Clera conecta profissionais a vagas e projetos em empresas inovadoras, combinando uma plataforma de recrutamento com IA e uma rede global de talentos. Segundo a empresa, candidatos podem explorar vagas em tempo integral e projetos independentes com parceiros por meio da plataforma.",
+        "sector": "Recrutamento com inteligência artificial",
+        "website": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_url": "https://himalayas.app/companies/clera/jobs/founding-gtm-7042723767?utm_source=api",
+        "source_label": "Fonte: página da Clera no Himalayas"
+      }
+    },
+    {
+      "slug": "senior-analytics-specialist-qventus",
+      "title": "Senior Analytics Specialist",
+      "company": "Qventus",
+      "area": "Tecnologia • Análise de Dados",
+      "description": "Conduzir projetos de análise avançada, criando produtos analíticos confiáveis e apoiando equipes de produto com insights baseados em dados.",
+      "responsibilities": [
+        "Liderar projetos de analytics desde a concepção até a entrega final.",
+        "Desenvolver produtos analíticos que gerem confiança e valor para os usuários.",
+        "Colaborar com equipes de produto para transformar dados em recomendações acionáveis."
       ],
       "tags": [
         "Sênior",
-        "Gestão"
+        "Dados e BI"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-24",
-      "apply_url": "https://jobicy.com/jobs/171295-principal-product-manager-hts-api-marketplace-2",
+      "published_at": "2026-12-26",
+      "apply_url": "https://jobicy.com/jobs/171691-senior-analytics-specialist-2",
       "featured": false,
       "courses": [
         {
-          "title": "Product Management",
+          "title": "Introduction to Analytics",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-product-management-a-110764"
+          "url": "https://www.classcentral.com/course/great-learning-introduction-to-analytics-492454"
         },
         {
-          "title": "Product Management Essentials",
+          "title": "The Analytics Edge",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/product-management-essentials-56526"
+          "url": "https://www.classcentral.com/course/edx-the-analytics-edge-1623"
         }
       ],
       "company_about": {
-        "text": "A Hopper é uma plataforma global de tecnologia de viagens que opera os canais de consumo da marca, como o aplicativo e o site, e os canais diretos de parceiros por meio da HTS (Hopper Technology Solutions), sua divisão B2B. A HTS trabalha com bancos, companhias aéreas e provedores de viagens.",
-        "sector": "Tecnologia de viagens",
-        "website": "https://hts.hopper.com/",
-        "source_url": "https://hts.hopper.com/industry-recognition-awards/hopper-and-hts-hopper-technology-solutions-rank-among-top-companies-in-the",
-        "source_label": "Fonte: site oficial da HTS (Hopper)"
+        "text": "A Qventus é uma empresa de automação de operações de saúde cuja plataforma une dados em tempo real, IA, machine learning e ciência comportamental para otimizar fluxos de ponta a ponta em hospitais. A plataforma se integra ao prontuário eletrônico (EHR) e inclui assistentes operacionais de IA para tarefas administrativas.",
+        "sector": "Automação de operações hospitalares com IA",
+        "website": "https://www.qventus.com",
+        "source_url": "https://www.qventus.com/solutions/healthcare-automation-platform/",
+        "source_label": "Fonte: site oficial da Qventus"
       }
     },
     {
-      "slug": "head-of-product-marketing-lattice",
-      "title": "Head of Product Marketing",
-      "company": "Lattice",
-      "area": "Marketing • Produto",
-      "description": "Head de Product Marketing que define posicionamento, mensagens e estratégias de go-to-market para a plataforma Lattice e o novo produto Pace, liderando a equipe e impulsionando crescimento up-market.",
+      "slug": "sr-clinical-research-associate-brazil-alimentiv",
+      "title": "Sr. Clinical Research Associate (Brazil)",
+      "company": "Alimentiv",
+      "area": "Saúde • Pesquisa Clínica",
+      "description": "Monitorar sites clínicos no Brasil, assegurando que os estudos cumpram protocolos, normas regulatórias e padrões da Alimentiv.",
       "responsibilities": [
-        "Criar posicionamento, mensagens e diferenciação competitiva para Lattice e Pace.",
-        "Desenvolver estratégias segmentadas de GTM em colaboração com vendas e sucesso do cliente.",
-        "Liderar a equipe de product marketing e medir resultados de aquisição e retenção."
+        "Realizar e coordenar atividades de monitoramento em sites clínicos.",
+        "Garantir a conformidade dos estudos com protocolos e requisitos da empresa.",
+        "Documentar achados, reportar desvios e assegurar a qualidade dos dados coletados."
       ],
       "tags": [
-        "Liderança",
-        "Marketing"
+        "Sênior",
+        "Saúde"
       ],
-      "source": "Remote OK",
-      "published_at": "2026-12-24",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-head-of-product-marketing-lattice-1139492",
+      "source": "Jobicy",
+      "published_at": "2026-12-25",
+      "apply_url": "https://jobicy.com/jobs/171664-sr-clinical-research-associate-brazil-2",
       "featured": false,
       "courses": [
         {
-          "title": "Learn Product Marketing: Go-To-Market Strategy with Projects",
+          "title": "Drug Development and Clinical Research",
           "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-learn-product-marketing-go-to-market-strategy-with-projects-404690"
+          "url": "https://www.classcentral.com/course/coursera-drug-development-clinical-research-542321"
         },
         {
-          "title": "Product Marketing Foundations",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/product-marketing-foundations"
+          "title": "Improving Healthcare Through Clinical Research",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/clinical-research-4046"
         }
       ],
       "company_about": {
-        "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
-        "sector": "Software de RH e gestão de performance",
-        "website": "https://lattice.com",
-        "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
-        "source_label": "Fonte: site oficial da Lattice"
-      }
-    },
-    {
-      "slug": "creative-director-lattice",
-      "title": "Creative Director",
-      "company": "Lattice",
-      "area": "Marketing • Criação",
-      "description": "Diretor criativo responsável por definir a visão e identidade visual da Lattice, traduzindo estratégias de negócios em campanhas, branding e experiências criativas, liderando equipe de criação.",
-      "responsibilities": [
-        "Definir a direção criativa, identidade visual e expressão de marca da Lattice.",
-        "Transformar estratégias de negócios em conceitos e campanhas criativas.",
-        "Liderar a equipe de criação e garantir consistência em todas as peças de comunicação."
-      ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
-      "source": "Remote OK",
-      "published_at": "2026-12-24",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-creative-director-lattice-1139491",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Introduction to Creative Direction: Pitch Your \"Big Idea\"",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/skillshare-introduction-to-creative-direction-pitch-your-big-idea-82962"
-        },
-        {
-          "title": "Branding Essentials for Designers",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/creativelive-how-build-brand-essentials-designers-37152"
-        }
-      ],
-      "company_about": {
-        "text": "A Lattice é uma plataforma de pessoas e performance para equipes de RH, com ferramentas de metas, feedback e gestão de desempenho. Em novembro de 2026, a empresa apresentou o Pace, plataforma de performance de negócios para pessoas e agentes de IA trabalhando juntos, com acesso antecipado previsto para dezembro de 2026.",
-        "sector": "Software de RH e gestão de performance",
-        "website": "https://lattice.com",
-        "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
-        "source_label": "Fonte: site oficial da Lattice"
+        "text": "A Alimentiv é uma organização de pesquisa clínica (CRO) focada em gastroenterologia, com raízes na pesquisa acadêmica em doenças gastrointestinais. Seu propósito declarado é transformar a vida de pessoas com distúrbios gastrointestinais por meio de pesquisa e desenvolvimento de ensaios clínicos. A empresa atua com rede global de centros de pesquisa.",
+        "sector": "Pesquisa clínica em gastroenterologia",
+        "website": "https://alimentiv.com/",
+        "source_url": "https://alimentiv.com/about-us/",
+        "source_label": "Fonte: site oficial da Alimentiv"
       }
     }
   ]
