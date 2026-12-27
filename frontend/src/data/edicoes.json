@@ -1,6 +1,345 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-27",
+      "found": 25,
+      "jobs": [
+        {
+          "slug": "senior-forward-deployed-engineer-full-stack-ai-oowlish-technology",
+          "title": "Senior Forward Deployed Engineer — Full Stack & AI",
+          "company": "Oowlish Technology",
+          "area": "Tecnologia • Engenharia de Software",
+          "description": "Como Senior Forward Deployed Engineer focado em Full Stack e IA, você criará soluções digitais avançadas para clientes dos EUA e Europa, atuando remotamente e colaborando com equipes globais.",
+          "responsibilities": [
+            "Desenvolver aplicações full-stack integrando componentes de inteligência artificial.",
+            "Colaborar com clientes internacionais para entender requisitos e entregar soluções.",
+            "Participar ativamente de projetos remotos, garantindo qualidade e impacto global."
+          ],
+          "tags": [
+            "Sênior",
+            "Inteligência Artificial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-27",
+          "apply_url": "https://jobicy.com/jobs/172027-senior-forward-deployed-engineer-full-stack-ai-2",
+          "featured": true,
+          "courses": [
+            {
+              "title": "AI FDE: The Forward Deployed Engineer & Agentic AI Architect",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-ai-fde-forward-deployed-engineer-agentic-ai-architect-608854"
+            },
+            {
+              "title": "The FDE Playbook for AI Startups - Forward Deployed Engineer Strategy and Implementation",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/youtube-the-fde-playbook-for-ai-startups-with-bob-mcgrew-489304"
+            }
+          ],
+          "company_about": {
+            "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+            "sector": "Desenvolvimento de software e produtos digitais",
+            "website": "https://www.oowlish.com/work-with-us/",
+            "source_url": "https://www.oowlish.com/industries/saas-solutions",
+            "source_label": "Fonte: site oficial da Oowlish"
+          }
+        },
+        {
+          "slug": "senior-forward-deployed-engineer-data-engineering-ai-oowlish-technology",
+          "title": "Senior Forward Deployed Engineer — Data Engineering & AI",
+          "company": "Oowlish Technology",
+          "area": "Tecnologia • Engenharia de Dados",
+          "description": "Senior Forward Deployed Engineer especializado em Data Engineering e IA, responsável por construir pipelines de dados inteligentes para clientes globais, em ambiente remoto.",
+          "responsibilities": [
+            "Projetar e implementar pipelines de dados com recursos de IA.",
+            "Trabalhar junto a clientes dos EUA e Europa para atender demandas de dados.",
+            "Contribuir para soluções digitais inovadoras em projetos distribuídos."
+          ],
+          "tags": [
+            "Sênior",
+            "Inteligência Artificial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-27",
+          "apply_url": "https://jobicy.com/jobs/172024-senior-forward-deployed-engineer-data-engineering-ai-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "AI FDE: The Forward Deployed Engineer & Agentic AI Architect",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-ai-fde-forward-deployed-engineer-agentic-ai-architect-608854"
+            },
+            {
+              "title": "IBM Forward Deployed Engineer for Enterprise AI Professional Certificate",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/professional-certificates/ibm-forward-deployed-engineer-for-enterprise-ai"
+            }
+          ],
+          "company_about": {
+            "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+            "sector": "Desenvolvimento de software e produtos digitais",
+            "website": "https://www.oowlish.com/work-with-us/",
+            "source_url": "https://www.oowlish.com/industries/saas-solutions",
+            "source_label": "Fonte: site oficial da Oowlish"
+          }
+        },
+        {
+          "slug": "full-stack-web-engineer-python-react-oowlish-technology",
+          "title": "Full Stack Web Engineer (Python & React)",
+          "company": "Oowlish Technology",
+          "area": "Tecnologia • Desenvolvimento Web",
+          "description": "Engenheiro Web Full Stack (Python & React) senior, encarregado de criar uma aplicação web de chat moderna, atuando em equipe remota para clientes internacionais.",
+          "responsibilities": [
+            "Desenvolver front-end em React e back-end em Python para a plataforma de chat.",
+            "Implementar funcionalidades completas, garantindo usabilidade e desempenho.",
+            "Manter a qualidade do código e colaborar com times distribuídos."
+          ],
+          "tags": [
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-27",
+          "apply_url": "https://jobicy.com/jobs/172018-full-stack-web-engineer-python-react-3",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Full-stack AI Applications with Python and React",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/pluralsight-full-stack-ai-applications-python-react-449746"
+            }
+          ],
+          "company_about": {
+            "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+            "sector": "Desenvolvimento de software e produtos digitais",
+            "website": "https://www.oowlish.com/work-with-us/",
+            "source_url": "https://www.oowlish.com/industries/saas-solutions",
+            "source_label": "Fonte: site oficial da Oowlish"
+          }
+        },
+        {
+          "slug": "senior-solutions-architect-latam-public-sector-gitlab",
+          "title": "Senior Solutions Architect, LATAM Public Sector",
+          "company": "GitLab",
+          "area": "Tecnologia • DevSecOps",
+          "description": "Senior Solutions Architect para o setor público da LATAM na GitLab, projetando arquiteturas DevSecOps que aceleram a transformação digital dos clientes.",
+          "responsibilities": [
+            "Arquitetar soluções DevSecOps adaptadas ao setor público latino-americano.",
+            "Orientar clientes na adoção da plataforma GitLab e boas práticas de segurança.",
+            "Integrar recursos de IA nos fluxos de trabalho para melhorar eficiência."
+          ],
+          "tags": [
+            "Sênior"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-26",
+          "apply_url": "https://jobicy.com/jobs/171996-senior-solutions-architect-latam-public-sector",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Preparación para el examen: AWS Certified Solutions Architect - Professional (Español LATAM)",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/preparacion-para-el-examen-aws-certified-solutions-architect-professional-espanol-latam-exam-readine-282625"
+            }
+          ],
+          "company_about": {
+            "text": "A GitLab desenvolve uma plataforma DevSecOps entregue como uma única aplicação, usada por diferentes tipos de organizações. A empresa opera em modelo totalmente remoto e oferece a plataforma em versão autogerenciada e como serviço em nuvem (SaaS). O projeto começou como código aberto em 2011 e a empresa foi incorporada em 2014.",
+            "sector": "Software DevSecOps",
+            "source_url": "https://www.sec.gov/Archives/edgar/data/1653482/000162828024050129/R8.htm",
+            "source_label": "Fonte: documento da empresa na SEC"
+          }
+        },
+        {
+          "slug": "full-time-leasing-operations-lead-elevate-rentals",
+          "title": "Full-Time Leasing Operations Lead",
+          "company": "Elevate Rentals",
+          "area": "Gestão • Liderança",
+          "description": "Oportunidade remota para liderar as operações de locação da Elevate Rentals, apoiando as operações em Rockland County, Nova York, com sobreposição de horário com a equipe de Nova York. Segundo o anúncio, a vaga é para candidatos na América Latina ou nas Filipinas; confirme a elegibilidade para o Brasil no anúncio original.",
+          "responsibilities": [
+            "Manter cada locação em andamento, do novo endereço até a candidatura completa pronta para revisão.",
+            "Apoiar as operações de locação em Rockland County, Nova York, com sobreposição de horário com a equipe local.",
+            "Coordenar o fluxo operacional de locações em tempo integral e de forma remota."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "Segundo o anúncio original, a Elevate Rentals mantém operações de locação de imóveis em Rockland County, Nova York. A vaga apoia essas operações com equipe remota e sobreposição de horário com a equipe de Nova York, enquanto proprietário ou corretor cuida das decisões finais e das conversas principais com locadores.",
+            "sector": "Operações de locação de imóveis",
+            "website": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead",
+            "source_url": "https://himalayas.app/companies/elevate-rentals/jobs/full-time-leasing-operations-lead",
+            "source_label": "Fonte: anúncio original no Himalayas"
+          }
+        },
+        {
+          "slug": "chief-operating-officer-coo-birdfeed-ai",
+          "title": "Chief Operating Officer (COO)",
+          "company": "Birdfeed AI",
+          "area": "Gestão • Operações",
+          "description": "Oportunidade remota para atuar como Chief Operating Officer (COO) na Birdfeed AI, conduzindo a operação do dia a dia para que o CEO foque em produto e crescimento.",
+          "responsibilities": [
+            "Transformar as prioridades do CEO em planos claros, responsáveis e prazos, e acompanhar a execução.",
+            "Conduzir o ritmo operacional: planejamento semanal, reuniões, atualizações e acompanhamentos.",
+            "Cuidar das bases operacionais: administração financeira, jurídico e conformidade, ferramentas e fornecedores."
+          ],
+          "tags": [],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo",
+          "featured": false,
+          "courses": [
+            {
+              "title": "COO Course: Chief Operating Officer, Ops, 180+ Tools",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-coo-essentials-master-operational-excellence-and-leadership-565862"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo o anúncio original, a Birdfeed é um aplicativo para Shopify que mostra a lojistas se o ChatGPT cita a loja quando consumidores perguntam o que comprar, quem é citado no lugar e o que as respostas erram. O produto está em pré-lançamento, em preparação para envio à Shopify App Store.",
+            "sector": "Aplicativo para Shopify e visibilidade em IA",
+            "website": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo",
+            "source_url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-operating-officer-coo",
+            "source_label": "Fonte: anúncio original no Himalayas"
+          }
+        },
+        {
+          "slug": "chief-technology-officer-cto-birdfeed-ai",
+          "title": "Chief Technology Officer (CTO)",
+          "company": "Birdfeed AI",
+          "area": "Tecnologia",
+          "description": "Oportunidade remota para atuar como Chief Technology Officer (CTO) na Birdfeed AI, na área de Tecnologia, com responsabilidade por toda a parte técnica do produto.",
+          "responsibilities": [
+            "Construir e entregar o produto Birdfeed de ponta a ponta.",
+            "Colocar o produto no ar e mantê-lo confiável, seguro e rápido conforme o uso cresce.",
+            "Escolher ferramentas, stack e arquitetura, mantendo as decisões simples."
+          ],
+          "tags": [
+            "Tecnologia"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Certified Chief Technology Officer (CTO) Mastery Program",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-chief-technology-officercto-mastery-program-499775"
+            },
+            {
+              "title": "Executive Diploma of Chief Technology Officer",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-executive-diploma-of-chief-technology-offic-303806"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo o anúncio original, a Birdfeed é um aplicativo para Shopify que mostra a lojistas se o ChatGPT cita a loja quando consumidores perguntam o que comprar, quem é citado no lugar e o que as respostas erram. O produto está em pré-lançamento, em preparação para envio à Shopify App Store.",
+            "sector": "Aplicativo para Shopify e visibilidade em IA",
+            "website": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto",
+            "source_url": "https://himalayas.app/companies/birdfeed-ai/jobs/chief-technology-officer-cto",
+            "source_label": "Fonte: anúncio original no Himalayas"
+          }
+        },
+        {
+          "slug": "ai-safety-evaluator-italian-deccan-ai",
+          "title": "AI Safety Evaluator – Italian",
+          "company": "Deccan AI",
+          "area": "Tecnologia • Inteligência Artificial",
+          "description": "Oportunidade para atuar como AI Safety Evaluator – Italian na Deccan AI, avaliando respostas de IA em italiano. Atenção: o anúncio indica localização exigida em Budapeste, Hungria, e contrato de 3 a 6 meses — confirme a elegibilidade no anúncio original antes de se candidatar.",
+          "responsibilities": [
+            "Avaliar respostas geradas por IA em italiano, incluindo precisão de memória e recuperação de informações.",
+            "Identificar possíveis preocupações de privacidade e tratamento de dados.",
+            "Atuar em contrato de 3 a 6 meses, com localização indicada no anúncio como Budapeste, Hungria."
+          ],
+          "tags": [
+            "Inteligência Artificial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-26",
+          "apply_url": "https://himalayas.app/companies/deccan-ai/jobs/ai-safety-evaluator-italian",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Deccan AI fornece dados de pós-treinamento e avaliação para laboratórios de IA de fronteira e empresas. A empresa atua com avaliações, benchmarks e conjuntos de dados para melhorar o desempenho de modelos. Seu site oficial apresenta a plataforma como apoio para construir, implantar e avaliar soluções de IA.",
+            "sector": "Dados e avaliação de IA",
+            "website": "https://www.deccan.ai/",
+            "source_url": "https://www.deccan.ai/",
+            "source_label": "Fonte: site oficial da Deccan AI"
+          }
+        },
+        {
+          "slug": "staff-machine-learning-scientist-r14406-oportun",
+          "title": "Staff Machine Learning Scientist (R14406)",
+          "company": "Oportun",
+          "area": "Tecnologia • Inteligência Artificial",
+          "description": "Oportunidade remota para atuar como Staff Machine Learning Scientist (R14406) na Oportun, na área de Inteligência Artificial, com liderança científica em equipes e projetos.",
+          "responsibilities": [
+            "Exercer liderança científica em várias equipes, projetos e domínios técnicos relacionados.",
+            "Desenvolver e conduzir um roteiro científico para uma área de problema compartilhada.",
+            "Trabalhar em parceria com líderes de Produto, Engenharia e Ciência."
+          ],
+          "tags": [
+            "Sênior",
+            "Inteligência Artificial"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-26",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-staff-machine-learning-scientist-r14406-oportun-1139531",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Oportun é uma empresa de serviços financeiros que oferece empréstimos pessoais acessíveis e ferramentas de poupança e orçamento. Segundo seu site oficial, o aplicativo ajuda a definir metas e poupar, e os empréstimos pessoais atendem a objetivos como contas, reparos e consolidação de dívidas.",
+            "sector": "Serviços financeiros e crédito pessoal",
+            "website": "https://oportun.com/",
+            "source_url": "https://oportun.com/",
+            "source_label": "Fonte: site oficial da Oportun"
+          }
+        },
+        {
+          "slug": "full-stack-software-engineer-skycell-ag",
+          "title": "Full Stack Software Engineer",
+          "company": "SkyCell AG",
+          "area": "Tecnologia • Desenvolvimento",
+          "description": "Oportunidade para atuar como Full Stack Software Engineer na SkyCell AG, em ecossistema de produtos para a cadeia de suprimentos farmacêutica. Atenção: o anúncio indica candidatos baseados na Polônia, Espanha ou Romênia, com trabalho remoto nesses países — confirme a elegibilidade no anúncio original.",
+          "responsibilities": [
+            "Desenvolver software full stack no ecossistema integrado de produtos da empresa.",
+            "Apoiar soluções que ajudam empresas farmacêuticas a reduzir riscos e melhorar a eficiência operacional.",
+            "Contribuir para a entrega segura de medicamentos que salvam vidas, com impacto em logística global e saúde."
+          ],
+          "tags": [
+            "Desenvolvimento"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-26",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-full-stack-software-engineer-skycell-ag-1139530",
+          "featured": false,
+          "courses": [
+            {
+              "title": "IBM Full Stack Software Developer",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/ibm-full-stack-cloud-developer-120005"
+            },
+            {
+              "title": "Full Stack Development Course for Beginners",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-full-stack-development-course-for-beginners-283505"
+            }
+          ],
+          "company_about": {
+            "text": "A SkyCell é uma empresa suíça de tecnologia fundada em 2012, voltada a garantir que o produto farmacêutico certo esteja disponível no momento e no lugar certos, com integridade de temperatura e conformidade. Segundo seu site oficial, combina contêineres híbridos, hardware com IoT, software de monitoramento preditivo e serviços especializados para a cadeia de suprimentos farmacêutica.",
+            "sector": "Tecnologia para cadeia de suprimentos farmacêutica",
+            "website": "https://skycell.ch/about-us/company",
+            "source_url": "https://skycell.ch/about-us/company",
+            "source_label": "Fonte: site oficial da SkyCell"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-26",
       "found": 22,
       "jobs": [
@@ -1434,177 +1773,6 @@
             "source_url": "https://www.revenuecat.com/why-revenuecat",
             "source_label": "Fonte: site oficial da RevenueCat"
           }
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-20",
-      "found": 14,
-      "jobs": [
-        {
-          "apply_url": "https://jobicy.com/jobs/155758-international-audio-video-remote-spanish-interpreter",
-          "area": "Atendimento • Interpretação",
-          "company": "Language Services Associates",
-          "company_about": {
-            "sector": "Serviços de interpretação e tradução",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://lsa.inc/what-we-do/",
-            "text": "A Language Services Associates (LSA) conecta organizações a intérpretes qualificados em centenas de idiomas, com atendimento 24/7/365. Os serviços incluem interpretação por telefone, vídeo remoto, presencial, tradução e localização, além de soluções para telessaúde e língua de sinais americana (ASL).",
-            "website": "https://lsa.inc/"
-          },
-          "courses": [],
-          "description": "Interprete de áudio/vídeo em espanhol, atendendo chamadas sob demanda para facilitar a comunicação de falantes com domínio limitado de inglês em diversos contextos.",
-          "featured": true,
-          "published_at": "2026-12-20",
-          "responsibilities": [
-            "Realizar interpretação de áudio e vídeo em plataforma web.",
-            "Atender chamadas inbound de forma ágil, garantindo atendimento ao cliente.",
-            "Manter confidencialidade e seguir normas profissionais e de políticas internas."
-          ],
-          "slug": "international-audio-video-remote-spanish-interpreter-language-services-associates",
-          "source": "Jobicy",
-          "tags": [],
-          "title": "International Audio/Video Remote Spanish Interpreter"
-        },
-        {
-          "apply_url": "https://jobicy.com/jobs/163370-senior-backend-software-engineer-identity-experience",
-          "area": "Tecnologia • Backend",
-          "company": "Wellhub",
-          "company_about": {
-            "sector": "Bem-estar corporativo",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://wellhub.com/en-us/companies/how-it-works/",
-            "text": "A Wellhub é uma plataforma de bem-estar corporativo que conecta funcionários a opções de atividade física, mindfulness, nutrição e sono em uma única assinatura. Segundo a empresa, a rede global reúne mais de 120 mil academias e estúdios, além de aplicativos de bem-estar.",
-            "website": "https://wellhub.com/en-us/companies/how-it-works/"
-          },
-          "courses": [],
-          "description": "Desenvolve serviços backend que sustentam a experiência de identidade da plataforma Wellhub, assegurando escalabilidade, segurança e integração com demais áreas.",
-          "featured": false,
-          "published_at": "2026-12-20",
-          "responsibilities": [
-            "Desenvolver APIs backend escaláveis para gerenciamento de identidade.",
-            "Colaborar com times de produto e frontend para integrar funcionalidades.",
-            "Garantir qualidade de código por meio de testes automatizados e revisões."
-          ],
-          "slug": "senior-backend-software-engineer-identity-experience-wellhub",
-          "source": "Jobicy",
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "title": "Senior Backend Software Engineer | Identity Experience"
-        },
-        {
-          "apply_url": "https://jobicy.com/jobs/163368-programs-manager-client-revenue-growth",
-          "area": "Negócios • Gestão de Programas",
-          "company": "Wellhub",
-          "company_about": {
-            "sector": "Bem-estar corporativo",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://wellhub.com/en-us/companies/how-it-works/",
-            "text": "A Wellhub é uma plataforma de bem-estar corporativo que conecta funcionários a opções de atividade física, mindfulness, nutrição e sono em uma única assinatura. Segundo a empresa, a rede global reúne mais de 120 mil academias e estúdios, além de aplicativos de bem-estar.",
-            "website": "https://wellhub.com/en-us/companies/how-it-works/"
-          },
-          "courses": [],
-          "description": "Gerencia programas voltados ao crescimento de receita de clientes, atuando na função global de Revenue Growth e alinhando iniciativas locais e internacionais.",
-          "featured": false,
-          "published_at": "2026-12-20",
-          "responsibilities": [
-            "Gerenciar e escalar programas de crescimento de receita para clientes.",
-            "Coordenar iniciativas globais de revenue com equipes locais.",
-            "Analisar métricas de desempenho e otimizar processos de entrega."
-          ],
-          "slug": "programs-manager-client-revenue-growth-wellhub",
-          "source": "Jobicy",
-          "tags": [
-            "Liderança",
-            "Marketing"
-          ],
-          "title": "Programs Manager - Client Revenue Growth"
-        },
-        {
-          "apply_url": "https://jobicy.com/jobs/163363-regional-sales-account-manager",
-          "area": "Vendas • Governo",
-          "company": "FreeBalance",
-          "company_about": {
-            "sector": "Software de gestão financeira pública",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://www.freebalance.com/en/about",
-            "text": "A FreeBalance trabalha exclusivamente com governos em gestão das finanças públicas (PFM). Seu produto, o FreeBalance Accountability Suite, é um sistema modular de gestão financeira para orçamento, contabilidade, despesas e receitas do setor público.",
-            "website": "https://www.freebalance.com/en"
-          },
-          "courses": [],
-          "description": "Responsável por desenvolver novos negócios e vendas no setor público da América Latina, além de expandir contas existentes e fortalecer a presença da empresa no mercado governamental.",
-          "featured": false,
-          "published_at": "2026-12-20",
-          "responsibilities": [
-            "Prospectar e fechar oportunidades de negócio no setor público latino-americano.",
-            "Conduzir apresentações de vendas e elaborar propostas comerciais.",
-            "Gerenciar relacionamento com clientes e registrar atividades no CRM."
-          ],
-          "slug": "regional-sales-account-manager-freebalance",
-          "source": "Jobicy",
-          "tags": [
-            "Liderança",
-            "Comercial"
-          ],
-          "title": "Regional Sales Account Manager"
-        },
-        {
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-advanced-support-lead-cloudbeds-1139244",
-          "area": "Suporte Técnico • Liderança",
-          "company": "Cloudbeds",
-          "company_about": {
-            "sector": "Software de gestão hoteleira",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://www.cloudbeds.com/our-story/",
-            "text": "A Cloudbeds é um sistema de gestão hoteleira que unifica operações, distribuição, experiência do hóspede e marketing de receita em uma única plataforma. Segundo a empresa, ela é usada por dezenas de milhares de propriedades em mais de 150 países e foi fundada em 2012.",
-            "website": "https://www.cloudbeds.com/our-story/"
-          },
-          "courses": [],
-          "description": "Lidera a equipe de Advanced Support da Cloudbeds, resolvendo problemas técnicos complexos e integrações, garantindo alta disponibilidade e satisfação dos clientes da plataforma hoteleira.",
-          "featured": false,
-          "published_at": "2026-12-19",
-          "responsibilities": [
-            "Liderar equipe de suporte avançado, garantindo resolução de incidentes complexos.",
-            "Coordenar integrações e suporte técnico para clientes globais da plataforma.",
-            "Promover melhoria contínua dos processos de suporte e treinamento da equipe."
-          ],
-          "slug": "advanced-support-lead-cloudbeds",
-          "source": "Remote OK",
-          "tags": [
-            "Liderança",
-            "Atendimento"
-          ],
-          "title": "Advanced Support Lead"
-        },
-        {
-          "apply_url": "https://remoteOK.com/remote-jobs/remote-senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions-1139236",
-          "area": "Tecnologia • Desenvolvimento Full Stack",
-          "company": "Motorola Solutions",
-          "company_about": {
-            "sector": "Tecnologia de segurança pública",
-            "source_label": "Fonte: site da empresa",
-            "source_url": "https://www.motorolasolutions.com/en_us.html",
-            "text": "A Motorola Solutions desenvolve tecnologias de segurança, incluindo rádios, software que unifica voz, vídeo e dados em centros de comando, e soluções de vídeo-segurança e controle de acesso. A empresa atende agências de segurança pública e empresas.",
-            "website": "https://www.motorolasolutions.com/en_us.html"
-          },
-          "courses": [],
-          "description": "Desenvolve a aplicação de relatórios unificados com IA para clientes de segurança pública, usando C#/.NET e Angular, colaborando com equipes distribuídas globalmente.",
-          "featured": false,
-          "published_at": "2026-12-18",
-          "responsibilities": [
-            "Desenvolver funcionalidades full stack usando C#/.NET e Angular.",
-            "Implementar recursos de IA e chat para consulta de dados operacionais.",
-            "Colaborar com times distribuídos para entrega de produto de alta qualidade."
-          ],
-          "slug": "senior-full-stack-software-engineer-c-net-and-angular-motorola-solutions",
-          "source": "Remote OK",
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "title": "Senior Full Stack Software Engineer (C#/.NET and Angular)"
         }
       ]
     }
