@@ -354,7 +354,72 @@
       "segment": "gadgets",
       "store": "Magalu (Magazine Você)",
       "image": "/loja/escova-eletrica-oralb.jpg"
+    },
+    {
+      "id": "apoio-pes-souza-mdf",
+      "name": "Apoio de Pés Ergonômico Souza MDF Black Piano",
+      "benefit": "Eleva os pés e melhora a postura para trabalhar sentado por horas.",
+      "price": 69.99,
+      "price_note": "",
+      "affiliate_url": "https://meli.la/1mPDdL1",
+      "price_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "segment": "home-office",
+      "store": "Mercado Livre",
+      "image": "/loja/apoio-pes-souza-mdf.jpg"
+    },
+    {
+      "id": "desk-pad-feroz-90x40",
+      "name": "Desk Pad Feroz 90x40 Couro Sintético + Porta-copos",
+      "benefit": "Cobre a mesa, protege o tampo e ainda vem com porta-copos combinando.",
+      "price": 46.9,
+      "price_note": "",
+      "affiliate_url": "https://meli.la/1CEqGbX",
+      "price_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "segment": "home-office",
+      "store": "Mercado Livre",
+      "image": "/loja/desk-pad-feroz-90x40.jpg"
+    },
+    {
+      "id": "hub-usbc-anker-7em1",
+      "name": "Hub USB-C Anker 7 em 1 com HDMI 4K",
+      "benefit": "Liga monitor HDMI, pendrives e cartão SD no notebook por um único cabo USB-C.",
+      "price": 158.0,
+      "price_note": "com cupom",
+      "affiliate_url": "https://meli.la/2pyp8LV",
+      "price_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "segment": "home-office",
+      "store": "Mercado Livre",
+      "image": "/loja/hub-usbc-anker-7em1.jpg"
+    },
+    {
+      "id": "regua-tomadas-coibeu-usb",
+      "name": "Régua de Tomadas Coibeu 5 Tomadas + 4 USB e USB-C",
+      "benefit": "Concentra PC, monitor e carregadores numa régua só, com USB e USB-C na mesa.",
+      "price": 37.27,
+      "price_note": "a partir de",
+      "affiliate_url": "https://s.shopee.com.br/3qPndv0yjl",
+      "price_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "segment": "home-office",
+      "store": "Shopee",
+      "image": "/loja/regua-tomadas-coibeu-usb.jpg"
+    },
+    {
+      "id": "luminaria-dapon-articulada",
+      "name": "Luminária de Mesa Dapon Articulada com Base e Garra",
+      "benefit": "Luz articulada com base e garra para focar no teclado e no caderno sem ocupar a mesa.",
+      "price": 78.9,
+      "price_note": "",
+      "affiliate_url": "https://meli.la/2T7yhDG",
+      "price_date": "2026-12-28",
+      "published_at": "2026-12-28",
+      "segment": "home-office",
+      "store": "Mercado Livre",
+      "image": "/loja/luminaria-dapon-articulada.jpg"
     }
   ],
-  "updated_at": "2026-12-25"
+  "updated_at": "2026-12-28"
 }
