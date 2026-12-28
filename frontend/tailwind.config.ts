@@ -10,13 +10,13 @@ const config: Config = {
   theme: {
     extend: {
       colors: {
-        // Identidade workulheta (newsletter + Instagram @workulheta), 2026-12-16
+        // Identidade trabalheremotobrasil.com (newsletter + Instagram), 2026-12-16
         surface: {
           light: '#FFFFFF',
           dark: '#10201C',
         },
         accent: {
-          DEFAULT: '#238A73', // verde workulheta
+          DEFAULT: '#238A73', // verde da marca
           hover: '#1B6E5B',
         },
         'text-primary': {
