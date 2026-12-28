@@ -1,12 +1,12 @@
 import type { Metadata } from 'next';
 
 export const metadata: Metadata = {
-  title: 'Newsletter workulheta — vagas remotas todo dia às 7h',
+  title: 'Newsletter trabalheremotobrasil.com — vagas remotas todo dia às 7h',
   description:
-    'Assine grátis a newsletter workulheta: vagas remotas selecionadas para o Brasil, todo dia às 7h no seu e-mail. Assinatura por e-mail com confirmação dupla.',
+    'Assine grátis a newsletter trabalheremotobrasil.com: vagas remotas selecionadas para o Brasil, todo dia às 7h no seu e-mail. Assinatura por e-mail com confirmação dupla.',
 };
 
-const ASSINAR_MAILTO = 'mailto:workulheta@gmail.com?subject=Assinar%20workulheta';
+const ASSINAR_MAILTO = 'mailto:workulheta@gmail.com?subject=ASSINAR';
 
 const PASSOS = [
   {
@@ -31,7 +31,7 @@ export default function NewsletterPage() {
     <div className="mx-auto max-w-3xl py-6">
       <section className="overflow-hidden rounded-3xl bg-brand-deep px-6 py-10 text-center text-white sm:px-10">
         <h1 className="text-balance text-[clamp(28px,5vw,40px)] font-bold leading-[1.1] tracking-tight">
-          workulheta — vagas remotas no seu e-mail, todo dia às 7h
+          trabalheremotobrasil.com — vagas remotas no seu e-mail, todo dia às 7h
         </h1>
         <p className="mx-auto mt-3 max-w-xl text-base text-brand-soft/85 sm:text-lg">
           Seu próximo trabalho começa aqui. Grátis, sem spam e com
@@ -71,12 +71,12 @@ export default function NewsletterPage() {
         <p className="mt-3 text-sm leading-relaxed">
           Prefere ver as vagas no Instagram? Siga{' '}
           <a
-            href="https://www.instagram.com/workulheta"
+            href="https://www.instagram.com/trabalheremotobrasil"
             target="_blank"
             rel="noopener noreferrer"
             className="font-semibold text-brand-green underline underline-offset-2 dark:text-brand-mint"
           >
-            @workulheta
+            @trabalheremotobrasil
           </a>{' '}
           — carrossel diário com as vagas do dia e links nos stories.
         </p>
