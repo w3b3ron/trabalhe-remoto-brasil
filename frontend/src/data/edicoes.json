@@ -1,6 +1,258 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-28",
+      "found": 8,
+      "jobs": [
+        {
+          "slug": "engineering-manager-ubuntu-core-canonical",
+          "title": "Engineering Manager - Ubuntu Core",
+          "company": "Canonical",
+          "area": "Tecnologia • Engenharia de Software",
+          "description": "Lidera a equipe de engenharia que redefine a experiência Linux embarcado, entregando o sistema operacional mais pequeno, seguro e confiável para o mercado de IoT.",
+          "responsibilities": [
+            "Definir a estratégia técnica para o Ubuntu Core em dispositivos IoT.",
+            "Gerenciar e mentorar engenheiros de software focados em Linux, containers e segurança.",
+            "Garantir qualidade, segurança e confiabilidade do sistema embarcado."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-28",
+          "apply_url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
+          "featured": true,
+          "courses": [],
+          "company_about": {
+            "text": "A Canonical é a empresa por trás do Ubuntu e oferece segurança, suporte e serviços gerenciados para software de código aberto. Fundada em 2004, a empresa atua globalmente, com membros de equipe em mais de 80 países.",
+            "sector": "Software de código aberto",
+            "website": "https://canonical.com/",
+            "source_url": "https://canonical.com/llms.txt",
+            "source_label": "Fonte: site oficial da Canonical"
+          }
+        },
+        {
+          "slug": "head-of-compliance-clera",
+          "title": "Head of Compliance",
+          "company": "Clera",
+          "area": "Finanças • Compliance",
+          "description": "Lidera o programa de compliance de fintech de pagamentos transfronteiriços e ativos digitais, gerenciando riscos e apoiando crescimento responsável nas Américas. Confirme a elegibilidade para o Brasil no anúncio original.",
+          "responsibilities": [
+            "Atuar como Oficial BSA/AML, definindo políticas e procedimentos de compliance.",
+            "Tomar decisões finais em onboarding, triagem de wallets, monitoramento de transações e casos SAR.",
+            "Liderar e desenvolver a equipe de analistas, representando o programa perante bancos e parceiros."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-28",
+          "apply_url": "https://himalayas.app/companies/clera/jobs/head-of-compliance-8537679495",
+          "featured": false,
+          "courses": []
+        },
+        {
+          "slug": "general-manager-latam-sales-partners-amplitude",
+          "title": "General Manager, LATAM (Sales & Partners)",
+          "company": "Amplitude",
+          "area": "Negócios • Vendas",
+          "description": "Gerencia as operações de vendas e parcerias na América Latina, impulsionando crescimento de receita e relacionamento com clientes estratégicos da Amplitude.",
+          "responsibilities": [
+            "Definir e executar a estratégia go-to-market para a região LATAM.",
+            "Liderar equipes de vendas e parceiros, atingindo metas de ARR.",
+            "Cultivar relacionamentos com clientes-chave e expandir a presença da empresa."
+          ],
+          "tags": [
+            "Liderança",
+            "Comercial"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-28",
+          "apply_url": "https://jobicy.com/jobs/172337-general-manager-latam-sales-partners-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Contexto de Negocios en LATAM: Factores Políticos, Sociales y Económicos",
+              "provider": "Coursera",
+              "url": "https://www-cloudfront-alias.coursera.org/learn/contexto-negocios-latam?specialization=business-latin-america"
+            },
+            {
+              "title": "Doing Business in Latin America",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/business-latam-23268"
+            }
+          ],
+          "company_about": {
+            "text": "A Amplitude oferece uma plataforma de analytics com IA para ajudar empresas a entender como as pessoas usam seus produtos digitais e melhorar essas experiências. Segundo seu site oficial, a plataforma reúne analytics comportamental e automação com IA, e mais de 4.700 empresas a utilizam.",
+            "sector": "Analytics digital e de produto",
+            "website": "https://amplitude.com/ai-product-analytics-platform",
+            "source_url": "https://amplitude.com/ai-product-analytics-platform",
+            "source_label": "Fonte: site oficial da Amplitude"
+          }
+        },
+        {
+          "slug": "sales-engineer-rapiddev",
+          "title": "Sales Engineer",
+          "company": "RapidDev",
+          "area": "Tecnologia • Arquitetura de Software",
+          "description": "Atua como ponto técnico principal nas pré-vendas, conduzindo descobertas e projetando arquiteturas de software complexas, incluindo soluções tradicionais e impulsionadas por IA.",
+          "responsibilities": [
+            "Conduzir chamadas de descoberta técnica e definir arquiteturas de sistemas para clientes.",
+            "Desenhar e explicar modelos de dados, integrações e estratégias de escalabilidade.",
+            "Orientar clientes na escolha do stack tecnológico mais adequado."
+          ],
+          "tags": [
+            "Desenvolvimento"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-27",
+          "apply_url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "Segundo o anúncio original, a RapidDev trabalha com projetos complexos de software, incluindo soluções tradicionais e impulsionadas por IA. A equipe de pré-vendas orienta clientes em decisões de arquitetura, viabilidade técnica e boas práticas de desenho de sistemas.",
+            "sector": "Projetos e arquitetura de software",
+            "website": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
+            "source_url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
+            "source_label": "Fonte: anúncio original no Himalayas"
+          }
+        },
+        {
+          "slug": "technical-recruiter-engineering-trm-labs",
+          "title": "Technical Recruiter - Engineering",
+          "company": "TRM Labs",
+          "area": "Recursos Humanos • Recrutamento",
+          "description": "Cria e opera um processo de recrutamento ágil para atrair e contratar talentos de engenharia e ciência de dados para a equipe de P&D da TRM Labs.",
+          "responsibilities": [
+            "Desenvolver estratégias de sourcing para identificar candidatos qualificados.",
+            "Gerenciar todo o ciclo de recrutamento, garantindo velocidade e qualidade nas contratações.",
+            "Colaborar com líderes de engenharia para alinhar requisitos e melhorar a experiência do candidato."
+          ],
+          "tags": [
+            "Recursos Humanos"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-27",
+          "apply_url": "https://jobicy.com/jobs/172231-technical-recruiter-engineering",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A TRM Labs é uma empresa de inteligência em blockchain que ajuda instituições financeiras, empresas de criptoativos e órgãos governamentais a detectar, investigar e responder a crimes financeiros relacionados a criptoativos. Seus produtos rastreiam fluxos ligados a golpes, ataques e financiamento ao terrorismo.",
+            "sector": "Inteligência em blockchain e conformidade",
+            "website": "https://www.trmlabs.com",
+            "source_url": "https://www.trmlabs.com/resources/blog/how-data-engineering-makes-trms-blockchain-intelligence-possible",
+            "source_label": "Fonte: site oficial da TRM Labs"
+          }
+        },
+        {
+          "slug": "accounting-manager-customer-io",
+          "title": "Accounting Manager",
+          "company": "Customer.io",
+          "area": "Finanças • Contabilidade",
+          "description": "Lidera as atividades contábeis, apoiando o Controller no fechamento mensal e revisando o trabalho da equipe de contabilidade da Customer.io.",
+          "responsibilities": [
+            "Conduzir o fechamento contábil mensal em colaboração com o Controller.",
+            "Revisar e validar lançamentos de receitas, contas a pagar/receber, folha e tesouraria.",
+            "Garantir conformidade dos processos contábeis usando NetSuite e FloQast."
+          ],
+          "tags": [
+            "Liderança",
+            "Gestão"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-27",
+          "apply_url": "https://jobicy.com/jobs/172106-accounting-manager-3",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Fundamentals of accounting",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/openlearn-money-business-fundamentals-accounting-95477"
+            },
+            {
+              "title": "Learn Accounting & Bookkeeping Basics in Minutes for Free",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-accounting17-124456"
+            }
+          ],
+          "company_about": {
+            "text": "A Customer.io é uma plataforma de engajamento de clientes que reúne dados, mensagens e IA em uma camada de orquestração. Segundo seu site oficial, permite orquestrar jornadas multicanal em tempo real por e-mail, SMS, push, in-app e outros canais.",
+            "sector": "Plataforma de engajamento de clientes",
+            "website": "https://customer.io/platform",
+            "source_url": "https://customer.io/platform",
+            "source_label": "Fonte: site oficial da Customer.io"
+          }
+        },
+        {
+          "slug": "metal-sales-executive-steel-aluminum-part-time-commission-based-fouress-synergy",
+          "title": "Metal Sales Executive – Steel & Aluminum (Part-Time / Commission-Based)",
+          "company": "FOURESS SYNERGY",
+          "area": "Comércio • Metais",
+          "description": "Prospecta e fecha vendas de aço e alumínio, conectando compradores a fornecedores, com remuneração baseada em comissão, em regime de meio período.",
+          "responsibilities": [
+            "Identificar e prospectar compradores de aço e alumínio, gerando novos negócios.",
+            "Negociar preços, especificações e termos de entrega, coordenando com a equipe de logística.",
+            "Fornecer inteligência de mercado sobre demanda e tendências de preços."
+          ],
+          "tags": [
+            "Comercial"
+          ],
+          "source": "Himalayas",
+          "published_at": "2026-12-27",
+          "apply_url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Executive Certificate in Sales Management",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-executive-certificate-in-sales-management-528148"
+            },
+            {
+              "title": "Introduction to Sales: Foundations for Success",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/introduction-to-sales-foundations-for-success?specialization=ibm-sales-representative"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo o anúncio original, a Fouress Synergy é uma trading internacional registrada nos Estados Unidos, com escritórios nos EUA, Emirados Árabes Unidos, Hong Kong e Coreia do Sul. A empresa fornece polímeros, produtos químicos industriais, metais, commodities agrícolas, matérias-primas farmacêuticas e cosméticos no atacado.",
+            "sector": "Trading internacional de commodities",
+            "website": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
+            "source_url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
+            "source_label": "Fonte: anúncio original no Himalayas"
+          }
+        },
+        {
+          "slug": "content-orchestrator-mission-inbox",
+          "title": "Content Orchestrator",
+          "company": "Mission Inbox",
+          "area": "Marketing • Conteúdo",
+          "description": "Oportunidade remota para atuar como Content Orchestrator na Mission Inbox, na área de Marketing. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+          "responsibilities": [
+            "Construir voz, ponto de vista e temas claros para cada liderança, incluindo CEOs, CRO e líderes de sucesso do cliente e marketing.",
+            "Produzir conteúdo sobre vendas, outbound e o que está funcionando no mercado.",
+            "Produzir conteúdo sobre sucesso do cliente: conquistas, erros comuns e correções práticas."
+          ],
+          "tags": [
+            "Marketing"
+          ],
+          "source": "Remote OK",
+          "published_at": "2026-12-27",
+          "apply_url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "A Mission Inbox oferece infraestrutura de e-mail e entregabilidade, com caixas pré-aquecidas em IPs dedicados para outreach e API para e-mails transacionais. Segundo seu site oficial, a plataforma cuida da entregabilidade para as equipes focarem em reuniões e no produto.",
+            "sector": "Infraestrutura e entregabilidade de e-mail",
+            "website": "https://lp.missioninbox.com/",
+            "source_url": "https://lp.missioninbox.com/",
+            "source_label": "Fonte: site oficial da Mission Inbox"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-27",
       "found": 25,
       "jobs": [
@@ -1655,123 +1907,6 @@
             "website": "https://www.syneoshealth.com/",
             "source_url": "https://www.syneoshealth.com/who-we-are/about-us",
             "source_label": "Fonte: site oficial da Syneos Health"
-          }
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-21",
-      "found": 17,
-      "jobs": [
-        {
-          "slug": "software-engineering-manager-sustaining-engineering-canonical",
-          "title": "Software Engineering Manager - Sustaining Engineering",
-          "company": "Canonical",
-          "area": "Tecnologia • Engenharia de Software",
-          "description": "Gerencia a equipe de Sustaining Engineering da Canonical, responsável por manter e evoluir o Ubuntu, garantindo estabilidade e suporte a clientes corporativos em ambientes de nuvem, IA e IoT.",
-          "responsibilities": [
-            "Lidera e desenvolve a equipe de engenharia focada em manutenção e suporte do Ubuntu.",
-            "Define prioridades de correções, melhorias e atualizações de software.",
-            "Coordena colaboração global e alinhamento estratégico com outras áreas."
-          ],
-          "tags": [
-            "Liderança",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-21",
-          "apply_url": "https://jobicy.com/jobs/163582-software-engineering-manager-sustaining-engineering",
-          "featured": true,
-          "courses": [],
-          "company_about": {
-            "text": "A Canonical é a empresa por trás do Ubuntu e oferece segurança, suporte e serviços gerenciados para software de código aberto. Fundada em 2004, a empresa atua globalmente, com membros de equipe em mais de 80 países.",
-            "sector": "Software de código aberto",
-            "website": "https://canonical.com/",
-            "source_url": "https://canonical.com/llms.txt",
-            "source_label": "Fonte: site oficial da Canonical"
-          }
-        },
-        {
-          "slug": "engineering-manager-developer-tools-starcraft-canonical",
-          "title": "Engineering Manager - Developer Tools (Starcraft)",
-          "company": "Canonical",
-          "area": "Tecnologia • Ferramentas de Desenvolvimento",
-          "description": "Gerencia o time de ferramentas de desenvolvimento da Canonical, criando e aprimorando ferramentas Python que simplificam o empacotamento e publicação de snaps, charms e OCI images para milhares de desenvolvedores.",
-          "responsibilities": [
-            "Lidera a criação e manutenção de ferramentas como Snapcraft e Charmcraft.",
-            "Otimiza fluxos de build e publicação para melhorar a experiência dos desenvolvedores.",
-            "Colabora com comunidades open source para ampliar o alcance das ferramentas."
-          ],
-          "tags": [
-            "Liderança",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-21",
-          "apply_url": "https://jobicy.com/jobs/163575-engineering-manager-developer-tools-starcraft",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A Canonical é a empresa por trás do Ubuntu e oferece segurança, suporte e serviços gerenciados para software de código aberto. Fundada em 2004, a empresa atua globalmente, com membros de equipe em mais de 80 países.",
-            "sector": "Software de código aberto",
-            "website": "https://canonical.com/",
-            "source_url": "https://canonical.com/llms.txt",
-            "source_label": "Fonte: site oficial da Canonical"
-          }
-        },
-        {
-          "slug": "staff-site-reliability-engineer-remote-in-brazil-knowbe4-inc",
-          "title": "Staff Site Reliability Engineer (Remote in Brazil)",
-          "company": "KnowBe4, Inc.",
-          "area": "Tecnologia • Confiabilidade de Site",
-          "description": "Atua como engenheiro sênior de confiabilidade na KnowBe4, garantindo alta disponibilidade e segurança da plataforma que protege milhões de usuários contra ameaças avançadas, incluindo IA e engenharia social.",
-          "responsibilities": [
-            "Projetar e implementar soluções de confiabilidade e escalabilidade para a plataforma.",
-            "Monitorar e responder a incidentes de segurança e desempenho.",
-            "Automatizar processos de operação para melhorar a resiliência do serviço."
-          ],
-          "tags": [
-            "Sênior",
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-21",
-          "apply_url": "https://jobicy.com/jobs/163574-staff-site-reliability-engineer-remote-in-brazil",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A KnowBe4 atua em segurança da força de trabalho digital, com treinamento de conscientização em segurança e simulações de phishing. Sua plataforma também reúne segurança de e-mail e colaboração e segurança para agentes de IA. Segundo a empresa, ela atende mais de 70 mil organizações no mundo.",
-            "sector": "Cibersegurança",
-            "website": "https://www.knowbe4.com/",
-            "source_url": "https://www.knowbe4.com/about-us",
-            "source_label": "Fonte: site oficial da KnowBe4"
-          }
-        },
-        {
-          "slug": "developer-support-engineer-revenuecat",
-          "title": "Developer Support Engineer",
-          "company": "RevenueCat",
-          "area": "Tecnologia • Suporte ao Desenvolvedor",
-          "description": "Fornece suporte técnico a desenvolvedores que utilizam a plataforma RevenueCat, ajudando a resolver problemas de monetização, integração e uso da infraestrutura que processa bilhões em receitas.",
-          "responsibilities": [
-            "Atender e solucionar dúvidas técnicas de desenvolvedores sobre a plataforma.",
-            "Analisar e diagnosticar problemas de integração e faturamento.",
-            "Trabalhar com equipes de produto para melhorar a experiência do cliente."
-          ],
-          "tags": [
-            "Desenvolvimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-21",
-          "apply_url": "https://jobicy.com/jobs/163453-developer-support-engineer-2",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A RevenueCat oferece uma plataforma para aplicativos venderem e gerenciarem receitas dentro do app, como assinaturas e compras avulsas. A infraestrutura funciona entre lojas de aplicativos e web, com ferramentas de paywall, testes e análise de receita. O objetivo é evitar que cada equipe mantenha seu próprio sistema de monetização.",
-            "sector": "Monetização de aplicativos",
-            "website": "https://www.revenuecat.com/",
-            "source_url": "https://www.revenuecat.com/why-revenuecat",
-            "source_label": "Fonte: site oficial da RevenueCat"
           }
         }
       ]
