@@ -51,7 +51,7 @@ export function Hero({
             Seu próximo trabalho começa aqui.
           </h1>
           <p className="mt-3 text-base text-brand-soft/85 sm:text-lg">
-            Vagas remotas selecionadas para profissionais do Brasil — no site, na newsletter das 7h e no Instagram @workulheta.
+            Vagas remotas selecionadas para profissionais do Brasil — no site, na newsletter das 7h e no Instagram @trabalheremotobrasil.
           </p>
 
           <form action="/" method="get" role="search" className="mt-6">
