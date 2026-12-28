@@ -55,19 +55,19 @@ export default function RootLayout({
           <footer className="border-t border-brand-border bg-brand-deep py-10 text-sm text-brand-soft/80">
             <div className="mx-auto flex w-full max-w-6xl flex-col items-center gap-4 px-4 text-center sm:px-6">
               <p className="font-semibold text-brand-soft">
-                workulheta — Seu próximo trabalho começa aqui.
+                trabalheremotobrasil.com — Seu próximo trabalho começa aqui.
               </p>
               <nav className="flex flex-wrap items-center justify-center gap-x-5 gap-y-2">
                 <a href="/newsletter" className="font-medium text-brand-mint hover:underline">
                   Newsletter diária
                 </a>
                 <a
-                  href="https://www.instagram.com/workulheta"
+                  href="https://www.instagram.com/trabalheremotobrasil"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="font-medium text-brand-mint hover:underline"
                 >
-                  Instagram @workulheta
+                  Instagram @trabalheremotobrasil
                 </a>
                 <a href="/sobre" className="hover:text-white">Sobre</a>
                 <a href="/contato" className="hover:text-white">Contato</a>

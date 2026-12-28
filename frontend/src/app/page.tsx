@@ -127,7 +127,7 @@ export default async function Page({
               </span>
             </div>
             <p className="mt-1 text-text-primary-light/70">
-              Edição workulheta de {formatDay(editionDate)}: {todayJobs.length}{' '}
+              Edição trabalheremotobrasil.com de {formatDay(editionDate)}: {todayJobs.length}{' '}
               {todayJobs.length === 1 ? 'vaga selecionada' : 'vagas selecionadas'}{' '}
               entre {editionFound} oportunidades remotas elegíveis para o Brasil —
               as mesmas da newsletter e do Instagram.
