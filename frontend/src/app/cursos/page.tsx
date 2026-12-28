@@ -19,7 +19,7 @@ export default function CoursesPage() {
           Cursos <span className="text-accent">gratuitos</span> mais procurados
         </h1>
         <p className="mx-auto mt-2 max-w-2xl text-neutral-600 dark:text-neutral-400">
-          Curadoria workulheta para quem quer se preparar para vagas remotas —
+          Curadoria trabalheremotobrasil.com para quem quer se preparar para vagas remotas —
           só plataformas confiáveis, com links conferidos. Alguns certificados
           são opcionais e pagos; o conteúdo pode ser acessado gratuitamente,
           confira as condições em cada plataforma.
