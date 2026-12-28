@@ -56,7 +56,7 @@ function InstagramIcon({ className }: { className: string }) {
 /**
  * Cabeçalho branco com o logo principal TrabalheRemotoBrasil.com em destaque,
  * direto sobre o fundo (sem moldura), a pedido do Weber em 2026-12-16.
- * O restante do site segue a identidade workulheta (verde escuro/mint/dourado).
+ * O restante do site segue a identidade trabalheremotobrasil.com (verde escuro/mint/dourado).
  */
 export function Header() {
   return (
