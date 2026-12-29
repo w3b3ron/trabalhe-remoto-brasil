@@ -3,7 +3,7 @@ import editionsData from '@/data/edicoes.json';
 import type { Job, JobFilters } from '@/types';
 
 // ============================================================
-// Edições do workulheta — fonte única de vagas do site.
+// Edições do trabalheremotobrasil.com — fonte única de vagas do site.
 //
 // A seleção diária da newsletter é gravada em src/data/edicao.json
 // pela rotina diária (cron do Muse) e publicada no repo; o push
