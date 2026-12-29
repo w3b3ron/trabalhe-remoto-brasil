@@ -146,7 +146,7 @@ export default async function JobDetailPage({ params }: Props) {
           </h2>
           <p className="mb-4 text-sm text-neutral-600 dark:text-neutral-400">
             Selecionados a partir dos requisitos desta vaga, nas plataformas
-            consultadas pela newsletter workulheta.
+            consultadas pela newsletter trabalheremotobrasil.com.
           </p>
           {editionCourses.length === 0 ? (
             <p className="rounded-app-card border border-brand-border bg-brand-card p-5 text-sm text-brand-soft">
