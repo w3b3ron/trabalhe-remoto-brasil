@@ -35,7 +35,7 @@ export interface Job {
   // Opcionais (migration docs/migrations/2026-11-job-details.sql)
   responsibilities?: string[] | null;
   benefits?: string[] | null;
-  // Área da vaga na edição workulheta (ex.: "Tecnologia • Desenvolvimento")
+  // Área da vaga na edição trabalheremotobrasil.com (ex.: "Tecnologia • Desenvolvimento")
   area?: string | null;
   is_featured: boolean;
   is_active: boolean;
