@@ -1,251 +1,125 @@
 {
-  "edition_date": "2026-12-28",
-  "found": 8,
+  "edition_date": "2026-12-29",
+  "found": 10,
   "jobs": [
     {
-      "slug": "engineering-manager-ubuntu-core-canonical",
-      "title": "Engineering Manager - Ubuntu Core",
-      "company": "Canonical",
-      "area": "Tecnologia • Engenharia de Software",
-      "description": "Lidera a equipe de engenharia que redefine a experiência Linux embarcado, entregando o sistema operacional mais pequeno, seguro e confiável para o mercado de IoT.",
+      "slug": "head-of-business-development-latam-openai",
+      "title": "Head of Business Development, LATAM",
+      "company": "OpenAI",
+      "area": "Negócios • Desenvolvimento de Negócios",
+      "description": "Liderar a estratégia e execução de Business Development na América Latina, coordenando equipes e priorizando oportunidades de crescimento em consumidores, SMBs, plugins, busca, comércio, marketplaces B2B e parcerias de monetização.",
       "responsibilities": [
-        "Definir a estratégia técnica para o Ubuntu Core em dispositivos IoT.",
-        "Gerenciar e mentorar engenheiros de software focados em Linux, containers e segurança.",
-        "Garantir qualidade, segurança e confiabilidade do sistema embarcado."
-      ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-28",
-      "apply_url": "https://jobicy.com/jobs/172371-engineering-manager-ubuntu-core-2",
-      "featured": true,
-      "courses": [],
-      "company_about": {
-        "text": "A Canonical é a empresa por trás do Ubuntu e oferece segurança, suporte e serviços gerenciados para software de código aberto. Fundada em 2004, a empresa atua globalmente, com membros de equipe em mais de 80 países.",
-        "sector": "Software de código aberto",
-        "website": "https://canonical.com/",
-        "source_url": "https://canonical.com/llms.txt",
-        "source_label": "Fonte: site oficial da Canonical"
-      }
-    },
-    {
-      "slug": "head-of-compliance-clera",
-      "title": "Head of Compliance",
-      "company": "Clera",
-      "area": "Finanças • Compliance",
-      "description": "Lidera o programa de compliance de fintech de pagamentos transfronteiriços e ativos digitais, gerenciando riscos e apoiando crescimento responsável nas Américas. Confirme a elegibilidade para o Brasil no anúncio original.",
-      "responsibilities": [
-        "Atuar como Oficial BSA/AML, definindo políticas e procedimentos de compliance.",
-        "Tomar decisões finais em onboarding, triagem de wallets, monitoramento de transações e casos SAR.",
-        "Liderar e desenvolver a equipe de analistas, representando o programa perante bancos e parceiros."
-      ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-28",
-      "apply_url": "https://himalayas.app/companies/clera/jobs/head-of-compliance-8537679495",
-      "featured": false,
-      "courses": []
-    },
-    {
-      "slug": "general-manager-latam-sales-partners-amplitude",
-      "title": "General Manager, LATAM (Sales & Partners)",
-      "company": "Amplitude",
-      "area": "Negócios • Vendas",
-      "description": "Gerencia as operações de vendas e parcerias na América Latina, impulsionando crescimento de receita e relacionamento com clientes estratégicos da Amplitude.",
-      "responsibilities": [
-        "Definir e executar a estratégia go-to-market para a região LATAM.",
-        "Liderar equipes de vendas e parceiros, atingindo metas de ARR.",
-        "Cultivar relacionamentos com clientes-chave e expandir a presença da empresa."
+        "Definir prioridades e coordenar equipes para entregar iniciativas de BD na região.",
+        "Originar, negociar e fechar acordos estratégicos com parceiros chave.",
+        "Gerenciar relacionamentos de parceiros e alinhar projetos com áreas de Produto, Engenharia, Finanças e Vendas."
       ],
       "tags": [
         "Liderança",
         "Comercial"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-28",
-      "apply_url": "https://jobicy.com/jobs/172337-general-manager-latam-sales-partners-2",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Contexto de Negocios en LATAM: Factores Políticos, Sociales y Económicos",
-          "provider": "Coursera",
-          "url": "https://www-cloudfront-alias.coursera.org/learn/contexto-negocios-latam?specialization=business-latin-america"
-        },
-        {
-          "title": "Doing Business in Latin America",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/business-latam-23268"
-        }
-      ],
+      "published_at": "2026-12-29",
+      "apply_url": "https://jobicy.com/jobs/172974-head-of-business-development-latam-2",
+      "featured": true,
+      "courses": [],
       "company_about": {
-        "text": "A Amplitude oferece uma plataforma de analytics com IA para ajudar empresas a entender como as pessoas usam seus produtos digitais e melhorar essas experiências. Segundo seu site oficial, a plataforma reúne analytics comportamental e automação com IA, e mais de 4.700 empresas a utilizam.",
-        "sector": "Analytics digital e de produto",
-        "website": "https://amplitude.com/ai-product-analytics-platform",
-        "source_url": "https://amplitude.com/ai-product-analytics-platform",
-        "source_label": "Fonte: site oficial da Amplitude"
+        "text": "Segundo seu site oficial, a OpenAI é uma empresa de pesquisa e implantação de inteligência artificial. Sua missão declarada é garantir que a inteligência artificial geral beneficie toda a humanidade.",
+        "sector": "Pesquisa e implantação de inteligência artificial",
+        "website": "https://openai.com/about/",
+        "source_url": "https://openai.com/about/",
+        "source_label": "Fonte: site oficial da OpenAI"
       }
     },
     {
-      "slug": "sales-engineer-rapiddev",
-      "title": "Sales Engineer",
-      "company": "RapidDev",
-      "area": "Tecnologia • Arquitetura de Software",
-      "description": "Atua como ponto técnico principal nas pré-vendas, conduzindo descobertas e projetando arquiteturas de software complexas, incluindo soluções tradicionais e impulsionadas por IA.",
+      "slug": "senior-sdet-java-selenium-oowlish-technology",
+      "title": "Senior SDET (Java & Selenium)",
+      "company": "Oowlish Technology",
+      "area": "Tecnologia • Qualidade de Software",
+      "description": "Profissional sênior em Engenharia de Software de Teste, responsável por garantir a qualidade das soluções digitais desenvolvidas para clientes dos EUA e Europa, atuando remotamente.",
       "responsibilities": [
-        "Conduzir chamadas de descoberta técnica e definir arquiteturas de sistemas para clientes.",
-        "Desenhar e explicar modelos de dados, integrações e estratégias de escalabilidade.",
-        "Orientar clientes na escolha do stack tecnológico mais adequado."
+        "Projetar e implementar testes automatizados em Java e Selenium.",
+        "Colaborar com equipes de desenvolvimento para validar funcionalidades.",
+        "Contribuir para a entrega de soluções digitais de alto padrão para clientes internacionais."
+      ],
+      "tags": [
+        "Sênior"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-28",
+      "apply_url": "https://jobicy.com/jobs/172899-senior-sdet-java-selenium",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+        "sector": "Desenvolvimento de software e produtos digitais",
+        "website": "https://www.oowlish.com/work-with-us/",
+        "source_url": "https://www.oowlish.com/industries/saas-solutions",
+        "source_label": "Fonte: site oficial da Oowlish"
+      }
+    },
+    {
+      "slug": "python-backend-developer-oowlish-technology",
+      "title": "Python Backend Developer",
+      "company": "Oowlish Technology",
+      "area": "Tecnologia • Desenvolvimento",
+      "description": "Desenvolvedor Backend Python, focado em projetar e implementar serviços backend robustos para clientes internacionais, atuando remotamente.",
+      "responsibilities": [
+        "Projetar e desenvolver APIs e serviços backend em Python.",
+        "Garantir a qualidade e performance do código em ambientes de produção.",
+        "Colaborar com equipes multidisciplinares para entregar soluções digitais aos clientes."
       ],
       "tags": [
         "Desenvolvimento"
       ],
-      "source": "Himalayas",
-      "published_at": "2026-12-27",
-      "apply_url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo o anúncio original, a RapidDev trabalha com projetos complexos de software, incluindo soluções tradicionais e impulsionadas por IA. A equipe de pré-vendas orienta clientes em decisões de arquitetura, viabilidade técnica e boas práticas de desenho de sistemas.",
-        "sector": "Projetos e arquitetura de software",
-        "website": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
-        "source_url": "https://himalayas.app/companies/rapiddev/jobs/sales-engineer",
-        "source_label": "Fonte: anúncio original no Himalayas"
-      }
-    },
-    {
-      "slug": "technical-recruiter-engineering-trm-labs",
-      "title": "Technical Recruiter - Engineering",
-      "company": "TRM Labs",
-      "area": "Recursos Humanos • Recrutamento",
-      "description": "Cria e opera um processo de recrutamento ágil para atrair e contratar talentos de engenharia e ciência de dados para a equipe de P&D da TRM Labs.",
-      "responsibilities": [
-        "Desenvolver estratégias de sourcing para identificar candidatos qualificados.",
-        "Gerenciar todo o ciclo de recrutamento, garantindo velocidade e qualidade nas contratações.",
-        "Colaborar com líderes de engenharia para alinhar requisitos e melhorar a experiência do candidato."
-      ],
-      "tags": [
-        "Recursos Humanos"
-      ],
       "source": "Jobicy",
-      "published_at": "2026-12-27",
-      "apply_url": "https://jobicy.com/jobs/172231-technical-recruiter-engineering",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "A TRM Labs é uma empresa de inteligência em blockchain que ajuda instituições financeiras, empresas de criptoativos e órgãos governamentais a detectar, investigar e responder a crimes financeiros relacionados a criptoativos. Seus produtos rastreiam fluxos ligados a golpes, ataques e financiamento ao terrorismo.",
-        "sector": "Inteligência em blockchain e conformidade",
-        "website": "https://www.trmlabs.com",
-        "source_url": "https://www.trmlabs.com/resources/blog/how-data-engineering-makes-trms-blockchain-intelligence-possible",
-        "source_label": "Fonte: site oficial da TRM Labs"
-      }
-    },
-    {
-      "slug": "accounting-manager-customer-io",
-      "title": "Accounting Manager",
-      "company": "Customer.io",
-      "area": "Finanças • Contabilidade",
-      "description": "Lidera as atividades contábeis, apoiando o Controller no fechamento mensal e revisando o trabalho da equipe de contabilidade da Customer.io.",
-      "responsibilities": [
-        "Conduzir o fechamento contábil mensal em colaboração com o Controller.",
-        "Revisar e validar lançamentos de receitas, contas a pagar/receber, folha e tesouraria.",
-        "Garantir conformidade dos processos contábeis usando NetSuite e FloQast."
-      ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-27",
-      "apply_url": "https://jobicy.com/jobs/172106-accounting-manager-3",
+      "published_at": "2026-12-28",
+      "apply_url": "https://jobicy.com/jobs/172896-python-backend-developer",
       "featured": false,
       "courses": [
         {
-          "title": "Fundamentals of accounting",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/openlearn-money-business-fundamentals-accounting-95477"
-        },
-        {
-          "title": "Learn Accounting & Bookkeeping Basics in Minutes for Free",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-accounting17-124456"
-        }
-      ],
-      "company_about": {
-        "text": "A Customer.io é uma plataforma de engajamento de clientes que reúne dados, mensagens e IA em uma camada de orquestração. Segundo seu site oficial, permite orquestrar jornadas multicanal em tempo real por e-mail, SMS, push, in-app e outros canais.",
-        "sector": "Plataforma de engajamento de clientes",
-        "website": "https://customer.io/platform",
-        "source_url": "https://customer.io/platform",
-        "source_label": "Fonte: site oficial da Customer.io"
-      }
-    },
-    {
-      "slug": "metal-sales-executive-steel-aluminum-part-time-commission-based-fouress-synergy",
-      "title": "Metal Sales Executive – Steel & Aluminum (Part-Time / Commission-Based)",
-      "company": "FOURESS SYNERGY",
-      "area": "Comércio • Metais",
-      "description": "Prospecta e fecha vendas de aço e alumínio, conectando compradores a fornecedores, com remuneração baseada em comissão, em regime de meio período.",
-      "responsibilities": [
-        "Identificar e prospectar compradores de aço e alumínio, gerando novos negócios.",
-        "Negociar preços, especificações e termos de entrega, coordenando com a equipe de logística.",
-        "Fornecer inteligência de mercado sobre demanda e tendências de preços."
-      ],
-      "tags": [
-        "Comercial"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-27",
-      "apply_url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
-      "featured": false,
-      "courses": [
-        {
-          "title": "Executive Certificate in Sales Management",
-          "provider": "Class Central",
-          "url": "https://www.classcentral.com/course/udemy-executive-certificate-in-sales-management-528148"
-        },
-        {
-          "title": "Introduction to Sales: Foundations for Success",
+          "title": "Python DevOps Best Practices and Automation",
           "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/introduction-to-sales-foundations-for-success?specialization=ibm-sales-representative"
+          "url": "https://www.coursera.org/learn/packt-python-devops-best-practices-and-automation-b304c"
+        },
+        {
+          "title": "Introduction to Python for DevOps",
+          "provider": "Coursera",
+          "url": "https://coursera.org/learn/packt-introduction-to-python-for-devops-b304c"
         }
       ],
       "company_about": {
-        "text": "Segundo o anúncio original, a Fouress Synergy é uma trading internacional registrada nos Estados Unidos, com escritórios nos EUA, Emirados Árabes Unidos, Hong Kong e Coreia do Sul. A empresa fornece polímeros, produtos químicos industriais, metais, commodities agrícolas, matérias-primas farmacêuticas e cosméticos no atacado.",
-        "sector": "Trading internacional de commodities",
-        "website": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
-        "source_url": "https://himalayas.app/companies/fouress-synergy/jobs/metal-sales-executive-steel-aluminum-part-time-commission-based",
-        "source_label": "Fonte: anúncio original no Himalayas"
+        "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+        "sector": "Desenvolvimento de software e produtos digitais",
+        "website": "https://www.oowlish.com/work-with-us/",
+        "source_url": "https://www.oowlish.com/industries/saas-solutions",
+        "source_label": "Fonte: site oficial da Oowlish"
       }
     },
     {
-      "slug": "content-orchestrator-mission-inbox",
-      "title": "Content Orchestrator",
-      "company": "Mission Inbox",
-      "area": "Marketing • Conteúdo",
-      "description": "Oportunidade remota para atuar como Content Orchestrator na Mission Inbox, na área de Marketing. Segundo o anúncio, a vaga está aberta para candidatos no Brasil.",
+      "slug": "graphic-designer-creative-services-brazil-jumpcloud",
+      "title": "Graphic Designer, Creative Services - Brazil",
+      "company": "JumpCloud",
+      "area": "Design • Comunicação Visual",
+      "description": "Designer gráfico responsável por transformar objetivos de marketing em comunicações visuais claras e impactantes, criando conceitos e entregando ativos para campanhas, experiências digitais e eventos.",
       "responsibilities": [
-        "Construir voz, ponto de vista e temas claros para cada liderança, incluindo CEOs, CRO e líderes de sucesso do cliente e marketing.",
-        "Produzir conteúdo sobre vendas, outbound e o que está funcionando no mercado.",
-        "Produzir conteúdo sobre sucesso do cliente: conquistas, erros comuns e correções práticas."
+        "Conceber e produzir peças gráficas alinhadas à marca para campanhas e eventos.",
+        "Gerenciar projetos de design do briefing à entrega final.",
+        "Colaborar com equipes de marketing para garantir consistência visual nos canais digitais."
       ],
       "tags": [
-        "Marketing"
+        "Design"
       ],
-      "source": "Remote OK",
-      "published_at": "2026-12-27",
-      "apply_url": "https://remoteOK.com/remote-jobs/remote-content-orchestrator-mission-inbox-1139538",
+      "source": "Jobicy",
+      "published_at": "2026-12-28",
+      "apply_url": "https://jobicy.com/jobs/172890-graphic-designer-creative-services-brazil",
       "featured": false,
       "courses": [],
       "company_about": {
-        "text": "A Mission Inbox oferece infraestrutura de e-mail e entregabilidade, com caixas pré-aquecidas em IPs dedicados para outreach e API para e-mails transacionais. Segundo seu site oficial, a plataforma cuida da entregabilidade para as equipes focarem em reuniões e no produto.",
-        "sector": "Infraestrutura e entregabilidade de e-mail",
-        "website": "https://lp.missioninbox.com/",
-        "source_url": "https://lp.missioninbox.com/",
-        "source_label": "Fonte: site oficial da Mission Inbox"
+        "text": "Segundo seu site oficial, a JumpCloud é uma plataforma de TI que unifica gestão de identidade, dispositivos e acesso em uma única plataforma de diretório em nuvem. Ela permite gerenciar identidades, dispositivos, aplicações e infraestrutura de rede a partir de um console único.",
+        "sector": "Gestão de identidade, dispositivos e acesso",
+        "website": "https://jumpcloud.com/llms.txt",
+        "source_url": "https://jumpcloud.com/llms.txt",
+        "source_label": "Fonte: site oficial da JumpCloud"
       }
     }
   ]
