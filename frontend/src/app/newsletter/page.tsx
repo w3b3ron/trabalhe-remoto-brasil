@@ -30,7 +30,7 @@ export default function NewsletterPage() {
   return (
     <div className="mx-auto max-w-3xl py-6">
       <section className="overflow-hidden rounded-3xl bg-brand-deep px-6 py-10 text-center text-white sm:px-10">
-        <h1 className="text-balance text-[clamp(28px,5vw,40px)] font-bold leading-[1.1] tracking-tight">
+        <h1 className="text-balance break-words text-[clamp(24px,5vw,40px)] font-bold leading-[1.1] tracking-tight">
           trabalheremotobrasil.com — vagas remotas no seu e-mail, todo dia às 7h
         </h1>
         <p className="mx-auto mt-3 max-w-xl text-base text-brand-soft/85 sm:text-lg">
