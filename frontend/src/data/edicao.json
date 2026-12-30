@@ -1,125 +1,231 @@
 {
-  "edition_date": "2026-12-29",
-  "found": 10,
+  "edition_date": "2026-12-30",
+  "found": 11,
   "jobs": [
     {
-      "slug": "head-of-business-development-latam-openai",
-      "title": "Head of Business Development, LATAM",
-      "company": "OpenAI",
-      "area": "Negócios • Desenvolvimento de Negócios",
-      "description": "Liderar a estratégia e execução de Business Development na América Latina, coordenando equipes e priorizando oportunidades de crescimento em consumidores, SMBs, plugins, busca, comércio, marketplaces B2B e parcerias de monetização.",
+      "slug": "engineering-manager-br-based-only-double",
+      "title": "Engineering Manager (BR based only)",
+      "company": "Double",
+      "area": "Tecnologia • Engenharia",
+      "description": "Gerenciar a equipe de engenharia da Double, responsável por acelerar o desenvolvimento da plataforma all-in-one que ajuda contadores a organizar tarefas, comunicar-se com clientes e gerar relatórios estratégicos.",
       "responsibilities": [
-        "Definir prioridades e coordenar equipes para entregar iniciativas de BD na região.",
-        "Originar, negociar e fechar acordos estratégicos com parceiros chave.",
-        "Gerenciar relacionamentos de parceiros e alinhar projetos com áreas de Produto, Engenharia, Finanças e Vendas."
+        "Conduzir o time de engenharia na entrega de novas funcionalidades do produto.",
+        "Definir prioridades técnicas alinhadas aos objetivos de negócio.",
+        "Mentorar desenvolvedores e promover boas práticas de código."
       ],
       "tags": [
         "Liderança",
-        "Comercial"
+        "Gestão"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-29",
-      "apply_url": "https://jobicy.com/jobs/172974-head-of-business-development-latam-2",
+      "published_at": "2026-12-30",
+      "apply_url": "https://jobicy.com/jobs/173372-engineering-manager-br-based-only-2",
       "featured": true,
       "courses": [],
       "company_about": {
-        "text": "Segundo seu site oficial, a OpenAI é uma empresa de pesquisa e implantação de inteligência artificial. Sua missão declarada é garantir que a inteligência artificial geral beneficie toda a humanidade.",
-        "sector": "Pesquisa e implantação de inteligência artificial",
-        "website": "https://openai.com/about/",
-        "source_url": "https://openai.com/about/",
-        "source_label": "Fonte: site oficial da OpenAI"
+        "text": "Segundo seu site oficial, a Double é uma plataforma de gestão de fechamento contábil e de prática para escritórios de contabilidade. A plataforma centraliza tarefas, comunicação com clientes e relatórios para ajudar contadores a organizar o trabalho em um só lugar.",
+        "sector": "Software para escritórios de contabilidade",
+        "website": "https://doublehq.com/about-us/",
+        "source_url": "https://doublehq.com/about-us/",
+        "source_label": "Fonte: site oficial da Double"
       }
     },
     {
-      "slug": "senior-sdet-java-selenium-oowlish-technology",
-      "title": "Senior SDET (Java & Selenium)",
-      "company": "Oowlish Technology",
-      "area": "Tecnologia • Qualidade de Software",
-      "description": "Profissional sênior em Engenharia de Software de Teste, responsável por garantir a qualidade das soluções digitais desenvolvidas para clientes dos EUA e Europa, atuando remotamente.",
+      "slug": "senior-data-scientist-product-revenuecat",
+      "title": "Senior Data Scientist, Product",
+      "company": "RevenueCat",
+      "area": "Tecnologia • Dados",
+      "description": "Liderar a análise de dados de produto na RevenueCat, construindo modelos e métricas que orientam decisões de monetização para apps móveis em escala global.",
       "responsibilities": [
-        "Projetar e implementar testes automatizados em Java e Selenium.",
-        "Colaborar com equipes de desenvolvimento para validar funcionalidades.",
-        "Contribuir para a entrega de soluções digitais de alto padrão para clientes internacionais."
+        "Desenvolver e validar modelos estatísticos para entender comportamento de usuários.",
+        "Gerar insights acionáveis para equipes de produto e negócios.",
+        "Colaborar com engenharia para implementar pipelines de dados confiáveis."
       ],
       "tags": [
-        "Sênior"
+        "Sênior",
+        "Inteligência Artificial"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-28",
-      "apply_url": "https://jobicy.com/jobs/172899-senior-sdet-java-selenium",
+      "published_at": "2026-12-30",
+      "apply_url": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
       "featured": false,
       "courses": [],
       "company_about": {
-        "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
-        "sector": "Desenvolvimento de software e produtos digitais",
-        "website": "https://www.oowlish.com/work-with-us/",
-        "source_url": "https://www.oowlish.com/industries/saas-solutions",
-        "source_label": "Fonte: site oficial da Oowlish"
+        "text": "Segundo seu site oficial, a RevenueCat é uma plataforma de monetização para apps móveis e web, voltada a vender, gerenciar e entender receitas dentro do app. Ela oferece infraestrutura de backend, ferramentas de paywall, testes A/B e analytics de receita.",
+        "sector": "Monetização de aplicativos",
+        "website": "https://www.revenuecat.com/",
+        "source_url": "https://www.revenuecat.com/llms.txt",
+        "source_label": "Fonte: site oficial da RevenueCat"
       }
     },
     {
-      "slug": "python-backend-developer-oowlish-technology",
-      "title": "Python Backend Developer",
-      "company": "Oowlish Technology",
-      "area": "Tecnologia • Desenvolvimento",
-      "description": "Desenvolvedor Backend Python, focado em projetar e implementar serviços backend robustos para clientes internacionais, atuando remotamente.",
+      "slug": "science-expert-ai-research-project-g2i-inc",
+      "title": "Science Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "area": "Tecnologia • Inteligência Artificial",
+      "description": "Criar problemas científicos originais e realistas que desafiem modelos de IA, elaborando tarefas detalhadas para treinamento de laboratórios de IA avançados.",
       "responsibilities": [
-        "Projetar e desenvolver APIs e serviços backend em Python.",
-        "Garantir a qualidade e performance do código em ambientes de produção.",
-        "Colaborar com equipes multidisciplinares para entregar soluções digitais aos clientes."
+        "Inventar questões científicas complexas a partir da sua área de expertise.",
+        "Desenvolver todo o contexto e dados necessários para a tarefa de IA.",
+        "Validar que o problema reflita desafios reais enfrentados por cientistas."
       ],
       "tags": [
+        "Inteligência Artificial"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-30",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
+        "sector": "Treinamento e avaliação de modelos de IA",
+        "website": "https://www.g2i.ai/",
+        "source_url": "https://www.g2i.ai/",
+        "source_label": "Fonte: site oficial da G2i"
+      }
+    },
+    {
+      "slug": "computational-chemistry-materials-expert-ai-research-project-g2i-inc",
+      "title": "Computational Chemistry & Materials Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "area": "Tecnologia • Química e Materiais",
+      "description": "Projetar problemas de química computacional e ciência de materiais para treinar IA, criando tarefas que exigem simulações e análise de resultados físicos.",
+      "responsibilities": [
+        "Formular desafios de simulação química ou de materiais realistas.",
+        "Construir os recursos (dados, scripts) necessários para a tarefa de IA.",
+        "Verificar a consistência física dos problemas propostos."
+      ],
+      "tags": [
+        "Inteligência Artificial"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-30",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
+        "sector": "Treinamento e avaliação de modelos de IA",
+        "website": "https://www.g2i.ai/",
+        "source_url": "https://www.g2i.ai/",
+        "source_label": "Fonte: site oficial da G2i"
+      }
+    },
+    {
+      "slug": "weather-climate-modeling-expert-ai-research-project-g2i-inc",
+      "title": "Weather & Climate Modeling Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "area": "Tecnologia • Climatologia",
+      "description": "Desenvolver desafios de modelagem climática e meteorológica para IA, definindo problemas que exigem construção, execução e comparação de modelos com observações.",
+      "responsibilities": [
+        "Conceber questões de previsão ou análise climática de alta complexidade.",
+        "Montar os dados e ferramentas necessários para a tarefa de IA.",
+        "Testar se o problema captura desvios e correções típicas de modelos reais."
+      ],
+      "tags": [
+        "Inteligência Artificial"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-30",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/weather-climate-modeling-expert-ai-research-project",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
+        "sector": "Treinamento e avaliação de modelos de IA",
+        "website": "https://www.g2i.ai/",
+        "source_url": "https://www.g2i.ai/",
+        "source_label": "Fonte: site oficial da G2i"
+      }
+    },
+    {
+      "slug": "chip-design-eda-expert-ai-research-project-g2i-inc",
+      "title": "Chip Design & EDA Expert - AI Research Project",
+      "company": "G2i Inc.",
+      "area": "Tecnologia • Design de Chip",
+      "description": "Elaborar problemas de design de chips e EDA para treinamento de IA, criando tarefas que envolvem escrita, verificação e depuração de blocos de hardware.",
+      "responsibilities": [
+        "Inventar desafios de design de circuitos ou verificação em Verilog.",
+        "Preparar o ambiente e os benchmarks necessários para a IA.",
+        "Confirmar que o problema reflita bugs e limitações reais de hardware."
+      ],
+      "tags": [
+        "Inteligência Artificial"
+      ],
+      "source": "Himalayas",
+      "published_at": "2026-12-30",
+      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/chip-design-eda-expert-ai-research-project",
+      "featured": false,
+      "courses": [],
+      "company_about": {
+        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
+        "sector": "Treinamento e avaliação de modelos de IA",
+        "website": "https://www.g2i.ai/",
+        "source_url": "https://www.g2i.ai/",
+        "source_label": "Fonte: site oficial da G2i"
+      }
+    },
+    {
+      "slug": "sr-product-engineer-internal-tools-latam-luxury-presence",
+      "title": "Sr. Product Engineer, Internal Tools - LATAM",
+      "company": "Luxury Presence",
+      "area": "Tecnologia • Engenharia de Produto",
+      "description": "Engenheiro de Produto sênior focado em ferramentas internas na Luxury Presence, desenvolvendo soluções que aumentam a eficiência de equipes internas como Sucesso do Cliente e Vendas.",
+      "responsibilities": [
+        "Projetar e implementar ferramentas internas que automatizam fluxos de trabalho.",
+        "Colaborar com times de Customer Success, Sales e Engenharia para entender necessidades.",
+        "Manter a qualidade e escalabilidade das soluções entregues."
+      ],
+      "tags": [
+        "Sênior",
         "Desenvolvimento"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-28",
-      "apply_url": "https://jobicy.com/jobs/172896-python-backend-developer",
+      "published_at": "2026-12-29",
+      "apply_url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
       "featured": false,
       "courses": [
         {
-          "title": "Python DevOps Best Practices and Automation",
+          "title": "Vibe Coding: AI-Powered App Development for Product Managers",
           "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/packt-python-devops-best-practices-and-automation-b304c"
-        },
-        {
-          "title": "Introduction to Python for DevOps",
-          "provider": "Coursera",
-          "url": "https://coursera.org/learn/packt-introduction-to-python-for-devops-b304c"
+          "url": "https://www.coursera.org/learn/vibe-coding-ai-powered-app-development-for-product-managers?authMode=login"
         }
       ],
       "company_about": {
-        "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
-        "sector": "Desenvolvimento de software e produtos digitais",
-        "website": "https://www.oowlish.com/work-with-us/",
-        "source_url": "https://www.oowlish.com/industries/saas-solutions",
-        "source_label": "Fonte: site oficial da Oowlish"
+        "text": "Segundo seu site oficial, a Luxury Presence é uma plataforma de crescimento para profissionais do mercado imobiliário, com sites, marketing contínuo e acompanhamento automatizado de leads. A plataforma reúne site, CRM com IA e ferramentas de marketing em um só lugar.",
+        "sector": "Plataforma de marketing imobiliário",
+        "website": "https://www.luxurypresence.com/lp/platform-demo/",
+        "source_url": "https://www.luxurypresence.com/lp/platform-demo/",
+        "source_label": "Fonte: site oficial da Luxury Presence"
       }
     },
     {
-      "slug": "graphic-designer-creative-services-brazil-jumpcloud",
-      "title": "Graphic Designer, Creative Services - Brazil",
-      "company": "JumpCloud",
-      "area": "Design • Comunicação Visual",
-      "description": "Designer gráfico responsável por transformar objetivos de marketing em comunicações visuais claras e impactantes, criando conceitos e entregando ativos para campanhas, experiências digitais e eventos.",
+      "slug": "english-to-bulgarian-review-lead-for-ui-marketing-product-content-welo-global",
+      "title": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
+      "company": "Welo Global",
+      "area": "Conteúdo • Localização",
+      "description": "Líder de revisão de traduções do inglês para búlgaro, responsável por garantir a qualidade de UI, marketing e conteúdo de produto da Welo Global em múltiplos projetos.",
       "responsibilities": [
-        "Conceber e produzir peças gráficas alinhadas à marca para campanhas e eventos.",
-        "Gerenciar projetos de design do briefing à entrega final.",
-        "Colaborar com equipes de marketing para garantir consistência visual nos canais digitais."
+        "Revisar e aprovar traduções em búlgaro para interfaces, campanhas e documentos de produto.",
+        "Orientar linguistas e garantir aderência ao estilo e terminologia da marca.",
+        "Coordenar fluxos de revisão entre equipes de conteúdo e desenvolvimento."
       ],
       "tags": [
+        "Liderança",
         "Design"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-28",
-      "apply_url": "https://jobicy.com/jobs/172890-graphic-designer-creative-services-brazil",
+      "published_at": "2026-12-29",
+      "apply_url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
       "featured": false,
       "courses": [],
       "company_about": {
-        "text": "Segundo seu site oficial, a JumpCloud é uma plataforma de TI que unifica gestão de identidade, dispositivos e acesso em uma única plataforma de diretório em nuvem. Ela permite gerenciar identidades, dispositivos, aplicações e infraestrutura de rede a partir de um console único.",
-        "sector": "Gestão de identidade, dispositivos e acesso",
-        "website": "https://jumpcloud.com/llms.txt",
-        "source_url": "https://jumpcloud.com/llms.txt",
-        "source_label": "Fonte: site oficial da JumpCloud"
+        "text": "Segundo seu site oficial, a Welo Global oferece soluções multilíngues de conteúdo, dados e IA, incluindo localização empresarial, marketing digital internacional e desenvolvimento e treinamento de modelos de IA. A empresa atua em mais de 300 idiomas.",
+        "sector": "Localização e soluções multilíngues",
+        "website": "https://www.weloglobal.com/",
+        "source_url": "https://www.weloglobal.com/",
+        "source_label": "Fonte: site oficial da Welo Global"
       }
     }
   ]
