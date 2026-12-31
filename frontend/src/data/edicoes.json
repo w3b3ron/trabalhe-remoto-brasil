@@ -1,6 +1,145 @@
 {
   "editions": [
     {
+      "edition_date": "2026-12-31",
+      "found": 11,
+      "jobs": [
+        {
+          "slug": "senior-kafka-aws-integration-engineer-oowlish-technology",
+          "title": "Senior Kafka/AWS Integration Engineer",
+          "company": "Oowlish Technology",
+          "area": "Tecnologia • Integração",
+          "description": "O engenheiro sênior de integração Kafka/AWS será responsável por projetar e implementar pipelines de dados e serviços na nuvem, conectando sistemas dos clientes internacionais da Oowlish para entregar soluções digitais robustas.",
+          "responsibilities": [
+            "Desenvolver e manter integrações usando Kafka e serviços AWS.",
+            "Colaborar com equipes de clientes nos EUA e Europa para entender requisitos de integração.",
+            "Garantir a qualidade e a escalabilidade das soluções em ambiente remoto."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-31",
+          "apply_url": "https://jobicy.com/jobs/173719-senior-kafka-aws-integration-engineer-2",
+          "featured": true,
+          "courses": [
+            {
+              "title": "Amazon Web Services - Learning and Implementing AWS Solution",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/udemy-amazon-web-services-aws-26378"
+            },
+            {
+              "title": "Building Modern Distributed Systems with Java",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/coursera-packt-building-modern-distributed-systems-with-java-fpk3r-353849"
+            }
+          ],
+          "company_about": {
+            "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+            "sector": "Desenvolvimento de software e produtos digitais",
+            "website": "https://www.oowlish.com/work-with-us/",
+            "source_url": "https://www.oowlish.com/industries/saas-solutions",
+            "source_label": "Fonte: site oficial da Oowlish"
+          }
+        },
+        {
+          "slug": "temporary-b2b-transaction-review-specialist-cookunity",
+          "title": "Temporary - B2B Transaction Review Specialist",
+          "company": "CookUnity",
+          "area": "Operações",
+          "description": "O especialista temporário em revisão de transações B2B analisará as operações da plataforma Smart Fridge da CookUnity, assegurando a conformidade e a qualidade dos dados de transação.",
+          "responsibilities": [
+            "Revisar e validar transações B2B geradas pelo fluxo de visão computacional.",
+            "Identificar e sinalizar inconsistências ou fraudes nas transações.",
+            "Trabalhar em conjunto com a equipe de tecnologia para melhorar processos de revisão."
+          ],
+          "tags": [
+            "Administração"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-31",
+          "apply_url": "https://jobicy.com/jobs/173696-temporary-b2b-transaction-review-specialist-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Fraud Prevention in Online B2B Transactions",
+              "provider": "Class Central",
+              "url": "https://www.classcentral.com/course/youtube-fraud-prevention-in-online-b2b-transactions-342912"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo seu site oficial, a CookUnity é uma plataforma de refeições preparadas por chefs, com menu rotativo e entrega para assinantes. Para empresas, oferece também a Smart Fridge, geladeira inteligente com refeições prontas para aquecer, gerenciada pela própria CookUnity.",
+            "sector": "Refeições preparadas por chefs e Smart Fridge",
+            "website": "https://www.cookunity.com/business",
+            "source_url": "https://www.cookunity.com/business",
+            "source_label": "Fonte: site oficial da CookUnity"
+          }
+        },
+        {
+          "slug": "b2b-customer-onboarding-success-specialist-cookunity",
+          "title": "B2B Customer Onboarding & Success Specialist",
+          "company": "CookUnity",
+          "area": "Sucesso do Cliente",
+          "description": "O especialista em onboarding e sucesso de clientes B2B garantirá que novos clientes empresariais adotem a plataforma CookUnity de forma eficaz, proporcionando uma experiência inicial positiva e autonomia.",
+          "responsibilities": [
+            "Conduzir o processo de onboarding de clientes B2B desde a implantação até a adoção plena.",
+            "Oferecer treinamento e suporte para garantir uso independente da plataforma.",
+            "Monitorar métricas de sucesso e propor melhorias na experiência do cliente."
+          ],
+          "tags": [
+            "Atendimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-31",
+          "apply_url": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2",
+          "featured": false,
+          "courses": [
+            {
+              "title": "Effective Onboarding",
+              "provider": "Coursera",
+              "url": "https://www.coursera.org/learn/airs-effective-onboarding?authMode=login"
+            }
+          ],
+          "company_about": {
+            "text": "Segundo seu site oficial, a CookUnity é uma plataforma de refeições preparadas por chefs, com menu rotativo e entrega para assinantes. Para empresas, oferece também a Smart Fridge, geladeira inteligente com refeições prontas para aquecer, gerenciada pela própria CookUnity.",
+            "sector": "Refeições preparadas por chefs e Smart Fridge",
+            "website": "https://www.cookunity.com/business",
+            "source_url": "https://www.cookunity.com/business",
+            "source_label": "Fonte: site oficial da CookUnity"
+          }
+        },
+        {
+          "slug": "senior-security-engineer-airtm",
+          "title": "Senior Security Engineer",
+          "company": "Airtm",
+          "area": "Tecnologia • Segurança",
+          "description": "O engenheiro sênior de segurança da Airtm protegerá a infraestrutura financeira da empresa, desenvolvendo controles e estratégias para mitigar riscos e garantir a integridade das transações transfronteiriças.",
+          "responsibilities": [
+            "Projetar e implementar arquitetura de segurança para a plataforma de pagamentos.",
+            "Realizar análises de ameaças, testes de penetração e auditorias de segurança.",
+            "Responder a incidentes de segurança e coordenar ações corretivas."
+          ],
+          "tags": [
+            "Sênior",
+            "Desenvolvimento"
+          ],
+          "source": "Jobicy",
+          "published_at": "2026-12-31",
+          "apply_url": "https://jobicy.com/jobs/173685-senior-security-engineer-3",
+          "featured": false,
+          "courses": [],
+          "company_about": {
+            "text": "Segundo sua central de ajuda oficial, a Airtm é uma plataforma financeira digital para receber, guardar e enviar dólares digitais (USDC) de qualquer lugar do mundo. Permite receber pagamentos internacionais em conta virtual nos EUA e enviar e receber dinheiro entre usuários da plataforma.",
+            "sector": "Plataforma financeira digital e pagamentos internacionais",
+            "website": "https://www.airtm.com/",
+            "source_url": "https://help.airtm.com/en/support/solutions/articles/47001177590-what-is-airtm-",
+            "source_label": "Fonte: central de ajuda oficial da Airtm"
+          }
+        }
+      ]
+    },
+    {
       "edition_date": "2026-12-30",
       "found": 11,
       "jobs": [
@@ -1471,144 +1610,6 @@
             "website": "https://lattice.com",
             "source_url": "https://lattice.com/blog/lattice-unveils-pace-a-new-business-performance-platform-for-people-and-ai",
             "source_label": "Fonte: site oficial da Lattice"
-          }
-        }
-      ]
-    },
-    {
-      "edition_date": "2026-12-24",
-      "found": 4,
-      "jobs": [
-        {
-          "slug": "c-b-specialist-head-office-boosta",
-          "title": "C&B Specialist | Head Office",
-          "company": "Boosta",
-          "area": "Recursos Humanos • Compensação e Benefícios",
-          "description": "Responsável por desenvolver e manter políticas de remuneração e benefícios na Boosta, realizando benchmarking de mercado, definição de grades, esquemas de bônus e análise de custos, além de automatizar processos com HRIS e IA.",
-          "responsibilities": [
-            "Conduzir benchmarking de mercado e desenvolver faixas de remuneração.",
-            "Criar e manter catálogo de cargos, perfis e estrutura de grades.",
-            "Auditar, projetar e modelar esquemas de bônus e analisar impactos financeiros dos benefícios."
-          ],
-          "tags": [
-            "Liderança",
-            "Administração"
-          ],
-          "source": "Himalayas",
-          "published_at": "2026-12-24",
-          "apply_url": "https://himalayas.app/companies/boosta/jobs/c-b-specialist-head-office",
-          "featured": true,
-          "courses": [],
-          "company_about": {
-            "text": "A Boosta é uma holding de tecnologia que cria, escala e investe em negócios digitais com potencial global. Segundo a empresa, são mais de 800 especialistas e mais de 15 negócios no ecossistema, em 12 anos de mercado.",
-            "sector": "Holding de tecnologia",
-            "website": "https://boosta.com",
-            "source_url": "https://job-boards.greenhouse.io/boosta/jobs/5024817101",
-            "source_label": "Fonte: página oficial de vagas da Boosta"
-          }
-        },
-        {
-          "slug": "visual-and-motion-designer-consensys",
-          "title": "Visual and Motion Designer",
-          "company": "Consensys",
-          "area": "Design • Motion Design",
-          "description": "Designer de Visual e Motion na Consensys, atuando na criação de interfaces e animações para a MetaMask, plataforma de dinheiro aberto, colaborando em um time remoto e global.",
-          "responsibilities": [
-            "Conceber layouts e motion graphics para a aplicação MetaMask.",
-            "Traduzir conceitos de experiência de usuário em animações fluidas.",
-            "Colaborar com equipes remotas para garantir consistência visual."
-          ],
-          "tags": [
-            "Design"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-24",
-          "apply_url": "https://jobicy.com/jobs/171036-visual-and-motion-designer",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Motion Design with Figma: Animations, Motion Graphics, UX/UI",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/ztm-learn-motion-design-304905"
-            },
-            {
-              "title": "Motion Graphics and Visual Effects Fundamentals",
-              "provider": "Coursera",
-              "url": "https://www.coursera.org/learn/motion-graphics-visual-effects-fundamentals"
-            }
-          ],
-          "company_about": {
-            "text": "Segundo a Consensys Software Inc., a empresa opera a plataforma MetaMask, descrita como plataforma financeira self-custodial para guardar, gastar, poupar e fazer crescer dinheiro em ativos cripto e tradicionais. Em setembro de 2026, a companhia anunciou a separação entre o negócio de consumo MetaMask e uma nova Consensys focada em protocolos Ethereum e infraestrutura institucional, com conclusão esperada até o fim de 2026.",
-            "sector": "Tecnologia blockchain e finanças digitais",
-            "website": "https://consensys.com",
-            "source_url": "https://consensys.com/blog/consensys-software-inc-to-become-two-independent-companies-metamask-the-consumer-platform-and-consensys-the-protocols-and-institutional-infrastructure-company",
-            "source_label": "Fonte: site oficial da Consensys"
-          }
-        },
-        {
-          "slug": "associate-publisher-support-manager-emea-or-latam-only-freestar",
-          "title": "Associate Publisher Support Manager (EMEA or LATAM only)",
-          "company": "Freestar",
-          "area": "Operações • Suporte a Publicadores",
-          "description": "Gerente Associado de Suporte a Publicadores na Freestar, auxiliando na resolução de problemas em sites, habilitação de recursos e tráfego de campanhas, em contato com diversas áreas para maximizar receita.",
-          "responsibilities": [
-            "Diagnosticar e solucionar questões técnicas nos sites dos publicadores.",
-            "Ativar funcionalidades e produtos conforme necessidade dos clientes.",
-            "Coordenar com equipes internas para otimizar campanhas e aumentar receita."
-          ],
-          "tags": [
-            "Liderança",
-            "Atendimento"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-23",
-          "apply_url": "https://jobicy.com/jobs/170935-associate-publisher-support-manager-emea-or-latam-only-2",
-          "featured": false,
-          "courses": [],
-          "company_about": {
-            "text": "A Freestar se apresenta como parceira premium de monetização para publicadores digitais, de líderes de nicho a marcas globais de mídia. A empresa combina tecnologia de nível empresarial com serviço dedicado, atuando como extensão da equipe do publicador em header bidding, otimização de receita e analytics.",
-            "sector": "Monetização para publicadores digitais",
-            "website": "https://freestar.com/",
-            "source_url": "https://freestar.com/",
-            "source_label": "Fonte: site oficial da Freestar"
-          }
-        },
-        {
-          "slug": "206840-data-architect-snr-orion-innovation",
-          "title": "206840 - Data Architect-Snr",
-          "company": "Orion Innovation",
-          "area": "Tecnologia • Arquitetura de Dados",
-          "description": "Arquiteto de Dados Sênior na Orion Innovation, liderando projetos de arquitetura Azure Databricks, MDM e governança de dados, apoiando iniciativas de modernização e migração em ambientes globais.",
-          "responsibilities": [
-            "Projetar e implementar arquitetura de dados em Azure Databricks.",
-            "Definir modelos de dados, integração e governança para MDM/SuccessFactors.",
-            "Liderar migrações e modernizações de plataformas de dados."
-          ],
-          "tags": [
-            "Dados e BI"
-          ],
-          "source": "Jobicy",
-          "published_at": "2026-12-23",
-          "apply_url": "https://jobicy.com/jobs/170902-206840-data-architect-snr",
-          "featured": false,
-          "courses": [
-            {
-              "title": "Data Architect from Udacity",
-              "provider": "Class Central",
-              "url": "https://www.classcentral.com/course/udacity-data-architect-nanodegree--nd038-33263"
-            },
-            {
-              "title": "Data Architect Capstone Project",
-              "provider": "Coursera",
-              "url": "https://coursera.org/learn/data-architect-capstone-project"
-            }
-          ],
-          "company_about": {
-            "text": "A Orion Innovation é uma parceira de serviços de engenharia de software que entrega ofertas de IA, dados, nuvem e experiência digital. Segundo a empresa, são mais de 6 mil associados globais e 12 grandes centros de entrega. A atuação ajuda organizações a modernizar tecnologia e acelerar crescimento.",
-            "sector": "Serviços de engenharia de software, dados e IA",
-            "website": "https://www.orioninnovation.com",
-            "source_url": "https://www.orioninnovation.com/about/who-we-are/",
-            "source_label": "Fonte: site oficial da Orion Innovation"
           }
         }
       ]

@@ -1,231 +1,138 @@
 {
-  "edition_date": "2026-12-30",
+  "edition_date": "2026-12-31",
   "found": 11,
   "jobs": [
     {
-      "slug": "engineering-manager-br-based-only-double",
-      "title": "Engineering Manager (BR based only)",
-      "company": "Double",
-      "area": "Tecnologia • Engenharia",
-      "description": "Gerenciar a equipe de engenharia da Double, responsável por acelerar o desenvolvimento da plataforma all-in-one que ajuda contadores a organizar tarefas, comunicar-se com clientes e gerar relatórios estratégicos.",
+      "slug": "senior-kafka-aws-integration-engineer-oowlish-technology",
+      "title": "Senior Kafka/AWS Integration Engineer",
+      "company": "Oowlish Technology",
+      "area": "Tecnologia • Integração",
+      "description": "O engenheiro sênior de integração Kafka/AWS será responsável por projetar e implementar pipelines de dados e serviços na nuvem, conectando sistemas dos clientes internacionais da Oowlish para entregar soluções digitais robustas.",
       "responsibilities": [
-        "Conduzir o time de engenharia na entrega de novas funcionalidades do produto.",
-        "Definir prioridades técnicas alinhadas aos objetivos de negócio.",
-        "Mentorar desenvolvedores e promover boas práticas de código."
-      ],
-      "tags": [
-        "Liderança",
-        "Gestão"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-30",
-      "apply_url": "https://jobicy.com/jobs/173372-engineering-manager-br-based-only-2",
-      "featured": true,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a Double é uma plataforma de gestão de fechamento contábil e de prática para escritórios de contabilidade. A plataforma centraliza tarefas, comunicação com clientes e relatórios para ajudar contadores a organizar o trabalho em um só lugar.",
-        "sector": "Software para escritórios de contabilidade",
-        "website": "https://doublehq.com/about-us/",
-        "source_url": "https://doublehq.com/about-us/",
-        "source_label": "Fonte: site oficial da Double"
-      }
-    },
-    {
-      "slug": "senior-data-scientist-product-revenuecat",
-      "title": "Senior Data Scientist, Product",
-      "company": "RevenueCat",
-      "area": "Tecnologia • Dados",
-      "description": "Liderar a análise de dados de produto na RevenueCat, construindo modelos e métricas que orientam decisões de monetização para apps móveis em escala global.",
-      "responsibilities": [
-        "Desenvolver e validar modelos estatísticos para entender comportamento de usuários.",
-        "Gerar insights acionáveis para equipes de produto e negócios.",
-        "Colaborar com engenharia para implementar pipelines de dados confiáveis."
-      ],
-      "tags": [
-        "Sênior",
-        "Inteligência Artificial"
-      ],
-      "source": "Jobicy",
-      "published_at": "2026-12-30",
-      "apply_url": "https://jobicy.com/jobs/173365-senior-data-scientist-product",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a RevenueCat é uma plataforma de monetização para apps móveis e web, voltada a vender, gerenciar e entender receitas dentro do app. Ela oferece infraestrutura de backend, ferramentas de paywall, testes A/B e analytics de receita.",
-        "sector": "Monetização de aplicativos",
-        "website": "https://www.revenuecat.com/",
-        "source_url": "https://www.revenuecat.com/llms.txt",
-        "source_label": "Fonte: site oficial da RevenueCat"
-      }
-    },
-    {
-      "slug": "science-expert-ai-research-project-g2i-inc",
-      "title": "Science Expert - AI Research Project",
-      "company": "G2i Inc.",
-      "area": "Tecnologia • Inteligência Artificial",
-      "description": "Criar problemas científicos originais e realistas que desafiem modelos de IA, elaborando tarefas detalhadas para treinamento de laboratórios de IA avançados.",
-      "responsibilities": [
-        "Inventar questões científicas complexas a partir da sua área de expertise.",
-        "Desenvolver todo o contexto e dados necessários para a tarefa de IA.",
-        "Validar que o problema reflita desafios reais enfrentados por cientistas."
-      ],
-      "tags": [
-        "Inteligência Artificial"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-30",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/science-expert-ai-research-project",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
-        "sector": "Treinamento e avaliação de modelos de IA",
-        "website": "https://www.g2i.ai/",
-        "source_url": "https://www.g2i.ai/",
-        "source_label": "Fonte: site oficial da G2i"
-      }
-    },
-    {
-      "slug": "computational-chemistry-materials-expert-ai-research-project-g2i-inc",
-      "title": "Computational Chemistry & Materials Expert - AI Research Project",
-      "company": "G2i Inc.",
-      "area": "Tecnologia • Química e Materiais",
-      "description": "Projetar problemas de química computacional e ciência de materiais para treinar IA, criando tarefas que exigem simulações e análise de resultados físicos.",
-      "responsibilities": [
-        "Formular desafios de simulação química ou de materiais realistas.",
-        "Construir os recursos (dados, scripts) necessários para a tarefa de IA.",
-        "Verificar a consistência física dos problemas propostos."
-      ],
-      "tags": [
-        "Inteligência Artificial"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-30",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/computational-chemistry-materials-expert-ai-research-project",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
-        "sector": "Treinamento e avaliação de modelos de IA",
-        "website": "https://www.g2i.ai/",
-        "source_url": "https://www.g2i.ai/",
-        "source_label": "Fonte: site oficial da G2i"
-      }
-    },
-    {
-      "slug": "weather-climate-modeling-expert-ai-research-project-g2i-inc",
-      "title": "Weather & Climate Modeling Expert - AI Research Project",
-      "company": "G2i Inc.",
-      "area": "Tecnologia • Climatologia",
-      "description": "Desenvolver desafios de modelagem climática e meteorológica para IA, definindo problemas que exigem construção, execução e comparação de modelos com observações.",
-      "responsibilities": [
-        "Conceber questões de previsão ou análise climática de alta complexidade.",
-        "Montar os dados e ferramentas necessários para a tarefa de IA.",
-        "Testar se o problema captura desvios e correções típicas de modelos reais."
-      ],
-      "tags": [
-        "Inteligência Artificial"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-30",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/weather-climate-modeling-expert-ai-research-project",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
-        "sector": "Treinamento e avaliação de modelos de IA",
-        "website": "https://www.g2i.ai/",
-        "source_url": "https://www.g2i.ai/",
-        "source_label": "Fonte: site oficial da G2i"
-      }
-    },
-    {
-      "slug": "chip-design-eda-expert-ai-research-project-g2i-inc",
-      "title": "Chip Design & EDA Expert - AI Research Project",
-      "company": "G2i Inc.",
-      "area": "Tecnologia • Design de Chip",
-      "description": "Elaborar problemas de design de chips e EDA para treinamento de IA, criando tarefas que envolvem escrita, verificação e depuração de blocos de hardware.",
-      "responsibilities": [
-        "Inventar desafios de design de circuitos ou verificação em Verilog.",
-        "Preparar o ambiente e os benchmarks necessários para a IA.",
-        "Confirmar que o problema reflita bugs e limitações reais de hardware."
-      ],
-      "tags": [
-        "Inteligência Artificial"
-      ],
-      "source": "Himalayas",
-      "published_at": "2026-12-30",
-      "apply_url": "https://himalayas.app/companies/g2i-inc/jobs/chip-design-eda-expert-ai-research-project",
-      "featured": false,
-      "courses": [],
-      "company_about": {
-        "text": "Segundo seu site oficial, a G2i é a camada de engenharia por trás do treinamento de IA, transformando fluxos reais de software em avaliações, tarefas, rubricas e ambientes de treinamento. A empresa reúne engenheiros seniores e staff-level para programas de dados de treinamento e avaliações de modelos.",
-        "sector": "Treinamento e avaliação de modelos de IA",
-        "website": "https://www.g2i.ai/",
-        "source_url": "https://www.g2i.ai/",
-        "source_label": "Fonte: site oficial da G2i"
-      }
-    },
-    {
-      "slug": "sr-product-engineer-internal-tools-latam-luxury-presence",
-      "title": "Sr. Product Engineer, Internal Tools - LATAM",
-      "company": "Luxury Presence",
-      "area": "Tecnologia • Engenharia de Produto",
-      "description": "Engenheiro de Produto sênior focado em ferramentas internas na Luxury Presence, desenvolvendo soluções que aumentam a eficiência de equipes internas como Sucesso do Cliente e Vendas.",
-      "responsibilities": [
-        "Projetar e implementar ferramentas internas que automatizam fluxos de trabalho.",
-        "Colaborar com times de Customer Success, Sales e Engenharia para entender necessidades.",
-        "Manter a qualidade e escalabilidade das soluções entregues."
+        "Desenvolver e manter integrações usando Kafka e serviços AWS.",
+        "Colaborar com equipes de clientes nos EUA e Europa para entender requisitos de integração.",
+        "Garantir a qualidade e a escalabilidade das soluções em ambiente remoto."
       ],
       "tags": [
         "Sênior",
         "Desenvolvimento"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-29",
-      "apply_url": "https://jobicy.com/jobs/173265-sr-product-engineer-internal-tools-latam",
-      "featured": false,
+      "published_at": "2026-12-31",
+      "apply_url": "https://jobicy.com/jobs/173719-senior-kafka-aws-integration-engineer-2",
+      "featured": true,
       "courses": [
         {
-          "title": "Vibe Coding: AI-Powered App Development for Product Managers",
-          "provider": "Coursera",
-          "url": "https://www.coursera.org/learn/vibe-coding-ai-powered-app-development-for-product-managers?authMode=login"
+          "title": "Amazon Web Services - Learning and Implementing AWS Solution",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/udemy-amazon-web-services-aws-26378"
+        },
+        {
+          "title": "Building Modern Distributed Systems with Java",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/coursera-packt-building-modern-distributed-systems-with-java-fpk3r-353849"
         }
       ],
       "company_about": {
-        "text": "Segundo seu site oficial, a Luxury Presence é uma plataforma de crescimento para profissionais do mercado imobiliário, com sites, marketing contínuo e acompanhamento automatizado de leads. A plataforma reúne site, CRM com IA e ferramentas de marketing em um só lugar.",
-        "sector": "Plataforma de marketing imobiliário",
-        "website": "https://www.luxurypresence.com/lp/platform-demo/",
-        "source_url": "https://www.luxurypresence.com/lp/platform-demo/",
-        "source_label": "Fonte: site oficial da Luxury Presence"
+        "text": "A Oowlish atua com desenvolvimento de software e produtos digitais para empresas, incluindo plataformas SaaS B2B, modernização e escala de produtos. Segundo seu site oficial, também trabalha com design de produto, gestão de produto e transformação com IA, como copilotos, agentes e automação de fluxos.",
+        "sector": "Desenvolvimento de software e produtos digitais",
+        "website": "https://www.oowlish.com/work-with-us/",
+        "source_url": "https://www.oowlish.com/industries/saas-solutions",
+        "source_label": "Fonte: site oficial da Oowlish"
       }
     },
     {
-      "slug": "english-to-bulgarian-review-lead-for-ui-marketing-product-content-welo-global",
-      "title": "English to Bulgarian Review Lead for UI, Marketing & Product Content",
-      "company": "Welo Global",
-      "area": "Conteúdo • Localização",
-      "description": "Líder de revisão de traduções do inglês para búlgaro, responsável por garantir a qualidade de UI, marketing e conteúdo de produto da Welo Global em múltiplos projetos.",
+      "slug": "temporary-b2b-transaction-review-specialist-cookunity",
+      "title": "Temporary - B2B Transaction Review Specialist",
+      "company": "CookUnity",
+      "area": "Operações",
+      "description": "O especialista temporário em revisão de transações B2B analisará as operações da plataforma Smart Fridge da CookUnity, assegurando a conformidade e a qualidade dos dados de transação.",
       "responsibilities": [
-        "Revisar e aprovar traduções em búlgaro para interfaces, campanhas e documentos de produto.",
-        "Orientar linguistas e garantir aderência ao estilo e terminologia da marca.",
-        "Coordenar fluxos de revisão entre equipes de conteúdo e desenvolvimento."
+        "Revisar e validar transações B2B geradas pelo fluxo de visão computacional.",
+        "Identificar e sinalizar inconsistências ou fraudes nas transações.",
+        "Trabalhar em conjunto com a equipe de tecnologia para melhorar processos de revisão."
       ],
       "tags": [
-        "Liderança",
-        "Design"
+        "Administração"
       ],
       "source": "Jobicy",
-      "published_at": "2026-12-29",
-      "apply_url": "https://jobicy.com/jobs/173203-english-to-bulgarian-review-lead-for-ui-marketing-product-content",
+      "published_at": "2026-12-31",
+      "apply_url": "https://jobicy.com/jobs/173696-temporary-b2b-transaction-review-specialist-2",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Fraud Prevention in Online B2B Transactions",
+          "provider": "Class Central",
+          "url": "https://www.classcentral.com/course/youtube-fraud-prevention-in-online-b2b-transactions-342912"
+        }
+      ],
+      "company_about": {
+        "text": "Segundo seu site oficial, a CookUnity é uma plataforma de refeições preparadas por chefs, com menu rotativo e entrega para assinantes. Para empresas, oferece também a Smart Fridge, geladeira inteligente com refeições prontas para aquecer, gerenciada pela própria CookUnity.",
+        "sector": "Refeições preparadas por chefs e Smart Fridge",
+        "website": "https://www.cookunity.com/business",
+        "source_url": "https://www.cookunity.com/business",
+        "source_label": "Fonte: site oficial da CookUnity"
+      }
+    },
+    {
+      "slug": "b2b-customer-onboarding-success-specialist-cookunity",
+      "title": "B2B Customer Onboarding & Success Specialist",
+      "company": "CookUnity",
+      "area": "Sucesso do Cliente",
+      "description": "O especialista em onboarding e sucesso de clientes B2B garantirá que novos clientes empresariais adotem a plataforma CookUnity de forma eficaz, proporcionando uma experiência inicial positiva e autonomia.",
+      "responsibilities": [
+        "Conduzir o processo de onboarding de clientes B2B desde a implantação até a adoção plena.",
+        "Oferecer treinamento e suporte para garantir uso independente da plataforma.",
+        "Monitorar métricas de sucesso e propor melhorias na experiência do cliente."
+      ],
+      "tags": [
+        "Atendimento"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-31",
+      "apply_url": "https://jobicy.com/jobs/173694-b2b-customer-onboarding-success-specialist-2",
+      "featured": false,
+      "courses": [
+        {
+          "title": "Effective Onboarding",
+          "provider": "Coursera",
+          "url": "https://www.coursera.org/learn/airs-effective-onboarding?authMode=login"
+        }
+      ],
+      "company_about": {
+        "text": "Segundo seu site oficial, a CookUnity é uma plataforma de refeições preparadas por chefs, com menu rotativo e entrega para assinantes. Para empresas, oferece também a Smart Fridge, geladeira inteligente com refeições prontas para aquecer, gerenciada pela própria CookUnity.",
+        "sector": "Refeições preparadas por chefs e Smart Fridge",
+        "website": "https://www.cookunity.com/business",
+        "source_url": "https://www.cookunity.com/business",
+        "source_label": "Fonte: site oficial da CookUnity"
+      }
+    },
+    {
+      "slug": "senior-security-engineer-airtm",
+      "title": "Senior Security Engineer",
+      "company": "Airtm",
+      "area": "Tecnologia • Segurança",
+      "description": "O engenheiro sênior de segurança da Airtm protegerá a infraestrutura financeira da empresa, desenvolvendo controles e estratégias para mitigar riscos e garantir a integridade das transações transfronteiriças.",
+      "responsibilities": [
+        "Projetar e implementar arquitetura de segurança para a plataforma de pagamentos.",
+        "Realizar análises de ameaças, testes de penetração e auditorias de segurança.",
+        "Responder a incidentes de segurança e coordenar ações corretivas."
+      ],
+      "tags": [
+        "Sênior",
+        "Desenvolvimento"
+      ],
+      "source": "Jobicy",
+      "published_at": "2026-12-31",
+      "apply_url": "https://jobicy.com/jobs/173685-senior-security-engineer-3",
       "featured": false,
       "courses": [],
       "company_about": {
-        "text": "Segundo seu site oficial, a Welo Global oferece soluções multilíngues de conteúdo, dados e IA, incluindo localização empresarial, marketing digital internacional e desenvolvimento e treinamento de modelos de IA. A empresa atua em mais de 300 idiomas.",
-        "sector": "Localização e soluções multilíngues",
-        "website": "https://www.weloglobal.com/",
-        "source_url": "https://www.weloglobal.com/",
-        "source_label": "Fonte: site oficial da Welo Global"
+        "text": "Segundo sua central de ajuda oficial, a Airtm é uma plataforma financeira digital para receber, guardar e enviar dólares digitais (USDC) de qualquer lugar do mundo. Permite receber pagamentos internacionais em conta virtual nos EUA e enviar e receber dinheiro entre usuários da plataforma.",
+        "sector": "Plataforma financeira digital e pagamentos internacionais",
+        "website": "https://www.airtm.com/",
+        "source_url": "https://help.airtm.com/en/support/solutions/articles/47001177590-what-is-airtm-",
+        "source_label": "Fonte: central de ajuda oficial da Airtm"
       }
     }
   ]
