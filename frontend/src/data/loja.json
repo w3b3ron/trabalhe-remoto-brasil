@@ -484,7 +484,72 @@
    "segment": "informatica",
    "store": "Magalu",
    "image": "/loja/teclado-xzone-gtm01.jpg"
+  },
+  {
+   "id": "lampada-led-elgin-rgb-wifi",
+   "name": "Lâmpada LED 10W RGB Inteligente Wi-Fi Elgin",
+   "benefit": "Muda de cor e liga pelo app ou por voz, sem trocar o interruptor.",
+   "price": 31.6,
+   "price_note": "",
+   "affiliate_url": "https://meli.la/32oLqVw",
+   "price_date": "2027-01-01",
+   "published_at": "2027-01-01",
+   "segment": "gadgets",
+   "store": "Mercado Livre",
+   "image": "/loja/lampada-led-elgin-rgb-wifi.jpg"
+  },
+  {
+   "id": "ventilador-portatil-dobravel-turbo",
+   "name": "Ventilador Portátil Dobrável Turbo 5 Velocidades",
+   "benefit": "Dobrável e recarregável: vira ventilador de mesa no calor de janeiro.",
+   "price": 36.89,
+   "price_note": "",
+   "affiliate_url": "https://meli.la/1sqDTVt",
+   "price_date": "2027-01-01",
+   "published_at": "2027-01-01",
+   "segment": "gadgets",
+   "store": "Mercado Livre",
+   "image": "/loja/ventilador-portatil-dobravel-turbo.jpg"
+  },
+  {
+   "id": "massageador-pistola-eletrica",
+   "name": "Massageador Pistola Elétrica Muscular Portátil",
+   "benefit": "Alívio muscular pós-treino ou pós-trabalho, em formato mini recarregável.",
+   "price": 29.59,
+   "price_note": "",
+   "affiliate_url": "https://meli.la/159szSC",
+   "price_date": "2027-01-01",
+   "published_at": "2027-01-01",
+   "segment": "gadgets",
+   "store": "Mercado Livre",
+   "image": "/loja/massageador-pistola-eletrica.jpg"
+  },
+  {
+   "id": "garrafa-termica-led-500ml",
+   "name": "Garrafa Térmica 500ml Inox com Display LED",
+   "benefit": "Toque na tampa e veja a temperatura da bebida em LED.",
+   "price": 20.96,
+   "price_note": "a partir de",
+   "affiliate_url": "https://s.shopee.com.br/50brPmyFYK",
+   "price_date": "2027-01-01",
+   "published_at": "2027-01-01",
+   "segment": "gadgets",
+   "store": "Shopee",
+   "image": "/loja/garrafa-termica-led-500ml.jpg"
+  },
+  {
+   "id": "balanca-bioimpedancia-bluetooth",
+   "name": "Balança Bioimpedância Digital Bluetooth 180kg",
+   "benefit": "Peso, gordura corporal, IMC e massa muscular direto no app.",
+   "price": 37.54,
+   "price_note": "",
+   "affiliate_url": "https://s.shopee.com.br/3BADEONyo3",
+   "price_date": "2027-01-01",
+   "published_at": "2027-01-01",
+   "segment": "gadgets",
+   "store": "Shopee",
+   "image": "/loja/balanca-bioimpedancia-bluetooth.jpg"
   }
  ],
- "updated_at": "2026-12-29"
+ "updated_at": "2027-01-01"
 }
